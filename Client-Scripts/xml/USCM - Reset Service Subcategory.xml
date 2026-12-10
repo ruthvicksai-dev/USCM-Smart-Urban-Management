@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-10 09:58:33">
+<catalog_script_client action="INSERT_OR_UPDATE">
+<active>true</active>
+<applies_catalog>true</applies_catalog>
+<applies_extended>false</applies_extended>
+<applies_req_item>false</applies_req_item>
+<applies_sc_task>false</applies_sc_task>
+<applies_target_record>false</applies_target_record>
+<applies_to>item</applies_to>
+<cat_item display_value="Report an Urban Issue">d4e7de8fb47413107f440155239a4505</cat_item>
+<cat_variable>IO:c23b960bb4f413107f440155239a4522</cat_variable>
+<condition/>
+<description/>
+<field/>
+<global>true</global>
+<isolate_script>true</isolate_script>
+<messages/>
+<name>USCM - Reset Service Subcategory</name>
+<order/>
+<published_ref display_value=""/>
+<script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+
+    if (isLoading || oldValue === newValue) {
+        return;
+    }
+
+    g_form.clearValue('service_subcategory');
+
+}]]></script>
+<sys_class_name>catalog_script_client</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:54:24</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>b44f1a65558113107f44738ff39786c2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM - Reset Service Subcategory</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>catalog_script_client_b44f1a65558113107f44738ff39786c2</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:54:24</sys_updated_on>
+<table/>
+<type>onChange</type>
+<ui_type>10</ui_type>
+<va_supported>true</va_supported>
+<variable_set display_value=""/>
+<view/>
+</catalog_script_client>
+</unload>

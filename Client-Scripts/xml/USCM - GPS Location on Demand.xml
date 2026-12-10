@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-10 09:59:20">
+<catalog_script_client action="INSERT_OR_UPDATE">
+<active>false</active>
+<applies_catalog>true</applies_catalog>
+<applies_extended>false</applies_extended>
+<applies_req_item>false</applies_req_item>
+<applies_sc_task>false</applies_sc_task>
+<applies_target_record>false</applies_target_record>
+<applies_to>item</applies_to>
+<cat_item display_value="Report an Urban Issue">d4e7de8fb47413107f440155239a4505</cat_item>
+<cat_variable>IO:c97a360fb47053107f440155239a45cc</cat_variable>
+<condition/>
+<description/>
+<field/>
+<global>true</global>
+<isolate_script>true</isolate_script>
+<messages/>
+<name>USCM - GPS Location on Demand</name>
+<order/>
+<published_ref display_value=""/>
+<script><![CDATA[
+function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading) {
+        return;
+    }
+
+    if (String(newValue) !== 'true' &&
+        String(newValue) !== '1') {
+        return;
+    }
+
+    if (typeof navigator === 'undefined' ||
+        !navigator.geolocation) {
+
+        g_form.addInfoMessage(
+            'Automatic location unavailable. Enter coordinates manually or use Street / Landmark.'
+        );
+        return;
+    }
+
+    g_form.addInfoMessage('Fetching your location...');
+
+    navigator.geolocation.getCurrentPosition(
+        function(position) {
+
+            var selected = String(
+                g_form.getValue('capture_my_current_location')
+            );
+
+            if (selected !== 'true' && selected !== '1') {
+                return;
+            }
+
+            g_form.setValue(
+                'latitude',
+                position.coords.latitude.toFixed(6)
+            );
+
+            g_form.setValue(
+                'longitude',
+                position.coords.longitude.toFixed(6)
+            );
+
+            g_form.addInfoMessage(
+                'Location captured successfully.'
+            );
+        },
+
+        function(error) {
+
+            var message;
+
+            if (error.code === 1) {
+                message = 'Location permission denied.';
+            } else if (error.code === 2) {
+                message = 'Current location unavailable.';
+            } else if (error.code === 3) {
+                message = 'Location request timed out.';
+            } else {
+                message = 'Unable to capture location.';
+            }
+
+            g_form.addInfoMessage(
+                message +
+                ' Enter coordinates manually or use Street / Landmark.'
+            );
+
+            g_form.setValue(
+                'capture_my_current_location',
+                'false'
+            );
+        },
+
+        {
+            enableHighAccuracy: false,
+            timeout: 20000,
+            maximumAge: 0
+        }
+    );
+}
+]]></script>
+<sys_class_name>catalog_script_client</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:30:28</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>1eea3a4fb47053107f440155239a451c</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_name>USCM - GPS Location on Demand</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>catalog_script_client_1eea3a4fb47053107f440155239a451c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 09:58:42</sys_updated_on>
+<table/>
+<type>onChange</type>
+<ui_type>10</ui_type>
+<va_supported>false</va_supported>
+<variable_set display_value=""/>
+<view/>
+</catalog_script_client>
+</unload>
