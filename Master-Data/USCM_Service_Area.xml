@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-10 09:16:16">
+<x_snc_smart_urba_0_service_area action="INSERT_OR_UPDATE">
+<active>true</active>
+<area_name>Kurnool Old Town</area_name>
+<city_muncipality>Kurnool</city_muncipality>
+<district>Kurnool</district>
+<latitude/>
+<longitude/>
+<pin_code>518001</pin_code>
+<state>Andhra Pradesh</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:28:51</sys_created_on>
+<sys_id>c973693e043c13107f4427299b27f058</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:28:51</sys_updated_on>
+<ward_number/>
+<zone/>
+</x_snc_smart_urba_0_service_area>
+<x_snc_smart_urba_0_service_area action="INSERT_OR_UPDATE">
+<active>true</active>
+<area_name>Budhwarpet</area_name>
+<city_muncipality>Kurnool</city_muncipality>
+<district>Kurnool</district>
+<latitude/>
+<longitude/>
+<pin_code>518002</pin_code>
+<state>Andhra Pradesh</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:29:24</sys_created_on>
+<sys_id>12936d3e043c13107f4427299b27f072</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:29:24</sys_updated_on>
+<ward_number/>
+<zone/>
+</x_snc_smart_urba_0_service_area>
+<x_snc_smart_urba_0_service_area action="INSERT_OR_UPDATE">
+<active>false</active>
+<area_name>Kallur</area_name>
+<city_muncipality>Kurnool</city_muncipality>
+<district>Kurnool</district>
+<latitude/>
+<longitude/>
+<pin_code>518003</pin_code>
+<state>Andhra Pradesh</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:30:58</sys_created_on>
+<sys_id>94e3657e043c13107f4427299b27f061</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:30:58</sys_updated_on>
+<ward_number/>
+<zone/>
+</x_snc_smart_urba_0_service_area>
+<x_snc_smart_urba_0_service_area action="INSERT_OR_UPDATE">
+<active>false</active>
+<area_name>Ashok Nagar</area_name>
+<city_muncipality>Kurnool</city_muncipality>
+<district>Kurnool</district>
+<latitude/>
+<longitude/>
+<pin_code>518002</pin_code>
+<state>Andhra Pradesh</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:31:33</sys_created_on>
+<sys_id>28142d7e043c13107f4427299b27f02f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:31:33</sys_updated_on>
+<ward_number/>
+<zone/>
+</x_snc_smart_urba_0_service_area>
+<x_snc_smart_urba_0_service_area action="INSERT_OR_UPDATE">
+<active>false</active>
+<area_name>Nandyal Road</area_name>
+<city_muncipality>Kurnool</city_muncipality>
+<district>Kurnool</district>
+<latitude/>
+<longitude/>
+<pin_code>518002</pin_code>
+<state>Andhra Pradesh</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:32:06</sys_created_on>
+<sys_id>e83421be043c13107f4427299b27f04f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:32:06</sys_updated_on>
+<ward_number/>
+<zone/>
+</x_snc_smart_urba_0_service_area>
+</unload>
