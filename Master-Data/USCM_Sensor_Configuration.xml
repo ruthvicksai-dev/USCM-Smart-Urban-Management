@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-10 09:48:43">
+<x_snc_smart_urba_0_sensor_configuration action="INSERT_OR_UPDATE">
+<active>true</active>
+<auto_generate_complaint>true</auto_generate_complaint>
+<lower_critical_threshold>15</lower_critical_threshold>
+<lower_warning_threshold>25</lower_warning_threshold>
+<sensor_id>SNS-WATER-001</sensor_id>
+<sensor_type>water_level</sensor_type>
+<service_asset display_value="Old Town Water Tank">afe7a9b6047c13107f4427299b27f02c</service_asset>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:22:45</sys_created_on>
+<sys_id>173ff284c18513107f4425e1218ced7d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:22:45</sys_updated_on>
+<unit>%</unit>
+<upper_critical_threshold>95</upper_critical_threshold>
+<upper_warning_threshold>85</upper_warning_threshold>
+</x_snc_smart_urba_0_sensor_configuration>
+</unload>
