@@ -1,0 +1,683 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-10 10:06:29">
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.uscm_worker" name="x_snc_smart_urba_0.uscm_worker">9332eac7b4b813107f440155239a4547</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:46:48</sys_created_on>
+<sys_id>0683a203b4f813107f440155239a4516</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:46:48</sys_updated_on>
+<user display_value="USCM Water Worker 1">28fe8e07b47013107f440155239a45a7</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:57:51</sys_created_on>
+<sys_id>0bc3be0fb43053107f440155239a452e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:57:51</sys_updated_on>
+<user display_value="USCM Roads Worker 1">62b09683b4b013107f440155239a453f</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 04:59:51</sys_created_on>
+<sys_id>1189819dd4c113107f44c638f3ceb51b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 04:59:51</sys_updated_on>
+<user display_value="USCM Test Water Officer">9b19455dd4c113107f44c638f3ceb540</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.department_officer" name="x_snc_smart_urba_0.department_officer">aa93057a04b013107f4427299b27f093</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:10:43</sys_created_on>
+<sys_id>23b67ac3b47053107f440155239a456a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:10:43</sys_updated_on>
+<user display_value="USCM Maintenance Officer">6896f2c3b47053107f440155239a455a</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:56:32</sys_created_on>
+<sys_id>2773f20fb43053107f440155239a452a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:56:32</sys_updated_on>
+<user display_value="USCM Maintenance Worker 1">13d1160fb4b013107f440155239a45b2</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.uscm_worker" name="x_snc_smart_urba_0.uscm_worker">9332eac7b4b813107f440155239a4547</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:49:29</sys_created_on>
+<sys_id>2924a607b4f813107f440155239a453e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:49:29</sys_updated_on>
+<user display_value="USCM Water Worker 3">7c201a4fb47013107f440155239a4535</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.uscm_worker" name="x_snc_smart_urba_0.uscm_worker">9332eac7b4b813107f440155239a4547</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:51:28</sys_created_on>
+<sys_id>2a9426c7b4f813107f440155239a45b6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:51:28</sys_updated_on>
+<user display_value="USCM Electrical Worker 1">60915a0fb47013107f440155239a459c</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:56:32</sys_created_on>
+<sys_id>2b73f20fb43053107f440155239a4529</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:56:32</sys_updated_on>
+<user display_value="USCM Maintenance Worker 3">f202164fb4b013107f440155239a45c5</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:57:21</sys_created_on>
+<sys_id>2ba3ba0fb43053107f440155239a4578</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:57:21</sys_updated_on>
+<user display_value="USCM Electrical Worker 1">60915a0fb47013107f440155239a459c</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:58:26</sys_created_on>
+<sys_id>2fe3b24fb43053107f440155239a455b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:58:26</sys_updated_on>
+<user display_value="USCM Sanitation Worker 1">7a405e4fb47013107f440155239a450e</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.department_officer" name="x_snc_smart_urba_0.department_officer">aa93057a04b013107f4427299b27f093</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:05:21</sys_created_on>
+<sys_id>3085fa03b47053107f440155239a4554</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:05:21</sys_updated_on>
+<user display_value="USCM Water Officer">32557603b47053107f440155239a4501</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:05:49</sys_created_on>
+<sys_id>3395be03b47053107f440155239a45ef</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:05:49</sys_updated_on>
+<user display_value="USCM Water Officer">32557603b47053107f440155239a4501</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:58:43</sys_created_on>
+<sys_id>33f3764fb43053107f440155239a4508</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:58:43</sys_updated_on>
+<user display_value="USCM Water Worker 3">7c201a4fb47013107f440155239a4535</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.department_officer" name="x_snc_smart_urba_0.department_officer">aa93057a04b013107f4427299b27f093</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:08:25</sys_created_on>
+<sys_id>35363683b47053107f440155239a45f5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:08:25</sys_updated_on>
+<user display_value="USCM Roads Officer">6916fe43b47053107f440155239a456b</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:58:43</sys_created_on>
+<sys_id>37f3764fb43053107f440155239a4507</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:58:43</sys_updated_on>
+<user display_value="USCM Water Worker 2">82ff860fb47013107f440155239a452e</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.user" name="x_snc_smart_urba_0.user">7693057a04b013107f4427299b27f0e6</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:03:05</sys_created_on>
+<sys_id>3bf4f6cfb43053107f440155239a4551</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:03:05</sys_updated_on>
+<user display_value="USCM Citizen 1">13b4be8fb43053107f440155239a4542</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.department_officer" name="x_snc_smart_urba_0.department_officer">aa93057a04b013107f4427299b27f093</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:09:30</sys_created_on>
+<sys_id>3d76be43b47053107f440155239a4590</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:09:30</sys_updated_on>
+<user display_value="USCM Sanitation Officer">59567a83b47053107f440155239a4540</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:09:44</sys_created_on>
+<sys_id>4186b2c3b47053107f440155239a4569</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:09:44</sys_updated_on>
+<user display_value="USCM Sanitation Officer">59567a83b47053107f440155239a4540</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:57:51</sys_created_on>
+<sys_id>43c3be0fb43053107f440155239a4530</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:57:51</sys_updated_on>
+<user display_value="USCM Roads Worker 2">57519ac7b4b013107f440155239a45fd</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.department_officer" name="x_snc_smart_urba_0.department_officer">aa93057a04b013107f4427299b27f093</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:07:08</sys_created_on>
+<sys_id>43e5fa43b47053107f440155239a4585</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:07:08</sys_updated_on>
+<user display_value="USCM Electrical Officer">b3b53643b47053107f440155239a45b9</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:57:51</sys_created_on>
+<sys_id>47c3be0fb43053107f440155239a452f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:57:51</sys_updated_on>
+<user display_value="USCM Roads Worker 3">35711e0bb4b013107f440155239a459e</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.iot_integration" name="x_snc_smart_urba_0.iot_integration">38ce1a03b47813107f440155239a4526</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:42:43</sys_created_on>
+<sys_id>499c4477d93c13107f44efbf13f045ec</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:42:43</sys_updated_on>
+<user display_value="USCM IoT Integration">961c04b3d93c13107f44efbf13f045ae</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.uscm_worker" name="x_snc_smart_urba_0.uscm_worker">9332eac7b4b813107f440155239a4547</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:50:37</sys_created_on>
+<sys_id>52642287b4f813107f440155239a45b1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:50:37</sys_updated_on>
+<user display_value="USCM Roads Worker 2">57519ac7b4b013107f440155239a45fd</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.uscm_worker" name="x_snc_smart_urba_0.uscm_worker">9332eac7b4b813107f440155239a4547</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:52:12</sys_created_on>
+<sys_id>5dc4e60bb4f813107f440155239a4515</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:52:12</sys_updated_on>
+<user display_value="USCM Electrical Worker 3">ecc116cbb4b013107f440155239a459c</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.uscm_worker" name="x_snc_smart_urba_0.uscm_worker">9332eac7b4b813107f440155239a4547</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:50:09</sys_created_on>
+<sys_id>5f44a647b4f813107f440155239a4557</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:50:09</sys_updated_on>
+<user display_value="USCM Roads Worker 1">62b09683b4b013107f440155239a453f</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:57:21</sys_created_on>
+<sys_id>63a3ba0fb43053107f440155239a457a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:57:21</sys_updated_on>
+<user display_value="USCM Electrical Worker 2">7aa1d68bb4b013107f440155239a45f5</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:58:26</sys_created_on>
+<sys_id>63e3b24fb43053107f440155239a455b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:58:26</sys_updated_on>
+<user display_value="USCM Sanitation Worker 2">46705203b4b013107f440155239a4523</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:57:21</sys_created_on>
+<sys_id>67a3ba0fb43053107f440155239a4579</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:57:21</sys_updated_on>
+<user display_value="USCM Electrical Worker 3">ecc116cbb4b013107f440155239a459c</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:58:26</sys_created_on>
+<sys_id>67e3b24fb43053107f440155239a455a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:58:26</sys_updated_on>
+<user display_value="USCM Sanitation Worker 3">65901643b4b013107f440155239a4590</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.uscm_worker" name="x_snc_smart_urba_0.uscm_worker">9332eac7b4b813107f440155239a4547</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:49:03</sys_created_on>
+<sys_id>97046ac3b4f813107f440155239a4594</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:49:03</sys_updated_on>
+<user display_value="USCM Water Worker 2">82ff860fb47013107f440155239a452e</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.supervisor" name="x_snc_smart_urba_0.supervisor">a293057a04b013107f4427299b27f058</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:12:12</sys_created_on>
+<sys_id>99177607b47053107f440155239a45c7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:12:12</sys_updated_on>
+<user display_value="USCM Supervisor">29d67ec3b47053107f440155239a45de</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:10:55</sys_created_on>
+<sys_id>a2c6fac3b47053107f440155239a45f2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:10:55</sys_updated_on>
+<user display_value="USCM Maintenance Officer">6896f2c3b47053107f440155239a455a</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.uscm_worker" name="x_snc_smart_urba_0.uscm_worker">9332eac7b4b813107f440155239a4547</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:51:00</sys_created_on>
+<sys_id>a3742a47b4f813107f440155239a45e8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:51:00</sys_updated_on>
+<user display_value="USCM Roads Worker 3">35711e0bb4b013107f440155239a459e</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.uscm_worker" name="x_snc_smart_urba_0.uscm_worker">9332eac7b4b813107f440155239a4547</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:51:48</sys_created_on>
+<sys_id>a3a4eec7b4f813107f440155239a45b6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:51:48</sys_updated_on>
+<user display_value="USCM Electrical Worker 2">7aa1d68bb4b013107f440155239a45f5</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:08:38</sys_created_on>
+<sys_id>c946b683b47053107f440155239a45d9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:08:38</sys_updated_on>
+<user display_value="USCM Roads Officer">6916fe43b47053107f440155239a456b</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:07:22</sys_created_on>
+<sys_id>def57e43b47053107f440155239a4547</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:07:22</sys_updated_on>
+<user display_value="USCM Electrical Officer">b3b53643b47053107f440155239a45b9</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.user" name="x_snc_smart_urba_0.user">7693057a04b013107f4427299b27f0e6</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:04:18</sys_created_on>
+<sys_id>e545f203b47053107f440155239a451e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:04:18</sys_updated_on>
+<user display_value="USCM Citizen 2">a425becfb43053107f440155239a459b</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:56:32</sys_created_on>
+<sys_id>eb73f20fb43053107f440155239a4528</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:56:32</sys_updated_on>
+<user display_value="USCM Maintenance Worker 2">a1f19e0fb4b013107f440155239a45b0</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count/>
+<inh_map/>
+<inherited>false</inherited>
+<role display_value="x_snc_smart_urba_0.department_officer" name="x_snc_smart_urba_0.department_officer">aa93057a04b013107f4427299b27f093</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 04:59:28</sys_created_on>
+<sys_id>f369cd5dd4c113107f44c638f3ceb55e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 04:59:28</sys_updated_on>
+<user display_value="USCM Test Water Officer">9b19455dd4c113107f44c638f3ceb540</user>
+</sys_user_has_role>
+<sys_user_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<included_in_role display_value=""/>
+<included_in_role_instance display_value=""/>
+<inh_count>1</inh_count>
+<inh_map>cdbd68059f0002003d5c77a0942e70ec</inh_map>
+<inherited>true</inherited>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<state>active</state>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:58:43</sys_created_on>
+<sys_id>fbf3764fb43053107f440155239a4508</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:58:43</sys_updated_on>
+<user display_value="USCM Water Worker 1">28fe8e07b47013107f440155239a45a7</user>
+</sys_user_has_role>
+</unload>
