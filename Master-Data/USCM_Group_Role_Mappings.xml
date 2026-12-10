@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-10 10:04:55">
+<sys_group_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<group display_value="USCM - General Maintenance" name="USCM - General Maintenance">e91275ba04bc13107f4427299b27f081</group>
+<inherits>true</inherits>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:56:31</sys_created_on>
+<sys_id>2b73f20fb43053107f440155239a4525</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:56:31</sys_updated_on>
+</sys_group_has_role>
+<sys_group_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<group display_value="USCM - Electrical" name="USCM - Electrical">9bf1b1ba04bc13107f4427299b27f0f7</group>
+<inherits>true</inherits>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:57:21</sys_created_on>
+<sys_id>2fa37a0fb43053107f440155239a45c8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:57:21</sys_updated_on>
+</sys_group_has_role>
+<sys_group_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<group display_value="USCM - Roads" name="USCM - Roads">abe1b1ba04bc13107f4427299b27f012</group>
+<inherits>true</inherits>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:57:51</sys_created_on>
+<sys_id>8fc3be0fb43053107f440155239a452c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:57:51</sys_updated_on>
+</sys_group_has_role>
+<sys_group_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<group display_value="USCM - Sanitation" name="USCM - Sanitation">c661fd3a04bc13107f4427299b27f07f</group>
+<inherits>true</inherits>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:58:26</sys_created_on>
+<sys_id>ebe3b24fb43053107f440155239a4558</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:58:26</sys_updated_on>
+</sys_group_has_role>
+<sys_group_has_role action="INSERT_OR_UPDATE">
+<granted_by display_value="">not-applicable</granted_by>
+<group display_value="USCM - Water Supply" name="USCM - Water Supply">72b079f604bc13107f4427299b27f0bb</group>
+<inherits>true</inherits>
+<role display_value="x_snc_smart_urba_0.field_worker" name="x_snc_smart_urba_0.field_worker">a693057a04b013107f4427299b27f0b3</role>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:58:43</sys_created_on>
+<sys_id>f3f3764fb43053107f440155239a4505</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:58:43</sys_updated_on>
+</sys_group_has_role>
+</unload>
