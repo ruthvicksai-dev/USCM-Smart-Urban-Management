@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-10 09:10:54">
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Water">935949be043413107f4427299b27f0e0</service_category>
+<subcategory_code>WATER_LEAKAGE</subcategory_code>
+<subcategory_name>Water Leakage</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:31:14</sys_created_on>
+<sys_id>022ad6a9554113107f44738ff397860e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:31:14</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Water">935949be043413107f4427299b27f0e0</service_category>
+<subcategory_code>WATER_SUPPLY</subcategory_code>
+<subcategory_name>Water Supply Interruption</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:31:38</sys_created_on>
+<sys_id>0c5adea9554113107f44738ff39786ac</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:31:38</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Water">935949be043413107f4427299b27f0e0</service_category>
+<subcategory_code>WATER_PRESSURE</subcategory_code>
+<subcategory_name>Low Water Pressure</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:32:08</sys_created_on>
+<sys_id>296a92e9554113107f44738ff397864c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:32:08</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Water">935949be043413107f4427299b27f0e0</service_category>
+<subcategory_code>WATER_CONTAMINATION</subcategory_code>
+<subcategory_name>Water Contamination</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:32:35</sys_created_on>
+<sys_id>a18a96e9554113107f44738ff3978617</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:32:35</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Water">935949be043413107f4427299b27f0e0</service_category>
+<subcategory_code>WATER_PIPELINE</subcategory_code>
+<subcategory_name>Pipeline Damage</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:32:55</sys_created_on>
+<sys_id>03aa9ae9554113107f44738ff39786b6</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:33:18</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Water">935949be043413107f4427299b27f0e0</service_category>
+<subcategory_code>WATER_OTHER</subcategory_code>
+<subcategory_name>Other</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:33:50</sys_created_on>
+<sys_id>29ca9ee9554113107f44738ff397867a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:33:50</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Roads">92f2a9fa043c13107f4427299b27f0c5</service_category>
+<subcategory_code>ROADS_POTHOLE</subcategory_code>
+<subcategory_name>Potholes</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:34:38</sys_created_on>
+<sys_id>c7ea922d554113107f44738ff3978689</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:34:38</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Roads">92f2a9fa043c13107f4427299b27f0c5</service_category>
+<subcategory_code>ROADS_DAMAGE</subcategory_code>
+<subcategory_name>Road Damage</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:35:09</sys_created_on>
+<sys_id>642bd62d554113107f44738ff39786cd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:35:09</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Roads">92f2a9fa043c13107f4427299b27f0c5</service_category>
+<subcategory_code>ROADS_WATERLOGGING</subcategory_code>
+<subcategory_name>Waterlogging</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:35:35</sys_created_on>
+<sys_id>213bda2d554113107f44738ff39786c5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:35:35</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Roads">92f2a9fa043c13107f4427299b27f0c5</service_category>
+<subcategory_code>ROADS_FOOTPATH</subcategory_code>
+<subcategory_name>Damaged Footpath</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:36:01</sys_created_on>
+<sys_id>2b4b9e2d554113107f44738ff3978634</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:36:01</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Roads">92f2a9fa043c13107f4427299b27f0c5</service_category>
+<subcategory_code>ROADS_SIGN</subcategory_code>
+<subcategory_name>Damaged Road Sign</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:36:27</sys_created_on>
+<sys_id>316b526d554113107f44738ff39786a5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:36:27</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Roads">92f2a9fa043c13107f4427299b27f0c5</service_category>
+<subcategory_code>ROADS_OTHER</subcategory_code>
+<subcategory_name>Other</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:36:55</sys_created_on>
+<sys_id>dc8b166d554113107f44738ff3978618</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:36:55</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Power">44e229fa043c13107f4427299b27f040</service_category>
+<subcategory_code>POWER_OUTAGE</subcategory_code>
+<subcategory_name>Power Outage</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:40:14</sys_created_on>
+<sys_id>493c5ead554113107f44738ff3978698</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:40:14</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Power">44e229fa043c13107f4427299b27f040</service_category>
+<subcategory_code>POWER_STREETLIGHT</subcategory_code>
+<subcategory_name>Streetlight Failure</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:40:42</sys_created_on>
+<sys_id>1c6c16ad554113107f44738ff397868c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:40:42</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Power">44e229fa043c13107f4427299b27f040</service_category>
+<subcategory_code>POWER_TRANSFORMER</subcategory_code>
+<subcategory_name>Transformer Failure</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:41:14</sys_created_on>
+<sys_id>0d8c56ed554113107f44738ff39786ee</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:41:14</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Power">44e229fa043c13107f4427299b27f040</service_category>
+<subcategory_code>POWER_WIRING</subcategory_code>
+<subcategory_name>Exposed Electrical Wiring</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:42:13</sys_created_on>
+<sys_id>d7bc5eed554113107f44738ff3978644</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:42:13</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Power">44e229fa043c13107f4427299b27f040</service_category>
+<subcategory_code>POWER_OTHER</subcategory_code>
+<subcategory_name>Other</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:42:36</sys_created_on>
+<sys_id>7ddc5221558113107f44738ff397864a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:42:36</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+<x_snc_smart_urba_0_service_subcategory action="INSERT_OR_UPDATE">
+<active>true</active>
+<description/>
+<service_category display_value="Power">44e229fa043c13107f4427299b27f040</service_category>
+<subcategory_code>POWER_POLE</subcategory_code>
+<subcategory_name>Damaged Electric Pole</subcategory_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:41:44</sys_created_on>
+<sys_id>e4ac5aed554113107f44738ff39786ee</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 06:04:13</sys_updated_on>
+</x_snc_smart_urba_0_service_subcategory>
+</unload>
