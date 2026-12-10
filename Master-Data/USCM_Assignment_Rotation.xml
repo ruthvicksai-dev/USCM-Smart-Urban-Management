@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-10 09:55:24">
+<x_snc_smart_urba_0_uscm_assignment_rotation action="INSERT_OR_UPDATE">
+<assignment_group display_value="USCM - Sanitation" name="USCM - Sanitation">c661fd3a04bc13107f4427299b27f07f</assignment_group>
+<next_worker_index>0</next_worker_index>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:34:52</sys_created_on>
+<sys_id>61c0ae4fb47813107f440155239a45dd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:34:52</sys_updated_on>
+</x_snc_smart_urba_0_uscm_assignment_rotation>
+<x_snc_smart_urba_0_uscm_assignment_rotation action="INSERT_OR_UPDATE">
+<assignment_group display_value="USCM - General Maintenance" name="USCM - General Maintenance">e91275ba04bc13107f4427299b27f081</assignment_group>
+<next_worker_index>0</next_worker_index>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:35:52</sys_created_on>
+<sys_id>480166cfb47813107f440155239a45dc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:35:52</sys_updated_on>
+</x_snc_smart_urba_0_uscm_assignment_rotation>
+<x_snc_smart_urba_0_uscm_assignment_rotation action="INSERT_OR_UPDATE">
+<assignment_group display_value="USCM - Electrical" name="USCM - Electrical">9bf1b1ba04bc13107f4427299b27f0f7</assignment_group>
+<next_worker_index>0</next_worker_index>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:35:15</sys_created_on>
+<sys_id>0ad0268fb47813107f440155239a45f8</sys_id>
+<sys_mod_count>18</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 11:05:59</sys_updated_on>
+</x_snc_smart_urba_0_uscm_assignment_rotation>
+<x_snc_smart_urba_0_uscm_assignment_rotation action="INSERT_OR_UPDATE">
+<assignment_group display_value="USCM - Water Supply" name="USCM - Water Supply">72b079f604bc13107f4427299b27f0bb</assignment_group>
+<next_worker_index>1</next_worker_index>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:34:42</sys_created_on>
+<sys_id>28a0ee0fb47813107f440155239a457d</sys_id>
+<sys_mod_count>28</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 05:26:23</sys_updated_on>
+</x_snc_smart_urba_0_uscm_assignment_rotation>
+<x_snc_smart_urba_0_uscm_assignment_rotation action="INSERT_OR_UPDATE">
+<assignment_group display_value="USCM - Roads" name="USCM - Roads">abe1b1ba04bc13107f4427299b27f012</assignment_group>
+<next_worker_index>1</next_worker_index>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:35:00</sys_created_on>
+<sys_id>48d0a28fb47813107f440155239a45f1</sys_id>
+<sys_mod_count>19</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 11:46:08</sys_updated_on>
+</x_snc_smart_urba_0_uscm_assignment_rotation>
+</unload>
