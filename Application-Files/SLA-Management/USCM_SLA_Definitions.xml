@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 11:15:06">
+<contract_sla action="INSERT_OR_UPDATE">
+<active>true</active>
+<adv_condition_type>none</adv_condition_type>
+<cancel_condition table="x_snc_smart_urba_0_urban_service_issue">state=7^EQ<item goto="false" or="false" field="state" endquery="false" value="7" operator="=" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</cancel_condition>
+<collection>x_snc_smart_urba_0_urban_service_issue</collection>
+<condition_class display_value=""/>
+<duration>1970-01-01 04:00:00</duration>
+<duration_type display_value=""/>
+<enable_logging>false</enable_logging>
+<flow display_value="Default SLA flow">828f267973333300e289235f04f6a7a3</flow>
+<name>USCM - Complaint Response SLA</name>
+<pause_condition table="x_snc_smart_urba_0_urban_service_issue"/>
+<relative_duration_works_on>Task record</relative_duration_works_on>
+<reset_action>cancel</reset_action>
+<reset_condition table="x_snc_smart_urba_0_urban_service_issue"/>
+<resume_condition table="x_snc_smart_urba_0_urban_service_issue"/>
+<retroactive>false</retroactive>
+<retroactive_pause>true</retroactive_pause>
+<schedule display_value="8-5 weekdays">08fcd0830a0a0b2600079f56b1adb9ae</schedule>
+<schedule_source>sla_definition</schedule_source>
+<schedule_source_field/>
+<set_start_to/>
+<start_condition table="x_snc_smart_urba_0_urban_service_issue">state=1^EQ<item goto="false" or="false" field="state" endquery="false" value="1" operator="=" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</start_condition>
+<stop_condition table="x_snc_smart_urba_0_urban_service_issue">state=12^EQ<item goto="false" or="false" field="state" endquery="false" value="12" operator="=" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</stop_condition>
+<sys_class_name>contract_sla</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 07:24:10</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>cb4ed84d044513107f4470eb95159992</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>USCM - Complaint Response SLA</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>contract_sla_cb4ed84d044513107f4470eb95159992</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 10:06:43</sys_updated_on>
+<target>response</target>
+<timezone/>
+<timezone_source>task.caller_id.time_zone</timezone_source>
+<type>SLA</type>
+<vendor display_value=""/>
+<when_to_cancel>on_condition</when_to_cancel>
+<when_to_resume>on_condition</when_to_resume>
+<workflow display_value=""/>
+</contract_sla>
+<contract_sla action="INSERT_OR_UPDATE">
+<active>true</active>
+<adv_condition_type>none</adv_condition_type>
+<cancel_condition table="x_snc_smart_urba_0_urban_service_issue">state=7^EQ<item goto="false" or="false" field="state" endquery="false" value="7" operator="=" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</cancel_condition>
+<collection>x_snc_smart_urba_0_urban_service_issue</collection>
+<condition_class display_value=""/>
+<duration>1970-01-04 00:00:00</duration>
+<duration_type display_value=""/>
+<enable_logging>false</enable_logging>
+<flow display_value="Default SLA flow">828f267973333300e289235f04f6a7a3</flow>
+<name>USCM - Complaint Resolution SLA</name>
+<pause_condition table="x_snc_smart_urba_0_urban_service_issue"/>
+<relative_duration_works_on>Task record</relative_duration_works_on>
+<reset_action>cancel</reset_action>
+<reset_condition table="x_snc_smart_urba_0_urban_service_issue"/>
+<resume_condition table="x_snc_smart_urba_0_urban_service_issue"/>
+<retroactive>false</retroactive>
+<retroactive_pause>true</retroactive_pause>
+<schedule display_value="8-5 weekdays">08fcd0830a0a0b2600079f56b1adb9ae</schedule>
+<schedule_source>sla_definition</schedule_source>
+<schedule_source_field/>
+<set_start_to/>
+<start_condition table="x_snc_smart_urba_0_urban_service_issue">state=1^EQ<item goto="false" or="false" field="state" endquery="false" value="1" operator="=" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</start_condition>
+<stop_condition table="x_snc_smart_urba_0_urban_service_issue">state=3^EQ<item goto="false" or="false" field="state" endquery="false" value="3" operator="=" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</stop_condition>
+<sys_class_name>contract_sla</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 07:29:09</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>b041a0c1048513107f4470eb9515997a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM - Complaint Resolution SLA</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>contract_sla_b041a0c1048513107f4470eb9515997a</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 07:29:09</sys_updated_on>
+<target>resolution</target>
+<timezone/>
+<timezone_source>task.caller_id.time_zone</timezone_source>
+<type>SLA</type>
+<vendor display_value=""/>
+<when_to_cancel>on_condition</when_to_cancel>
+<when_to_resume>on_condition</when_to_resume>
+<workflow display_value=""/>
+</contract_sla>
+</unload>
