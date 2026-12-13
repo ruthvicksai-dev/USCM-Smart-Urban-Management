@@ -1,0 +1,1880 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:48:28">
+<sp_instance_menu action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value=""/>
+<sp_widget display_value="Header Menu">5ef595c1cb12020000f8d856634c9c6e</sp_widget>
+<sys_class_name>sp_instance_menu</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 05:22:14</sys_created_on>
+<sys_id>0091b9d0400513107f44361c09103011</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Citizen Navigation Menu</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_menu_0091b9d0400513107f44361c09103011</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 05:22:14</sys_updated_on>
+<title>USCM Citizen Navigation Menu</title>
+<url/>
+<widget_parameters/>
+</sp_instance_menu>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">cbd60c7c344513107f44a44c1268c32c</sp_column>
+<sp_widget display_value="USCM Field Worker Dashboard">5dc4c470344513107f44a44c1268c39f</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 10:52:15</sys_created_on>
+<sys_id>0407c0f8344513107f44a44c1268c39a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_0407c0f8344513107f44a44c1268c39a</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 10:52:15</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">f96cf338044113107f4470eb951599a3</sp_column>
+<sp_widget display_value="USCM My Assigned Complaints">aada3374044113107f4470eb9515999f</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 04:44:40</sys_created_on>
+<sys_id>057c3738044113107f4470eb9515998b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_057c3738044113107f4470eb9515998b</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 04:44:40</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance_ais action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<ai_search_source_filter display_value="Service Portal Catalogs">e1f88209772300102d71af6168106172</ai_search_source_filter>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<disable_all_suggestions>false</disable_all_suggestions>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder/>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<result_count_font_size>md</result_count_font_size>
+<roles/>
+<search_application display_value=""/>
+<search_results_configuration display_value=""/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="2">09b263eefcc153107f4408bfc0cf3dd5</sp_column>
+<sp_widget display_value="Typeahead Search">fa20ec02cb31020000f8d856634c9ce9</sp_widget>
+<spell_check_font_size>xl</spell_check_font_size>
+<sys_class_name>sp_instance_ais</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 13:21:32</sys_created_on>
+<sys_id>05b263eefcc153107f4408bfc0cf3dd9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_ais_05b263eefcc153107f4408bfc0cf3dd9</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 13:21:32</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters><![CDATA[{
+	"title": {
+		"value": "Search Catalog",
+		"displayValue": "Search Catalog"
+	},
+	"placeholder": {
+		"value": "Search Catalog",
+		"displayValue": "Search Catalog"
+	},
+	"color": {
+		"value": "",
+		"displayValue": ""
+	},
+	"glyph": {
+		"value": "",
+		"displayValue": ""
+	},
+	"size": {
+		"value": "",
+		"displayValue": ""
+	},
+	"limit": {
+		"value": null,
+		"displayValue": ""
+	},
+	"contextual_search_sources": {
+		"value": "c96eb1686721220023c82e08f585efff",
+		"displayValue": "Service Catalog"
+	}
+}]]></widget_parameters>
+</sp_instance_ais>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">1952d8027dc913107f44e2907d73bd43</sp_column>
+<sp_widget display_value="USCM Supervisor AI and IoT">188ecc0a7d8913107f44e2907d73bd70</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 08:54:20</sys_created_on>
+<sys_id>2352d8027dc913107f44e2907d73bd4b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_2352d8027dc913107f44e2907d73bd4b</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 08:54:20</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">06c95c81044513107f4470eb951599bb</sp_column>
+<sp_widget display_value="USCM Work Order Details">60e394c5040513107f4470eb95159960</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 06:52:58</sys_created_on>
+<sys_id>24d95c81044513107f4470eb951599c1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_24d95c81044513107f4470eb951599c1</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 06:52:58</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">0c5fa99c40c113107f44361c0910308f</sp_column>
+<sp_widget display_value="USCM Citizen Homepage">113d6d9840c113107f44361c0910303d</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 05:11:29</sys_created_on>
+<sys_id>2a6f2d9c40c113107f44361c091030ef</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_2a6f2d9c40c113107f44361c091030ef</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 05:11:29</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">66dcff27d9b413107f44efbf13f045cb</sp_column>
+<sp_widget display_value="USCM My Complaints">15867befd9f013107f44efbf13f045a0</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:35:40</sys_created_on>
+<sys_id>363d7be7d9b413107f44efbf13f04527</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_363d7be7d9b413107f44efbf13f04527</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 07:35:40</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">59e3a155d4c513107f44c638f3ceb5eb</sp_column>
+<sp_widget display_value="USCM Department Officer Dashboard">41722191d4c513107f44c638f3ceb5c1</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 06:55:19</sys_created_on>
+<sys_id>3cf3a9d1d4c513107f44c638f3ceb5cb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_3cf3a9d1d4c513107f44c638f3ceb5cb</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 06:55:19</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">e0cd08c904c113107f4470eb951599a6</sp_column>
+<sp_widget display_value="USCM My Work Orders">7cd7c8cd048113107f4470eb9515994c</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 06:06:14</sys_created_on>
+<sys_id>402fc08d04c113107f4470eb9515999d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_402fc08d04c113107f4470eb9515999d</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 06:06:14</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">09b263eefcc153107f4408bfc0cf3dcb</sp_column>
+<sp_widget display_value="breadcrumbs">0fb269305b3212000d7ec7ad31f91ae2</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 13:21:31</sys_created_on>
+<sys_id>41b263eefcc153107f4408bfc0cf3dd0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_41b263eefcc153107f4408bfc0cf3dd0</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 13:21:31</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">01b263eefcc153107f4408bfc0cf3de5</sp_column>
+<sp_widget display_value="SC Catalog Item">3c29786e87133200e0ef0cf888cb0bdf</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 13:21:32</sys_created_on>
+<sys_id>4db263eefcc153107f4408bfc0cf3de8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>SC Catalog Item</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_4db263eefcc153107f4408bfc0cf3de8</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 13:21:32</sys_updated_on>
+<title>SC Catalog Item</title>
+<url/>
+<widget_parameters><![CDATA[{
+	"show_add_cart_button": {
+		"value": "true",
+		"displayValue": "true"
+	},
+	"show_field_validation_messages": {
+		"value": "true",
+		"displayValue": "true"
+	},
+	"show_add_to_wishlist_button": {
+		"value": "false",
+		"displayValue": "false"
+	},
+	"display_cart_on_right": {
+		"value": "true",
+		"displayValue": "true"
+	},
+	"show_less_description": {
+		"value": "true",
+		"displayValue": "true"
+	},
+	"hide_delivery_time": {
+		"value": "false",
+		"displayValue": "false"
+	},
+	"is_preview": {
+		"value": "false",
+		"displayValue": "false"
+	}
+}]]></widget_parameters>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">1f18c7bd7d4113107f44e2907d73bd9c</sp_column>
+<sp_widget display_value="USCM Supervisor Complaint Details">9da6c3f97d4113107f44e2907d73bd22</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:30:10</sys_created_on>
+<sys_id>4f284bbd7d4113107f44e2907d73bd96</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_4f284bbd7d4113107f44e2907d73bd96</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:30:10</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">95b263eefcc153107f4408bfc0cf3df7</sp_column>
+<sp_widget display_value="Related Catalog Item">806f40990fab2300b7b2c8337a767e6f</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 13:21:32</sys_created_on>
+<sys_id>51b263eefcc153107f4408bfc0cf3dfb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>Related Items</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_51b263eefcc153107f4408bfc0cf3dfb</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 13:21:32</sys_updated_on>
+<title>Related Items</title>
+<url/>
+<widget_parameters><![CDATA[{
+	"source_table": {
+		"value": "sc_2_sc",
+		"displayValue": "sc_2_sc"
+	},
+	"source_column": {
+		"value": "sc_cat_item",
+		"displayValue": "sc_cat_item"
+	},
+	"target_column": {
+		"value": "related_sc_cat_item",
+		"displayValue": "related_sc_cat_item"
+	},
+	"title": {
+		"value": "Related Items",
+		"displayValue": "Related Items"
+	},
+	"max_number": {
+		"value": 5,
+		"displayValue": "5"
+	},
+	"source_id": {
+		"value": "",
+		"displayValue": ""
+	},
+	"use_full_width": {
+		"value": "false",
+		"displayValue": "false"
+	}
+}]]></widget_parameters>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">31550f397d4113107f44e2907d73bdd0</sp_column>
+<sp_widget display_value="USCM Supervisor Complaints">f1548fb57d4113107f44e2907d73bdf5</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:18:08</sys_created_on>
+<sys_id>66650f397d4113107f44e2907d73bdd5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_66650f397d4113107f44e2907d73bdd5</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:18:08</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">2a1be595d40913107f44c638f3ceb52c</sp_column>
+<sp_widget display_value="USCM Department Complaints">c0e9add1d40913107f44c638f3ceb5ec</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 07:27:08</sys_created_on>
+<sys_id>723b6995d40913107f44c638f3ceb5d6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_723b6995d40913107f44c638f3ceb5d6</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 07:27:08</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">6e120fb17d4113107f44e2907d73bd6c</sp_column>
+<sp_widget display_value="USCM Supervisor Dashboard">cede763d7d0113107f44e2907d73bdce</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:03:58</sys_created_on>
+<sys_id>83228fb17d4113107f44e2907d73bd75</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_83228fb17d4113107f44e2907d73bd75</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:03:58</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">30097baafc8553107f4408bfc0cf3de1</sp_column>
+<sp_widget display_value="USCM Supervisor Citizen Feedback">62533beefc4553107f4408bfc0cf3d3e</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 14:59:12</sys_created_on>
+<sys_id>8419fbaafc8553107f4408bfc0cf3d68</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_8419fbaafc8553107f4408bfc0cf3d68</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 14:59:12</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">761b43357d8113107f44e2907d73bdba</sp_column>
+<sp_widget display_value="USCM Supervisor Work Orders">c3c947717d8113107f44e2907d73bd4a</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:43:05</sys_created_on>
+<sys_id>842b43357d8113107f44e2907d73bdbf</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_842b43357d8113107f44e2907d73bdbf</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:43:05</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">04a44a59d4c913107f44c638f3ceb5e8</sp_column>
+<sp_widget display_value="USCM Department Work Orders">f4a14ed1d4c913107f44c638f3ceb5c4</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 09:18:22</sys_created_on>
+<sys_id>8cb4ca59d4c913107f44c638f3ceb597</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_8cb4ca59d4c913107f44c638f3ceb597</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 09:18:22</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">8cef77fc044113107f4470eb9515991f</sp_column>
+<sp_widget display_value="USCM Worker Complaint Details">b06e3b3c044113107f4470eb951599a2</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 04:59:53</sys_created_on>
+<sys_id>8cfff7fc044113107f4470eb95159919</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_8cfff7fc044113107f4470eb95159919</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 04:59:53</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">652aeaad55c113107f44738ff39786f7</sp_column>
+<sp_widget display_value="USCM Department Complaint Details">33b8622d55c113107f44738ff39786ae</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 06:40:37</sys_created_on>
+<sys_id>8f2aeaad55c113107f44738ff39786fc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_8f2aeaad55c113107f44738ff39786fc</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 06:40:37</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">d23d0699d40d13107f44c638f3ceb526</sp_column>
+<sp_widget display_value="USCM Field Worker Monitoring">05f94215d40d13107f44c638f3ceb57b</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 09:55:47</sys_created_on>
+<sys_id>904d4699d40d13107f44c638f3ceb510</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_904d4699d40d13107f44c638f3ceb510</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 09:55:47</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">8e449691d4cd13107f44c638f3ceb5fe</sp_column>
+<sp_widget display_value="USCM Department Performance">80f1dad1d48d13107f44c638f3ceb556</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 10:26:55</sys_created_on>
+<sys_id>9064d691d4cd13107f44c638f3ceb509</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_9064d691d4cd13107f44c638f3ceb509</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 10:26:55</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance_menu action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value=""/>
+<sp_widget display_value="Header Menu">5ef595c1cb12020000f8d856634c9c6e</sp_widget>
+<sys_class_name>sp_instance_menu</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 09:34:55</sys_created_on>
+<sys_id>98ce7c8d044913107f4470eb95159903</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Field Worker Navigation Menu</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_menu_98ce7c8d044913107f4470eb95159903</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 09:34:55</sys_updated_on>
+<title>USCM Field Worker Navigation Menu</title>
+<url/>
+<widget_parameters/>
+</sp_instance_menu>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">e6d9d0ce7dc913107f44e2907d73bdab</sp_column>
+<sp_widget display_value="USCM Supervisor Analytics">d349908e7dc913107f44e2907d73bd0e</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 09:27:25</sys_created_on>
+<sys_id>9cf914ce7dc913107f44e2907d73bd22</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_9cf914ce7dc913107f44e2907d73bd22</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 09:27:25</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">65d2fb317dc513107f44e2907d73bdf0</sp_column>
+<sp_widget display_value="USCM Supervisor SLA and Alerts">15e7abf97d4513107f44e2907d73bd83</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 06:37:01</sys_created_on>
+<sys_id>c8f233717dc513107f44e2907d73bd66</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_c8f233717dc513107f44e2907d73bd66</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 06:37:01</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">3ed09bbd7d8113107f44e2907d73bdf9</sp_column>
+<sp_widget display_value="USCM Supervisor Work Order Details">f9abcf357d8113107f44e2907d73bdf8</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 04:08:20</sys_created_on>
+<sys_id>cee0dbbd7d8113107f44e2907d73bd41</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_cee0dbbd7d8113107f44e2907d73bd41</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 04:08:20</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">2f5367f17d4513107f44e2907d73bd06</sp_column>
+<sp_widget display_value="USCM Supervisor Workforce">ab30a73d7d0513107f44e2907d73bd39</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 05:29:29</sys_created_on>
+<sys_id>f273e7f17d4513107f44e2907d73bda4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_f273e7f17d4513107f44e2907d73bda4</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 05:29:29</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance_menu action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value=""/>
+<sp_widget display_value="Header Menu">5ef595c1cb12020000f8d856634c9c6e</sp_widget>
+<sys_class_name>sp_instance_menu</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 09:05:17</sys_created_on>
+<sys_id>f4ea0321550913107f44738ff39786ea</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Department Officer Menu</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_menu_f4ea0321550913107f44738ff39786ea</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 09:05:17</sys_updated_on>
+<title>USCM Department Officer Menu</title>
+<url/>
+<widget_parameters/>
+</sp_instance_menu>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">c40708b3d9b813107f44efbf13f0450e</sp_column>
+<sp_widget display_value="USCM Complaint Details">55e100f3d93813107f44efbf13f045f6</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:18:36</sys_created_on>
+<sys_id>f7078cb3d9b813107f44efbf13f04535</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_f7078cb3d9b813107f44efbf13f04535</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:18:36</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>1</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">eadd17397d0513107f44e2907d73bd6d</sp_column>
+<sp_widget display_value="USCM Supervisor Departments">597c9b357d0513107f44e2907d73bdf3</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 05:09:45</sys_created_on>
+<sys_id>fdfe97b97d0513107f44e2907d73bd43</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_fdfe97b97d0513107f44e2907d73bd43</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 05:09:45</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>2</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">01b263eefcc153107f4408bfc0cf3de5</sp_column>
+<sp_widget display_value="SC Scroll to top">9cfd91940b4103002600425663673a31</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 13:21:32</sys_created_on>
+<sys_id>0db263eefcc153107f4408bfc0cf3dec</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_0db263eefcc153107f4408bfc0cf3dec</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 13:21:32</sys_updated_on>
+<title/>
+<url/>
+<widget_parameters/>
+</sp_instance>
+<sp_instance action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced_placeholder_dimensions>false</advanced_placeholder_dimensions>
+<async_load>false</async_load>
+<async_load_device_type>desktop,tablet,mobile</async_load_device_type>
+<async_load_trigger>viewport</async_load_trigger>
+<class_name/>
+<color>default</color>
+<css/>
+<glyph/>
+<id/>
+<order>2</order>
+<placeholder_dimensions>{	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}</placeholder_dimensions>
+<placeholder_dimensions_script><![CDATA[function evaluateConfig(options) { return {	"mobile": {		"height": "250px",		"width": "100%"	},	"desktop": {		"height": "250px",		"width": "100%"	},	"tablet": {		"height": "250px",		"width": "100%"	}}; }]]></placeholder_dimensions_script>
+<placeholder_template>&lt;!-- 
+	AngularJS template with configurable options.
+	Use the `options` object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&lt;div ng-if="options.maxRowCount === 10"&gt;&lt;/div&gt;
+	The `skeleton-container` class is used for loading placeholders.
+--&gt;
+	&lt;div class="skeleton-container"&gt;
+	&lt;!-- Header Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-header"&gt;&lt;/div&gt;
+	&lt;!-- Body Skeleton --&gt;
+	&lt;div class="skeleton-box skeleton-line"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line small"&gt;&lt;/div&gt;
+	&lt;div class="skeleton-box skeleton-line medium"&gt;&lt;/div&gt;
+&lt;/div&gt;</placeholder_template>
+<preserve_placeholder_size>false</preserve_placeholder_size>
+<roles/>
+<short_description/>
+<size>md</size>
+<sp_column display_value="1">95b263eefcc153107f4408bfc0cf3df7</sp_column>
+<sp_widget display_value="Knowledge Related Articles">a8874e5bdb18330076e757a0cf961939</sp_widget>
+<sys_class_name>sp_instance</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 13:21:32</sys_created_on>
+<sys_id>11b263eefcc153107f4408bfc0cf3dff</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>Related Articles</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_instance_11b263eefcc153107f4408bfc0cf3dff</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 13:21:32</sys_updated_on>
+<title>Related Articles</title>
+<url/>
+<widget_parameters><![CDATA[{
+       "table": {
+              "value": "kb_knowledge",
+              "displayValue": "kb_knowledge"
+       },
+       "display_field": {
+              "value": "",
+              "displayValue": ""
+       },
+       "secondary_fields": {
+              "value": "sys_view_count,rating",
+              "displayValue": "sys_view_count,rating"
+       },
+       "max_records": {
+              "value": "5",
+              "displayValue": "5"
+       },
+       "always_show": {
+              "value": "false",
+              "displayValue": "false"
+       },
+       "show_secondary_fields_label": {
+              "value": "",
+              "displayValue": ""
+       },
+       "knowledge_base": {
+              "value": "",
+              "displayValue": ""
+       },
+       "source_table": {
+              "value": "sc_2_kb",
+              "displayValue": "sc_2_kb"
+       },
+       "source_column": {
+              "value": "sc_cat_item",
+              "displayValue": "sc_cat_item"
+       },
+       "target_column": {
+              "value": "kb_knowledge",
+              "displayValue": "kb_knowledge"
+       },
+       "source_id": {
+              "value": "",
+              "displayValue": ""
+       },
+			 "use_full_width": {
+						"value": "false",
+						"displayValue": "false"
+					}
+}]]></widget_parameters>
+</sp_instance>
+</unload>
