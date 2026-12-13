@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:29:16">
+<sys_number action="INSERT_OR_UPDATE">
+<category display_value="Urban Service Issue" name="x_snc_smart_urba_0_urban_service_issue">x_snc_smart_urba_0_urban_service_issue</category>
+<maximum_digits>7</maximum_digits>
+<number>1000</number>
+<prefix>USI</prefix>
+<sys_class_name>sys_number</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:54:37</sys_created_on>
+<sys_id>09ab117e04f813107f4427299b27f095</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USI</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_number_09ab117e04f813107f4427299b27f095</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:54:37</sys_updated_on>
+</sys_number>
+<sys_number action="INSERT_OR_UPDATE">
+<category display_value="Service Asset" name="x_snc_smart_urba_0_service_asset">x_snc_smart_urba_0_service_asset</category>
+<maximum_digits>7</maximum_digits>
+<number>1000</number>
+<prefix>AST</prefix>
+<sys_class_name>sys_number</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:08:43</sys_created_on>
+<sys_id>5821557e04f413107f4427299b27f047</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>AST</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_number_5821557e04f413107f4427299b27f047</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:08:43</sys_updated_on>
+</sys_number>
+</unload>
