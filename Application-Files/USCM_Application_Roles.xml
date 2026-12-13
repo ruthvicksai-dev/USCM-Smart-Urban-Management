@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:19:38">
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description>Monitor department activities and approve work</description>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>xsnoykoX6hQOkL6B6a6Wv0B9N8O5XakXjTPNM7EVcJw=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.supervisor</name>
+<scoped_admin>false</scoped_admin>
+<suffix>supervisor</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:09:10</sys_created_on>
+<sys_id>a293057a04b013107f4427299b27f058</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.supervisor</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_a293057a04b013107f4427299b27f058</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 10:09:10</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description>Citizen access – submit complaints and track requests</description>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>sNON6+UEInNbUvPtp34X7GTz0Qg0/3t4jtGB/Ua9NdM=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.user</name>
+<scoped_admin>false</scoped_admin>
+<suffix>user</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:09:11</sys_created_on>
+<sys_id>7693057a04b013107f4427299b27f0e6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.user</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_7693057a04b013107f4427299b27f0e6</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 10:09:11</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description>View assigned work orders and update repair progress</description>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>WZTRVWU6mTdAhExUUXoo2VRjh8svD+coR7mqzLOMqE8=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.field_worker</name>
+<scoped_admin>false</scoped_admin>
+<suffix>field_worker</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:09:11</sys_created_on>
+<sys_id>a693057a04b013107f4427299b27f0b3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.field_worker</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_a693057a04b013107f4427299b27f0b3</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 10:09:11</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description>Manage complaints and assign work orders</description>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>bmtuasidwiBkMUCfY/N8B36N4M/Z6zlvcx4lDJMGiFU=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.department_officer</name>
+<scoped_admin>false</scoped_admin>
+<suffix>department_officer</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:09:11</sys_created_on>
+<sys_id>aa93057a04b013107f4427299b27f093</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.department_officer</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_aa93057a04b013107f4427299b27f093</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 10:09:11</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description>Full application administration</description>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>9xKTAKa3Z1zR1VjopTx/7uL5Lc5wT5fkFwY5Qh/s7kc=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.admin</name>
+<scoped_admin>false</scoped_admin>
+<suffix>admin</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:09:11</sys_created_on>
+<sys_id>e293057a04b013107f4427299b27f0ba</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.admin</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_e293057a04b013107f4427299b27f0ba</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 10:09:11</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description/>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>blMlKpKKmLjX47ukkN6ngiDyV0i/bekSQFH0LKHk/XU=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.service_category_user</name>
+<scoped_admin>false</scoped_admin>
+<suffix>service_category_user</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:25:42</sys_created_on>
+<sys_id>20674172043413107f4427299b27f0f6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.service_category_user</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_20674172043413107f4427299b27f0f6</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 10:25:42</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description/>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>AzU0f3X1eNUG9s8wjOyII+rrNYaqILG/mm+UI3AL280=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.service_area_user</name>
+<scoped_admin>false</scoped_admin>
+<suffix>service_area_user</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:44:51</sys_created_on>
+<sys_id>41cb817e047413107f4427299b27f098</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.service_area_user</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_41cb817e047413107f4427299b27f098</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 10:44:51</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description/>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>VLZ3eay8TVfiX02yhgiuCmcY7raZ8ZAvlQjXKmTlHcs=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.service_asset_user</name>
+<scoped_admin>false</scoped_admin>
+<suffix>service_asset_user</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:07:43</sys_created_on>
+<sys_id>c40119fa04f413107f4427299b27f00c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.service_asset_user</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_c40119fa04f413107f4427299b27f00c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:07:43</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description/>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>vJfQFwmsHLtF6wjnAsFcSGPTrqKOXgXEU7mTb8XDJLQ=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.urban_service_issue_user</name>
+<scoped_admin>false</scoped_admin>
+<suffix>urban_service_issue_user</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:35:06</sys_created_on>
+<sys_id>194759b204b813107f4427299b27f04e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.urban_service_issue_user</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_194759b204b813107f4427299b27f04e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:35:06</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description>Authorized ingestion of IoT sensor readings through secured REST API endpoints.</description>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>5ZR+7+nQNfSlRWo9ysVXsM4Pf7wJArqNc50LVLL4Xzc=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.iot_integration</name>
+<scoped_admin>false</scoped_admin>
+<suffix>iot_integration</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:26:30</sys_created_on>
+<sys_id>38ce1a03b47813107f440155239a4526</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.iot_integration</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_38ce1a03b47813107f440155239a4526</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:26:30</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description/>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>oyYmNo9/4V8p+sFjdLSJAW4ajkA5LUGWByWyMB5mkXk=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.uscm_assignment_rotation_user</name>
+<scoped_admin>false</scoped_admin>
+<suffix>uscm_assignment_rotation_user</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:32:47</sys_created_on>
+<sys_id>fc50668bb47813107f440155239a4599</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.uscm_assignment_rotation_user</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_fc50668bb47813107f440155239a4599</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:32:47</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description>USCM field worker role for handling department-assigned urban service complaints and related work orders.</description>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>YlJqWlSCL35m4RhIwRyLM5mHEtv++9vXxhiXncvdQF4=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.uscm_worker</name>
+<scoped_admin>false</scoped_admin>
+<suffix>uscm_worker</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:42:25</sys_created_on>
+<sys_id>9332eac7b4b813107f440155239a4547</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.uscm_worker</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_9332eac7b4b813107f440155239a4547</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:42:25</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description/>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>lAp6mPwWpkYygE+GDz97DfQ0PcMuZ68X00GrmjP+420=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.uscm_work_order_user</name>
+<scoped_admin>false</scoped_admin>
+<suffix>uscm_work_order_user</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:06:15</sys_created_on>
+<sys_id>8eb57243b47053107f440155239a4575</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.uscm_work_order_user</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_8eb57243b47053107f440155239a4575</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 13:06:15</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description/>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>Z00bI9I6DU+/YdrdHGOkBSuAqSS4xsJgTDpNYBy8PRg=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0._ai_analysis_user</name>
+<scoped_admin>false</scoped_admin>
+<suffix>_ai_analysis_user</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:34:57</sys_created_on>
+<sys_id>9c1dbba7d9b413107f44efbf13f04508</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0._ai_analysis_user</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_9c1dbba7d9b413107f44efbf13f04508</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 07:34:57</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description/>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>gAJrPbz5O5bdyYJWC3J0B34r321Q6ZlqbxZtEnq26gI=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.sensor_reading_user</name>
+<scoped_admin>false</scoped_admin>
+<suffix>sensor_reading_user</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:57:17</sys_created_on>
+<sys_id>96ef0c77d97c13107f44efbf13f04531</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.sensor_reading_user</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_96ef0c77d97c13107f44efbf13f04531</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:57:17</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description/>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>6v9rhjzYc2VBrCT7eOdfuGAUP8ZVvQx7bW8FHTDC/PU=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.sensor_configuration_user</name>
+<scoped_admin>false</scoped_admin>
+<suffix>sensor_configuration_user</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:02:29</sys_created_on>
+<sys_id>6cdaf60cc14513107f4425e1218cedb8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.sensor_configuration_user</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_6cdaf60cc14513107f4425e1218cedb8</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:02:29</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description/>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>8rXoJMs1IW7Fve6XPb/FO4EJ55tJ8wA1SNQ07lRhBnY=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.uscm_department_officer_rotation_user</name>
+<scoped_admin>false</scoped_admin>
+<suffix>uscm_department_officer_rotation_user</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 06:55:17</sys_created_on>
+<sys_id>54f32dd1d4c513107f44c638f3ceb5a0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.uscm_department_officer_rotation_user</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_54f32dd1d4c513107f44c638f3ceb5a0</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 06:55:17</sys_updated_on>
+</sys_user_role>
+<sys_user_role action="INSERT_OR_UPDATE">
+<assignable_by display_value=""/>
+<can_delegate>true</can_delegate>
+<description/>
+<elevated_privilege>false</elevated_privilege>
+<federated_id>XzJ4maPv6pCYQKkpb+4hIB/PlUQtOfigKdx6oTPDBuI=</federated_id>
+<grantable>true</grantable>
+<includes_roles/>
+<name>x_snc_smart_urba_0.service_subcategory_user</name>
+<scoped_admin>false</scoped_admin>
+<suffix>service_subcategory_user</suffix>
+<sys_class_name>sys_user_role</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:23:41</sys_created_on>
+<sys_id>049856a5554113107f44738ff3978681</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0.service_subcategory_user</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_user_role_049856a5554113107f44738ff3978681</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 05:23:41</sys_updated_on>
+</sys_user_role>
+</unload>
