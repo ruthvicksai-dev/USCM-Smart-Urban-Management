@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:49:36">
+<sp_theme action="INSERT_OR_UPDATE">
+<css_variables>// Core enterprise colors
+
+$brand-primary: #087F8C;
+$brand-success: #24845B;
+$brand-warning: #B48119;
+$brand-danger: #C94D4D;
+$brand-info: #287DB5;
+
+// Application surfaces
+
+$body-bg: #EDF2F4;
+$body-bg-secondary: #EDF2F4;
+$body-bg-tertiary: #F0F3F5;
+
+$text-color: #263B46;
+$text-muted: #647780;
+
+$panel-bg: #F5F7F9;
+$panel-default-border: #D5DEE3;
+$panel-default-heading-bg: #F5F7F9;
+$panel-default-text: #103242;
+
+$well-bg: #EDF2F4;
+$well-border: #D5DEE3;
+
+// Navigation header
+
+$navbar-inverse-bg: #103242;
+$navbar-inverse-color: #FFFFFF;
+$navbar-inverse-link-color: #FFFFFF;
+$navbar-inverse-link-hover-color: #B5E5E7;
+$navbar-inverse-link-hover-bg: #194653;
+$navbar-inverse-link-active-color: #FFFFFF;
+$navbar-inverse-link-active-bg: #194653;
+$navbar-inverse-brand-color: #FFFFFF;
+$navbar-inverse-brand-hover-color: #B5E5E7;
+$navbar-inverse-border: #103242;
+
+$sp-navbar-divider-color: #28515E;
+$sp-navbar-bottom-width: 0px;
+$sp-tagline-color: #FFFFFF;
+
+// Typography
+
+$font-family-sans-serif: "Segoe UI", Arial, sans-serif;
+$font-size-base: 14px;
+$line-height-base: 1.5;
+
+$headings-color: #103242;
+$headings-font-weight: 600;
+
+// Controls and cards
+
+$border-radius-base: 6px;
+$border-radius-large: 10px;
+$border-radius-small: 4px;
+
+// Form controls
+
+$input-bg: #EEF1F3;
+$input-bg-disabled: #E4E9EC;
+$input-color: #263B46;
+$input-border: #CDD7DD;
+$input-border-focus: #087F8C;
+$input-color-placeholder: #657680;
+$input-border-radius: 6px;
+$input-height-base: 44px;
+
+// Primary actions
+
+$btn-primary-bg: #087F8C;
+$btn-primary-color: #FFFFFF;
+$btn-primary-border: #087F8C;
+
+$btn-default-bg: #F5F7F9;
+$btn-default-color: #103242;
+$btn-default-border: #CDD7DD;
+
+// Dropdown controls
+
+$dropdown-bg: #F5F7F9;
+$dropdown-border: #CDD7DD;
+$dropdown-link-color: #263B46;
+$dropdown-link-hover-color: #103242;
+$dropdown-link-hover-bg: #E2ECEF;
+$dropdown-link-active-color: #FFFFFF;
+$dropdown-link-active-bg: #087F8C;
+
+// Tables
+
+$table-bg: transparent;
+$table-bg-accent: #F0F3F5;
+$table-bg-hover: #E5EEF1;
+$table-border-color: #D5DEE3;
+
+// Navigation links
+
+$link-color: #087F8C;
+$link-hover-color: #06636E;</css_variables>
+<footer display_value=""/>
+<footer_fixed>false</footer_fixed>
+<header display_value="Stock Header">bf5ec2f2cb10120000f8d856634c9c0c</header>
+<icon/>
+<logo/>
+<logo_alt_text>USCM</logo_alt_text>
+<matching_now_experience_theme display_value=""/>
+<name>USCM Enterprise Theme</name>
+<navbar_fixed>true</navbar_fixed>
+<sys_class_name>sp_theme</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 10:45:37</sys_created_on>
+<sys_id>49abe0ce7d0153107f44e2907d73bdf4</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>USCM Enterprise Theme</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_theme_49abe0ce7d0153107f44e2907d73bdf4</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 16:37:12</sys_updated_on>
+<turn_off_scss_compilation>false</turn_off_scss_compilation>
+</sp_theme>
+</unload>
