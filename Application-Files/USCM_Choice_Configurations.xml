@@ -1,0 +1,2483 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:17:18">
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>u_verification_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Pending</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_uscm_work_order</name>
+<sequence>1</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 11:34:38</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>10f670067d4553107f44e2907d73bd4c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 11:34:38</sys_updated_on>
+<value>pending</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Water Level</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_configuration</name>
+<sequence>0</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:10:56</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>24cc7240c18513107f4425e1218ced68</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:10:56</sys_updated_on>
+<value>water_level</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Water Flow</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_configuration</name>
+<sequence>1</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:10:56</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>28cc7240c18513107f4425e1218ced6a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:10:56</sys_updated_on>
+<value>water_flow</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Water Pressure</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_configuration</name>
+<sequence>2</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:10:56</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>2ccc7240c18513107f4425e1218ced6b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:10:56</sys_updated_on>
+<value>water_pressure</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Voltage</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_configuration</name>
+<sequence>5</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:10:56</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>e0ccb240c18513107f4425e1218ced11</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:10:56</sys_updated_on>
+<value>voltage</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Current</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_configuration</name>
+<sequence>6</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:10:56</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>e4ccb240c18513107f4425e1218ced12</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:10:56</sys_updated_on>
+<value>current</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Waste Fill Level</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_configuration</name>
+<sequence>3</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:10:56</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>e8ccb240c18513107f4425e1218ced0e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:10:56</sys_updated_on>
+<value>waste_fill_level</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Air Quality</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_configuration</name>
+<sequence>7</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:10:56</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>e8ccb240c18513107f4425e1218ced13</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:10:56</sys_updated_on>
+<value>air_quality</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Temperature</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_configuration</name>
+<sequence>4</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:10:56</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>ecccb240c18513107f4425e1218ced0f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:10:56</sys_updated_on>
+<value>temperature</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Other</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_configuration</name>
+<sequence>8</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:10:56</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>ecccb240c18513107f4425e1218ced14</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:10:56</sys_updated_on>
+<value>other</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Normal</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<sequence>0</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 09:09:09</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>18a2d8fbd97c13107f44efbf13f045b5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 09:09:09</sys_updated_on>
+<value>normal</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Warning</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<sequence>1</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 09:09:09</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>d0a2d8fbd97c13107f44efbf13f045b7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 09:09:09</sys_updated_on>
+<value>warning</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Critical</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<sequence>2</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 09:09:09</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>d0a2d8fbd97c13107f44efbf13f045b8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 09:09:09</sys_updated_on>
+<value>critical</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Temperature</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<sequence>4</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 09:08:18</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>336254fbd97c13107f44efbf13f045d2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 09:08:18</sys_updated_on>
+<value>temperature</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Water Pressure</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<sequence>2</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 09:08:18</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>376254fbd97c13107f44efbf13f045cf</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 09:08:18</sys_updated_on>
+<value>water_pressure</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Other</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<sequence>8</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 09:08:18</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>3b6254fbd97c13107f44efbf13f045d7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 09:08:18</sys_updated_on>
+<value>other</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Current</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<sequence>6</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 09:08:18</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>3f6254fbd97c13107f44efbf13f045d4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 09:08:18</sys_updated_on>
+<value>current</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Air Quality</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<sequence>7</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 09:08:18</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>b36254fbd97c13107f44efbf13f045d6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 09:08:18</sys_updated_on>
+<value>air_quality</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Voltage</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<sequence>5</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 09:08:18</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>b76254fbd97c13107f44efbf13f045d3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 09:08:18</sys_updated_on>
+<value>voltage</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Waste Fill Level</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<sequence>3</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 09:08:18</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>bb6254fbd97c13107f44efbf13f045d0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 09:08:18</sys_updated_on>
+<value>waste_fill_level</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Water Flow</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<sequence>1</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 09:08:18</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>bf6254fbd97c13107f44efbf13f045cd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 09:08:18</sys_updated_on>
+<value>water_flow</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>sensor_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Water Level</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<sequence>0</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 09:08:17</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>776254fbd97c13107f44efbf13f0454f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 09:08:17</sys_updated_on>
+<value>water_level</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>u_verification_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Failed</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_uscm_work_order</name>
+<sequence>4</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:51:06</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>6d6e00ffd93c13107f44efbf13f04557</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:51:06</sys_updated_on>
+<value>failed</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>u_verification_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Passed</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_uscm_work_order</name>
+<sequence>2</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:50:33</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>8d3e00bfd93c13107f44efbf13f04541</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:50:33</sys_updated_on>
+<value>passed</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>u_verification_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Not Required</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_uscm_work_order</name>
+<sequence>4</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:48:25</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>10cd88fbd93c13107f44efbf13f045fa</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:49:18</sys_updated_on>
+<value>not_required</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>analysis_method</element>
+<hint/>
+<inactive>false</inactive>
+<label>Manual Analysis</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>300</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:06:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>9e348473d97813107f44efbf13f04535</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:06:41</sys_updated_on>
+<value>manual</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>analysis_method</element>
+<hint/>
+<inactive>false</inactive>
+<label>AI Assisted</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>200</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:06:13</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>0c24cc33d97813107f44efbf13f04502</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:06:23</sys_updated_on>
+<value>ai_assisted</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>analysis_method</element>
+<hint/>
+<inactive>false</inactive>
+<label>Rule Based</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>100</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:05:48</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>5114c833d97813107f44efbf13f0453b</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:06:04</sys_updated_on>
+<value>rule_based</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>analysis_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Failed</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>500</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:04:18</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>05b3403fd93813107f44efbf13f04584</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:04:29</sys_updated_on>
+<value>failed</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>analysis_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Manual Review</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>400</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:03:57</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>53934c3fd93813107f44efbf13f045e6</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:04:10</sys_updated_on>
+<value>manual_review</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>analysis_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Completed</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>300</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:03:33</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>d383c07fd93813107f44efbf13f045e6</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:03:43</sys_updated_on>
+<value>completed</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>analysis_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Processing</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>200</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:03:16</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>ce738c3fd93813107f44efbf13f045d9</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:03:27</sys_updated_on>
+<value>processing</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>analysis_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Pending</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>100</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:02:55</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>38734c3fd93813107f44efbf13f045ee</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:03:06</sys_updated_on>
+<value>pending</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>recommended_priority</element>
+<hint/>
+<inactive>false</inactive>
+<label>Low</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>400</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:01:24</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>7c13c4bbd93813107f44efbf13f045df</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:01:34</sys_updated_on>
+<value>4</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>recommended_priority</element>
+<hint/>
+<inactive>false</inactive>
+<label>Moderate</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>300</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:01:12</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>e0030c7bd93813107f44efbf13f045e6</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:01:19</sys_updated_on>
+<value>3</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>recommended_priority</element>
+<hint/>
+<inactive>false</inactive>
+<label>High</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>200</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:00:54</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>a5f244b7d93813107f44efbf13f045c9</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:01:02</sys_updated_on>
+<value>2</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>recommended_priority</element>
+<hint/>
+<inactive>false</inactive>
+<label>Critical</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>100</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:00:42</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>98e2c47bd93813107f44efbf13f04545</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:00:49</sys_updated_on>
+<value>1</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>predicted_severity</element>
+<hint/>
+<inactive>false</inactive>
+<label>Low</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>400</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:55:39</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>0bb18073d93813107f44efbf13f04541</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 07:55:46</sys_updated_on>
+<value>low</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>predicted_severity</element>
+<hint/>
+<inactive>false</inactive>
+<label>Medium</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>300</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:55:20</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>bea18873d93813107f44efbf13f0450a</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 07:55:31</sys_updated_on>
+<value>medium</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>predicted_severity</element>
+<hint/>
+<inactive>false</inactive>
+<label>High</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>200</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:55:03</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>52810c33d93813107f44efbf13f04581</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 07:55:13</sys_updated_on>
+<value>high</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>predicted_severity</element>
+<hint/>
+<inactive>false</inactive>
+<label>Critical</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<sequence>100</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:54:28</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>af710833d93813107f44efbf13f0454c</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 07:54:43</sys_updated_on>
+<value>critical</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>West Bengal</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>3600</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:35</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>6feb564fb4f413107f440155239a4503</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:35</sys_updated_on>
+<value>West Bengal</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Tamil Nadu</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>3100</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:34</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>17eb164fb4f413107f440155239a457f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:34</sys_updated_on>
+<value>Tamil Nadu</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Punjab</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>2800</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:34</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>5beb164fb4f413107f440155239a454d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:34</sys_updated_on>
+<value>Punjab</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Uttarakhand</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>3500</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:34</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>63eb164fb4f413107f440155239a45b5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:34</sys_updated_on>
+<value>Uttarakhand</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Tripura</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>3300</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:34</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>6feb164fb4f413107f440155239a45ac</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:34</sys_updated_on>
+<value>Tripura</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Sikkim</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>3000</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:34</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>93eb164fb4f413107f440155239a457b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:34</sys_updated_on>
+<value>Sikkim</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Telangana</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>3200</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:34</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>a7eb164fb4f413107f440155239a4583</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:34</sys_updated_on>
+<value>Telangana</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Rajasthan</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>2900</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:34</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>dbeb164fb4f413107f440155239a4551</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:34</sys_updated_on>
+<value>Rajasthan</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Uttar Pradesh</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>3400</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:34</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>efeb164fb4f413107f440155239a45b0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:34</sys_updated_on>
+<value>Uttar Pradesh</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Manipur</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>2200</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:33</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>43eb164fb4f413107f440155239a4503</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:33</sys_updated_on>
+<value>Manipur</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Lakshadweep</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>1900</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:33</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>4febd24fb4f413107f440155239a45dd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:33</sys_updated_on>
+<value>Lakshadweep</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Nagaland</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>2500</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:33</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>57eb164fb4f413107f440155239a4528</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:33</sys_updated_on>
+<value>Nagaland</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Ladakh</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>1800</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:33</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>cbebd24fb4f413107f440155239a45d9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:33</sys_updated_on>
+<value>Ladakh</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Madhya Pradesh</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>2000</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:33</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>cfebd24fb4f413107f440155239a45e1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:33</sys_updated_on>
+<value>Madhya Pradesh</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Maharashtra</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>2100</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:33</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>cfebd24fb4f413107f440155239a45fe</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:33</sys_updated_on>
+<value>Maharashtra</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Meghalaya</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>2300</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:33</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>d3eb164fb4f413107f440155239a4507</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:33</sys_updated_on>
+<value>Meghalaya</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Mizoram</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>2400</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:33</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>d3eb164fb4f413107f440155239a4524</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:33</sys_updated_on>
+<value>Mizoram</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Odisha</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>2600</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:33</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>d7eb164fb4f413107f440155239a452c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:33</sys_updated_on>
+<value>Odisha</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Puducherry</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>2700</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:33</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>d7eb164fb4f413107f440155239a4549</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:33</sys_updated_on>
+<value>Puducherry</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Karnataka</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>1600</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>03ebd24fb4f413107f440155239a45c5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:32</sys_updated_on>
+<value>Karnataka</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Haryana</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>1200</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>3eebd24fb4f413107f440155239a4566</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:32</sys_updated_on>
+<value>Haryana</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Jammu and Kashmir</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>1400</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>4bebd24fb4f413107f440155239a457d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:32</sys_updated_on>
+<value>Jammu and Kashmir</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Delhi</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>900</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>76ebd24fb4f413107f440155239a453e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:32</sys_updated_on>
+<value>Delhi</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Gujarat</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>1100</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>7aebd24fb4f413107f440155239a4561</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:32</sys_updated_on>
+<value>Gujarat</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Kerala</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>1700</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>83ebd24fb4f413107f440155239a45c9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:32</sys_updated_on>
+<value>Kerala</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Himachal Pradesh</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>1300</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>87ebd24fb4f413107f440155239a4578</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:32</sys_updated_on>
+<value>Himachal Pradesh</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Jharkhand</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>1500</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>8febd24fb4f413107f440155239a45c0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:32</sys_updated_on>
+<value>Jharkhand</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Goa</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>1000</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>b6ebd24fb4f413107f440155239a455c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:32</sys_updated_on>
+<value>Goa</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Assam</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>400</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>32eb924fb4f413107f440155239a45ff</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:31</sys_updated_on>
+<value>Assam</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Bihar</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>500</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>36ebd24fb4f413107f440155239a4504</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:31</sys_updated_on>
+<value>Bihar</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Chhattisgarh</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>700</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>3aebd24fb4f413107f440155239a4527</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:31</sys_updated_on>
+<value>Chhattisgarh</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Andhra Pradesh</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>200</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>66eb924fb4f413107f440155239a459d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:31</sys_updated_on>
+<value>Andhra Pradesh</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Chandigarh</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>600</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>76ebd24fb4f413107f440155239a4522</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:31</sys_updated_on>
+<value>Chandigarh</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Dadra and Nagar Haveli and Daman and Diu</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>800</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>b2ebd24fb4f413107f440155239a4539</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:31</sys_updated_on>
+<value>Dadra and Nagar Haveli and Daman and Diu</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Arunachal Pradesh</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>300</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>faeb924fb4f413107f440155239a45f9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:31</sys_updated_on>
+<value>Arunachal Pradesh</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Andaman and Nicobar Islands</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>100</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:13:30</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>2aebda0fb4f413107f440155239a4564</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:13:30</sys_updated_on>
+<value>Andaman and Nicobar Islands</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Cancelled</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>900</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:40:34</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>553669b2047c13107f4427299b27f0a6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:40:34</sys_updated_on>
+<value>7</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Reopened</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>800</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:40:16</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>1f16e1b2047c13107f4427299b27f0ee</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:40:16</sys_updated_on>
+<value>14</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Closed</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>700</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:39:46</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>540621b2047c13107f4427299b27f068</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:39:46</sys_updated_on>
+<value>3</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Awaiting Citizen Verification</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>600</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:39:23</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>31e56d72047c13107f4427299b27f0ca</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:39:23</sys_updated_on>
+<value>13</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>In Progress</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>500</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:38:51</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>64d52972047c13107f4427299b27f0f0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:38:51</sys_updated_on>
+<value>2</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Assigned</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>400</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:38:17</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>97a52172047c13107f4427299b27f030</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:38:17</sys_updated_on>
+<value>12</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Manual Review</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>300</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:37:53</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>bf85a932047c13107f4427299b27f067</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:37:53</sys_updated_on>
+<value>11</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>AI Analysis</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>200</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:36:45</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>3f352dfe043c13107f4427299b27f032</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:36:45</sys_updated_on>
+<value>10</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>state</element>
+<hint/>
+<inactive>false</inactive>
+<label>Submitted</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>100</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:35:08</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>94d4a1fe043c13107f4427299b27f097</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:35:08</sys_updated_on>
+<value>1</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>verification_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Rejected</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>2</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:53</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>18ea15ba04f813107f4427299b27f0f8</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:08:01</sys_updated_on>
+<value>rejected</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>verification_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Awaiting Verification</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>3</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:08:01</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>63ce55f2043c13107f4427299b27f0e1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:08:01</sys_updated_on>
+<value>pending</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>verification_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Accepted</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>1</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:53</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>d4ea15ba04f813107f4427299b27f0dc</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:08:01</sys_updated_on>
+<value>accepted</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>zone</element>
+<hint/>
+<inactive>false</inactive>
+<label>East</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>2</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:03:53</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>3eddd572043c13107f4427299b27f058</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:03:53</sys_updated_on>
+<value>east</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>zone</element>
+<hint/>
+<inactive>false</inactive>
+<label>North</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>0</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:03:53</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>72ddd572043c13107f4427299b27f056</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:03:53</sys_updated_on>
+<value>north</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>zone</element>
+<hint/>
+<inactive>false</inactive>
+<label>West</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>3</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:03:53</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>72ddd572043c13107f4427299b27f05a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:03:53</sys_updated_on>
+<value>west</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>zone</element>
+<hint/>
+<inactive>false</inactive>
+<label>Central</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>4</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:03:53</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>b6ddd572043c13107f4427299b27f05b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:03:53</sys_updated_on>
+<value>central</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>zone</element>
+<hint/>
+<inactive>false</inactive>
+<label>South</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_area</name>
+<sequence>1</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 12:03:53</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>f6ddd572043c13107f4427299b27f057</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 12:03:53</sys_updated_on>
+<value>south</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>verification_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Not Requested</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>0</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:53</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>10ea15ba04f813107f4427299b27f0b0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:50:53</sys_updated_on>
+<value>not_requested</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>source</element>
+<hint/>
+<inactive>false</inactive>
+<label>IoT Sensor</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>1</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:52</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>0cea15ba04f813107f4427299b27f010</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:50:52</sys_updated_on>
+<value>iot_sensor</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>source</element>
+<hint/>
+<inactive>false</inactive>
+<label>Municipal Officer</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>2</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:52</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>4cea15ba04f813107f4427299b27f02c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:50:52</sys_updated_on>
+<value>municipal_officer</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>source</element>
+<hint/>
+<inactive>false</inactive>
+<label>Predictive Maintenance</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>3</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:52</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>c4ea15ba04f813107f4427299b27f03c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:50:52</sys_updated_on>
+<value>predictive_maintenance</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>source</element>
+<hint/>
+<inactive>false</inactive>
+<label>Citizen</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>0</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:52</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>ccead1ba04f813107f4427299b27f0f3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:50:52</sys_updated_on>
+<value>citizen</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>severity</element>
+<hint/>
+<inactive>false</inactive>
+<label>High</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>1</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:51</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>33dad1ba04f813107f4427299b27f003</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:50:51</sys_updated_on>
+<value>high</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>severity</element>
+<hint/>
+<inactive>false</inactive>
+<label>Medium</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>2</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:51</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>b7dad1ba04f813107f4427299b27f044</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:50:51</sys_updated_on>
+<value>medium</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>severity</element>
+<hint/>
+<inactive>false</inactive>
+<label>Low</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>3</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:51</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>c4ead1ba04f813107f4427299b27f060</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:50:51</sys_updated_on>
+<value>low</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>severity</element>
+<hint/>
+<inactive>false</inactive>
+<label>Critical</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>0</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:51</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>ffda91ba04f813107f4427299b27f0e5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:50:51</sys_updated_on>
+<value>critical</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>ai_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Pending</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>0</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:49</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>67da51ba04f813107f4427299b27f0dd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:50:49</sys_updated_on>
+<value>pending</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>ai_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Completed</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>2</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:49</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>67da51ba04f813107f4427299b27f0fe</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:50:49</sys_updated_on>
+<value>completed</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>ai_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Failed</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>4</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:49</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>6bda91ba04f813107f4427299b27f01e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:50:49</sys_updated_on>
+<value>failed</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>ai_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Processing</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>1</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:49</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>e3da51ba04f813107f4427299b27f0ee</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:50:49</sys_updated_on>
+<value>processing</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>ai_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Manual Review</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<sequence>3</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:50:49</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>e7da91ba04f813107f4427299b27f00e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:50:49</sys_updated_on>
+<value>manual_review</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>operational_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Degraded</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>1</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>3b3395ba043813107f4427299b27f024</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:32</sys_updated_on>
+<value>degraded</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>operational_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Decommissioned</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>4</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>773395ba043813107f4427299b27f027</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:32</sys_updated_on>
+<value>decommissioned</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>operational_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Operational</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>0</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>7f3395ba043813107f4427299b27f022</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:32</sys_updated_on>
+<value>operational</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>operational_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Failed</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>3</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>b73395ba043813107f4427299b27f026</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:32</sys_updated_on>
+<value>failed</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>operational_status</element>
+<hint/>
+<inactive>false</inactive>
+<label>Under Maintenance</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>2</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>f73395ba043813107f4427299b27f025</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:32</sys_updated_on>
+<value>under_maintenance</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>asset_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Pipeline</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>1</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>273355ba043813107f4427299b27f0bb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:31</sys_updated_on>
+<value>pipeline</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>asset_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Electric Pole</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>5</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>2b3355ba043813107f4427299b27f0c0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:31</sys_updated_on>
+<value>electric_pole</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>asset_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Junction</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>9</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>2f3355ba043813107f4427299b27f0c5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:31</sys_updated_on>
+<value>junction</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>asset_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Water Tank</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>0</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>633355ba043813107f4427299b27f0a0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:31</sys_updated_on>
+<value>water_tank</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>asset_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Other</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>10</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>633355ba043813107f4427299b27f0c7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:31</sys_updated_on>
+<value>other</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>asset_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Water Pump</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>2</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>6b3355ba043813107f4427299b27f0bc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:31</sys_updated_on>
+<value>water_pump</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>asset_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Distribution Line</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>6</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>6f3355ba043813107f4427299b27f0c1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:31</sys_updated_on>
+<value>distribution_line</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>asset_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Road Segment</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>7</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>a33355ba043813107f4427299b27f0c3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:31</sys_updated_on>
+<value>road_segment</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>asset_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Valve</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>3</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>af3355ba043813107f4427299b27f0bd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:31</sys_updated_on>
+<value>valve</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>asset_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Transformer</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>4</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>e33355ba043813107f4427299b27f0bf</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:31</sys_updated_on>
+<value>transformer</value>
+</sys_choice>
+<sys_choice action="INSERT_OR_UPDATE">
+<dependent_value/>
+<element>asset_type</element>
+<hint/>
+<inactive>false</inactive>
+<label>Bridge</label>
+<language>en</language>
+<name>x_snc_smart_urba_0_service_asset</name>
+<sequence>8</sequence>
+<synonyms/>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:17:31</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>e73355ba043813107f4427299b27f0c4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 11:17:31</sys_updated_on>
+<value>bridge</value>
+</sys_choice>
+</unload>
