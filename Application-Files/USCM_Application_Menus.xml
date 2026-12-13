@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:20:36">
+<sys_app_application action="INSERT_OR_UPDATE">
+<active>true</active>
+<category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category>
+<description>Municipal command center for city-wide service monitoring, operational oversight, SLA compliance, workforce management and analytics.</description>
+<device_type>browser</device_type>
+<hint/>
+<name/>
+<order>100</order>
+<roles>x_snc_smart_urba_0.supervisor</roles>
+<sys_class_name>sys_app_application</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 06:53:50</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>e39633397dc513107f44e2907d73bd4e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Municipal Administration</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_application_e39633397dc513107f44e2907d73bd4e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 06:53:50</sys_updated_on>
+<title>USCM Municipal Administration</title>
+<view_name/>
+</sys_app_application>
+<sys_app_application action="INSERT_OR_UPDATE">
+<active>true</active>
+<category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category>
+<description>Departmental complaint monitoring, work order management and service delivery oversight.</description>
+<device_type>browser</device_type>
+<hint/>
+<name/>
+<order>100</order>
+<roles>x_snc_smart_urba_0.department_officer</roles>
+<sys_class_name>sys_app_application</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 06:58:05</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>eb446195d4c513107f44c638f3ceb5f6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Department Operations</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_application_eb446195d4c513107f44c638f3ceb5f6</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 06:58:05</sys_updated_on>
+<title>USCM Department Operations</title>
+<view_name/>
+</sys_app_application>
+<sys_app_application action="INSERT_OR_UPDATE">
+<active>false</active>
+<category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category>
+<description>Dedicated operational workspace for field workers to manage assigned complaints, execute work orders, submit repair evidence and track service completion.</description>
+<device_type>browser</device_type>
+<hint/>
+<name/>
+<order>100</order>
+<roles>x_snc_smart_urba_0.field_worker</roles>
+<sys_class_name>sys_app_application</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 09:15:06</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>6be97445044913107f4470eb951599b2</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>USCM Field Worker Services</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_application_6be97445044913107f4470eb951599b2</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 10:01:55</sys_updated_on>
+<title>USCM Field Worker Services</title>
+<view_name/>
+</sys_app_application>
+<sys_app_application action="INSERT_OR_UPDATE">
+<active>true</active>
+<category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category>
+<description/>
+<device_type>browser</device_type>
+<hint/>
+<name>Smart Urban Corporation Management</name>
+<order>100</order>
+<roles>x_snc_smart_urba_0.service_category_user,x_snc_smart_urba_0.user,x_snc_smart_urba_0.supervisor,x_snc_smart_urba_0.admin,x_snc_smart_urba_0.department_officer,x_snc_smart_urba_0.field_worker</roles>
+<sys_class_name>sys_app_application</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:25:45</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>59670972043413107f4427299b27f016</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>Smart Urban Corporation Management</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_application_59670972043413107f4427299b27f016</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 15:36:43</sys_updated_on>
+<title>Smart Urban Corporation Management</title>
+<view_name/>
+</sys_app_application>
+<sys_app_application action="INSERT_OR_UPDATE">
+<active>true</active>
+<category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category>
+<description>Provides authorized field personnel with access to assigned complaints, work orders and municipal service operations.</description>
+<device_type>browser</device_type>
+<hint/>
+<name/>
+<order>100</order>
+<roles>x_snc_smart_urba_0.field_worker</roles>
+<sys_class_name>sys_app_application</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 11:33:26</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>10009cb0344913107f44a44c1268c3bf</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Field Operations</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_application_10009cb0344913107f44a44c1268c3bf</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 11:33:26</sys_updated_on>
+<title>USCM Field Operations</title>
+<view_name/>
+</sys_app_application>
+<sys_app_application action="INSERT_OR_UPDATE">
+<active>true</active>
+<category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category>
+<description>Citizen access to urban complaint registration and tracking.</description>
+<device_type>browser</device_type>
+<hint/>
+<name/>
+<order>100</order>
+<roles>x_snc_smart_urba_0.user</roles>
+<sys_class_name>sys_app_application</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 05:42:38</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>24563d5c400513107f44361c09103084</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Citizen Services</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_application_24563d5c400513107f44361c09103084</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 05:42:38</sys_updated_on>
+<title>USCM Citizen Services</title>
+<view_name/>
+</sys_app_application>
+<sys_app_application action="INSERT_OR_UPDATE">
+<active>true</active>
+<category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category>
+<description/>
+<device_type>browser</device_type>
+<hint/>
+<name>USCM Assignment Rotation</name>
+<order>100</order>
+<roles>x_snc_smart_urba_0.uscm_assignment_rotation_user</roles>
+<sys_class_name>sys_app_application</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:32:48</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>d550ea8bb47813107f440155239a45be</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Assignment Rotation</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_application_d550ea8bb47813107f440155239a45be</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:32:48</sys_updated_on>
+<title>USCM Assignment Rotation</title>
+<view_name/>
+</sys_app_application>
+</unload>
