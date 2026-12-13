@@ -1,0 +1,751 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:21:40">
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="USCM Municipal Administration">e39633397dc513107f44e2907d73bd4e</application>
+<assessment display_value=""/>
+<device_type/>
+<filter/>
+<hint>Access the Municipal Command Center for city-wide operational monitoring and administration.</hint>
+<homepage display_value=""/>
+<image/>
+<link_type>DIRECT</link_type>
+<map_page display_value=""/>
+<mobile_title>Supervisor Portal</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name/>
+<order>100</order>
+<override_menu_roles>false</override_menu_roles>
+<query>/uscm_supervisor?id=uscm_supervisor_dashboard</query>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.supervisor</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 06:55:38</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>ffe67b397dc513107f44e2907d73bd73</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>Supervisor Portal</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_ffe67b397dc513107f44e2907d73bd73</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 09:48:43</sys_updated_on>
+<timeline_page display_value=""/>
+<title>Supervisor Portal</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name>_blank</window_name>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="Smart Urban Corporation Management">59670972043413107f4427299b27f016</application>
+<assessment display_value=""/>
+<device_type/>
+<filter table="x_snc_smart_urba_0_service_subcategory"/>
+<hint/>
+<homepage display_value=""/>
+<image/>
+<link_type>LIST</link_type>
+<map_page display_value=""/>
+<mobile_title>Service Subcategories</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name>x_snc_smart_urba_0_service_subcategory</name>
+<order/>
+<override_menu_roles>false</override_menu_roles>
+<query/>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.supervisor,x_snc_smart_urba_0.department_officer,x_snc_smart_urba_0.admin</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:23:45</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>859896a5554113107f44738ff397867e</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>Service Subcategories</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_859896a5554113107f44738ff397867e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 06:28:16</sys_updated_on>
+<timeline_page display_value=""/>
+<title>Service Subcategories</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name/>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="USCM Department Operations">eb446195d4c513107f44c638f3ceb5f6</application>
+<assessment display_value=""/>
+<device_type/>
+<filter/>
+<hint>Access departmental service operations</hint>
+<homepage display_value=""/>
+<image/>
+<link_type>DIRECT</link_type>
+<map_page display_value=""/>
+<mobile_title>Department Officer Portal</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name/>
+<order>100</order>
+<override_menu_roles>false</override_menu_roles>
+<query>/uscm_officer</query>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.department_officer</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 06:59:44</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>c0a42d95d4c513107f44c638f3ceb531</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>Department Officer Portal</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_c0a42d95d4c513107f44c638f3ceb531</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 06:59:44</sys_updated_on>
+<timeline_page display_value=""/>
+<title>Department Officer Portal</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name>_blank</window_name>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="USCM Field Operations">10009cb0344913107f44a44c1268c3bf</application>
+<assessment display_value=""/>
+<device_type/>
+<filter/>
+<hint>Access assigned complaints, work orders and operational activities.</hint>
+<homepage display_value=""/>
+<image/>
+<link_type>DIRECT</link_type>
+<map_page display_value=""/>
+<mobile_title>Field Worker Portal</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name/>
+<order>100</order>
+<override_menu_roles>false</override_menu_roles>
+<query>/uscm_worker</query>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.field_worker</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 11:39:07</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>ee80dc74344913107f44a44c1268c34e</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>Field Worker Portal</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_ee80dc74344913107f44a44c1268c34e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 09:42:32</sys_updated_on>
+<timeline_page display_value=""/>
+<title>Field Worker Portal</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name>_blank</window_name>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="USCM Field Worker Services">6be97445044913107f4470eb951599b2</application>
+<assessment display_value=""/>
+<device_type/>
+<filter/>
+<hint>Manage assigned work orders, repair evidence and service completion.</hint>
+<homepage display_value=""/>
+<image/>
+<link_type>DIRECT</link_type>
+<map_page display_value=""/>
+<mobile_title>My Work Orders</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name/>
+<order>300</order>
+<override_menu_roles>false</override_menu_roles>
+<query>/uscm?id=uscm_worker_work_orders</query>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.field_worker</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 09:20:48</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>fc6b7009044913107f4470eb9515999d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>My Work Orders</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_fc6b7009044913107f4470eb9515999d</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 09:20:48</sys_updated_on>
+<timeline_page display_value=""/>
+<title>My Work Orders</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name>_blank</window_name>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="USCM Field Worker Services">6be97445044913107f4470eb951599b2</application>
+<assessment display_value=""/>
+<device_type/>
+<filter/>
+<hint>View and track complaints assigned to you.</hint>
+<homepage display_value=""/>
+<image/>
+<link_type>DIRECT</link_type>
+<map_page display_value=""/>
+<mobile_title>My Assigned Complaints</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name/>
+<order>200</order>
+<override_menu_roles>false</override_menu_roles>
+<query>/uscm?id=uscm_worker_complaints</query>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.field_worker</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 09:19:29</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>7c1bf4c5044913107f4470eb95159972</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>My Assigned Complaints</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_7c1bf4c5044913107f4470eb95159972</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 09:19:29</sys_updated_on>
+<timeline_page display_value=""/>
+<title>My Assigned Complaints</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name>_blank</window_name>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="USCM Field Worker Services">6be97445044913107f4470eb951599b2</application>
+<assessment display_value=""/>
+<device_type/>
+<filter/>
+<hint>View assigned complaints, work orders and operational performance.</hint>
+<homepage display_value=""/>
+<image/>
+<link_type>DIRECT</link_type>
+<map_page display_value=""/>
+<mobile_title>Field Worker Dashboard</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name/>
+<order>100</order>
+<override_menu_roles>false</override_menu_roles>
+<query>/uscm?id=uscm_field_worker_dashboard</query>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.field_worker</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 09:18:09</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>2a8af485044913107f4470eb95159960</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>Field Worker Dashboard</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_2a8af485044913107f4470eb95159960</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 09:18:09</sys_updated_on>
+<timeline_page display_value=""/>
+<title>Field Worker Dashboard</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name>_blank</window_name>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="Smart Urban Corporation Management">59670972043413107f4427299b27f016</application>
+<assessment display_value=""/>
+<device_type/>
+<filter table="x_snc_smart_urba_0_sensor_configuration"/>
+<hint/>
+<homepage display_value=""/>
+<image/>
+<link_type>LIST</link_type>
+<map_page display_value=""/>
+<mobile_title>Sensor Configurations</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name>x_snc_smart_urba_0_sensor_configuration</name>
+<order/>
+<override_menu_roles>false</override_menu_roles>
+<query/>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.supervisor,x_snc_smart_urba_0.admin</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:02:32</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>d9dafa0cc14513107f4425e1218ced8d</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>Sensor Configurations</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_d9dafa0cc14513107f4425e1218ced8d</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 15:43:08</sys_updated_on>
+<timeline_page display_value=""/>
+<title>Sensor Configurations</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name/>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="Smart Urban Corporation Management">59670972043413107f4427299b27f016</application>
+<assessment display_value=""/>
+<device_type/>
+<filter table="x_snc_smart_urba_0_sensor_reading"/>
+<hint/>
+<homepage display_value=""/>
+<image/>
+<link_type>LIST</link_type>
+<map_page display_value=""/>
+<mobile_title>Sensor Readings</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<order/>
+<override_menu_roles>false</override_menu_roles>
+<query/>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.supervisor,x_snc_smart_urba_0.admin</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:57:17</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>92ef8c77d97c13107f44efbf13f04530</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>Sensor Readings</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_92ef8c77d97c13107f44efbf13f04530</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 15:42:53</sys_updated_on>
+<timeline_page display_value=""/>
+<title>Sensor Readings</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name/>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="Smart Urban Corporation Management">59670972043413107f4427299b27f016</application>
+<assessment display_value=""/>
+<device_type/>
+<filter table="x_snc_smart_urba_0_ai_analysis"/>
+<hint/>
+<homepage display_value=""/>
+<image/>
+<link_type>LIST</link_type>
+<map_page display_value=""/>
+<mobile_title>	AI Analysis</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<order/>
+<override_menu_roles>false</override_menu_roles>
+<query/>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.department_officer,x_snc_smart_urba_0.admin,x_snc_smart_urba_0.supervisor</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:34:58</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>ac1dfba7d9b413107f44efbf13f04574</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>	AI Analysis</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_ac1dfba7d9b413107f44efbf13f04574</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 15:42:28</sys_updated_on>
+<timeline_page display_value=""/>
+<title>	AI Analysis</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name/>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="Smart Urban Corporation Management">59670972043413107f4427299b27f016</application>
+<assessment display_value=""/>
+<device_type/>
+<filter table="x_snc_smart_urba_0_uscm_work_order"/>
+<hint>Open and manage USCM work orders</hint>
+<homepage display_value=""/>
+<image/>
+<link_type>LIST</link_type>
+<map_page display_value=""/>
+<mobile_title>USCM Work Orders</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name>x_snc_smart_urba_0_uscm_work_order</name>
+<order>200</order>
+<override_menu_roles>false</override_menu_roles>
+<query/>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.supervisor,x_snc_smart_urba_0.admin,x_snc_smart_urba_0.department_officer,x_snc_smart_urba_0.field_worker</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:04:23</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>3155f72bd9f013107f44efbf13f045a4</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>USCM Work Orders</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_3155f72bd9f013107f44efbf13f045a4</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 15:42:00</sys_updated_on>
+<timeline_page display_value=""/>
+<title>USCM Work Orders</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name/>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="Smart Urban Corporation Management">59670972043413107f4427299b27f016</application>
+<assessment display_value=""/>
+<device_type/>
+<filter table="x_snc_smart_urba_0_service_asset"/>
+<hint/>
+<homepage display_value=""/>
+<image/>
+<link_type>LIST</link_type>
+<map_page display_value=""/>
+<mobile_title>Service Assets</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name>x_snc_smart_urba_0_service_asset</name>
+<order/>
+<override_menu_roles>false</override_menu_roles>
+<query/>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.supervisor,x_snc_smart_urba_0.admin,x_snc_smart_urba_0.department_officer,x_snc_smart_urba_0.field_worker</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:07:46</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>f001193e04f413107f4427299b27f06d</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>Service Assets</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_f001193e04f413107f4427299b27f06d</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 15:41:29</sys_updated_on>
+<timeline_page display_value=""/>
+<title>Service Assets</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name/>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="Smart Urban Corporation Management">59670972043413107f4427299b27f016</application>
+<assessment display_value=""/>
+<device_type/>
+<filter table="x_snc_smart_urba_0_service_area"/>
+<hint/>
+<homepage display_value=""/>
+<image/>
+<link_type>LIST</link_type>
+<map_page display_value=""/>
+<mobile_title>Service Areas</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name>x_snc_smart_urba_0_service_area</name>
+<order/>
+<override_menu_roles>false</override_menu_roles>
+<query/>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.user,x_snc_smart_urba_0.supervisor,x_snc_smart_urba_0.admin,x_snc_smart_urba_0.department_officer,x_snc_smart_urba_0.field_worker</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:44:53</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>61cbcd7e047413107f4427299b27f078</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>Service Areas</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_61cbcd7e047413107f4427299b27f078</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 15:41:02</sys_updated_on>
+<timeline_page display_value=""/>
+<title>Service Areas</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name/>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="Smart Urban Corporation Management">59670972043413107f4427299b27f016</application>
+<assessment display_value=""/>
+<device_type/>
+<filter table="x_snc_smart_urba_0_service_category"/>
+<hint/>
+<homepage display_value=""/>
+<image/>
+<link_type>LIST</link_type>
+<map_page display_value=""/>
+<mobile_title>Service Categories</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name>x_snc_smart_urba_0_service_category</name>
+<order/>
+<override_menu_roles>false</override_menu_roles>
+<query/>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.user,x_snc_smart_urba_0.supervisor,x_snc_smart_urba_0.admin,x_snc_smart_urba_0.department_officer,x_snc_smart_urba_0.field_worker</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:25:45</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>dd670972043413107f4427299b27f066</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>Service Categories</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_dd670972043413107f4427299b27f066</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 15:40:33</sys_updated_on>
+<timeline_page display_value=""/>
+<title>Service Categories</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name/>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="Smart Urban Corporation Management">59670972043413107f4427299b27f016</application>
+<assessment display_value=""/>
+<device_type/>
+<filter table="x_snc_smart_urba_0_urban_service_issue"/>
+<hint/>
+<homepage display_value=""/>
+<image/>
+<link_type>LIST</link_type>
+<map_page display_value=""/>
+<mobile_title>Urban Service Issues</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<order/>
+<override_menu_roles>false</override_menu_roles>
+<query/>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.admin,x_snc_smart_urba_0.department_officer,x_snc_smart_urba_0.field_worker,x_snc_smart_urba_0.supervisor,x_snc_smart_urba_0.user</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:35:09</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>0e47d1f204b813107f4427299b27f0a0</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_name>Urban Service Issues</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_0e47d1f204b813107f4427299b27f0a0</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 15:39:53</sys_updated_on>
+<timeline_page display_value=""/>
+<title>Urban Service Issues</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name/>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="USCM Citizen Services">24563d5c400513107f44361c09103084</application>
+<assessment display_value=""/>
+<device_type/>
+<filter/>
+<hint>Raise and track municipal complaints</hint>
+<homepage display_value=""/>
+<image/>
+<link_type>DIRECT</link_type>
+<map_page display_value=""/>
+<mobile_title>Citizen Portal</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name/>
+<order>100</order>
+<override_menu_roles>false</override_menu_roles>
+<query>/uscm</query>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.user</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 05:45:52</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>e4d6f99c400513107f44361c091030c8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>Citizen Portal</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_e4d6f99c400513107f44361c091030c8</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 05:45:52</sys_updated_on>
+<timeline_page display_value=""/>
+<title>Citizen Portal</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name>_blank</window_name>
+</sys_app_module>
+<sys_app_module action="INSERT_OR_UPDATE">
+<active>true</active>
+<application display_value="USCM Assignment Rotation">d550ea8bb47813107f440155239a45be</application>
+<assessment display_value=""/>
+<device_type/>
+<filter table="x_snc_smart_urba_0_uscm_assignment_rotation"/>
+<hint/>
+<homepage display_value=""/>
+<image/>
+<link_type>LIST</link_type>
+<map_page display_value=""/>
+<mobile_title>USCM Assignment Rotations</mobile_title>
+<mobile_view_name>Mobile</mobile_view_name>
+<name>x_snc_smart_urba_0_uscm_assignment_rotation</name>
+<order/>
+<override_menu_roles>false</override_menu_roles>
+<query/>
+<report display_value=""/>
+<require_confirmation>true</require_confirmation>
+<roles>x_snc_smart_urba_0.uscm_assignment_rotation_user</roles>
+<route display_value=""/>
+<screen display_value=""/>
+<sys_class_name>sys_app_module</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:32:49</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>1150ea8bb47813107f440155239a45c4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Assignment Rotations</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_app_module_1150ea8bb47813107f440155239a45c4</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:32:49</sys_updated_on>
+<timeline_page display_value=""/>
+<title>USCM Assignment Rotations</title>
+<uncancelable>false</uncancelable>
+<ux_list display_value=""/>
+<view_name/>
+<window_name/>
+</sys_app_module>
+</unload>
