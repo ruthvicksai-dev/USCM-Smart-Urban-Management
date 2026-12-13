@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:41:14">
+<sp_portal action="INSERT_OR_UPDATE">
+<alternate_portal display_value=""/>
+<communication_channels/>
+<css_variables>// USCM - Municipal Complaint Form Header
+
+#sc_cat_item .item-header {
+    background: #103242 !important;
+    padding: 26px !important;
+    border-radius: 10px !important;
+    border: none !important;
+    margin: 20px !important;
+}
+
+#sc_cat_item .item-header::before {
+    content: "MUNICIPAL SERVICE REQUEST";
+    display: block;
+    color: #B3DFE4;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+#sc_cat_item .item-header h2 {
+    color: #FFFFFF !important;
+    font-size: 26px !important;
+    font-weight: 700 !important;
+    line-height: 1.3 !important;
+    margin: 0 0 12px !important;
+}
+
+#sc_cat_item .item-header
+.sc-cat-item-short-description {
+    color: #D5E6EA !important;
+    font-size: 14px !important;
+    line-height: 1.7 !important;
+    margin: 0 !important;
+}</css_variables>
+<dark_theme display_value=""/>
+<default>false</default>
+<embeddable_macroponents/>
+<enable_ais>true</enable_ais>
+<enable_certificate_based_authentication>false</enable_certificate_based_authentication>
+<enable_embeddables>false</enable_embeddables>
+<enable_favorites>false</enable_favorites>
+<hide_portal_name>false</hide_portal_name>
+<homepage display_value="uscm_home">1e9f74c8540513107f44a2a913dd30ec</homepage>
+<icon/>
+<inactive>false</inactive>
+<kb_knowledge_base display_value=""/>
+<kb_knowledge_page display_value=""/>
+<login_page display_value="login">6995a144cb11120000f8d856634c9c25</login_page>
+<logo/>
+<logo_alt_text>USCM Citizen Portal</logo_alt_text>
+<notfound_page display_value=""/>
+<quick_start_config/>
+<rtl_enabled>false</rtl_enabled>
+<sc_catalog display_value=""/>
+<sc_catalog_page display_value=""/>
+<sc_category_page display_value=""/>
+<search_application display_value="Service Portal Default Search Application">00731b9d5b231010d9a5ce1a8581c7dd</search_application>
+<search_results_configuration display_value="Service Portal Search">80eb579d53671010968addeeff7b1215</search_results_configuration>
+<sp_chat_queue display_value=""/>
+<sp_rectangle_menu display_value="USCM Citizen Navigation Menu">0091b9d0400513107f44361c09103011</sp_rectangle_menu>
+<sys_class_name>sp_portal</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 07:03:35</sys_created_on>
+<sys_id>24ce7808540513107f44a2a913dd3072</sys_id>
+<sys_mod_count>8</sys_mod_count>
+<sys_name>Smart Urban Corporation Management</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_portal_24ce7808540513107f44a2a913dd3072</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 13:30:44</sys_updated_on>
+<theme display_value="USCM Enterprise Theme">49abe0ce7d0153107f44e2907d73bdf4</theme>
+<title>Smart Urban Corporation Management</title>
+<ts_index_group display_value=""/>
+<url_suffix>uscm</url_suffix>
+</sp_portal>
+<sp_portal action="INSERT_OR_UPDATE">
+<alternate_portal display_value=""/>
+<communication_channels/>
+<css_variables>// Municipal Command Center palette
+$brand-primary: #087f8c;
+$brand-success: #21805f;
+$brand-info: #287da1;
+$brand-warning: #b7791f;
+$brand-danger: #b91c1c;
+$body-bg: #f2f6f7;
+$text-color: #103140;
+$link-color: #087f8c;
+$link-hover-color: #065e68;
+
+// Navigation
+$navbar-default-bg: #103140;
+$navbar-default-border: #103140;
+$navbar-default-color: #ffffff;
+$navbar-default-link-color: #ffffff;
+$navbar-default-link-hover-color: #b8e4e8;
+$navbar-default-link-hover-bg: #17434d;
+$navbar-default-link-active-color: #ffffff;
+$navbar-default-link-active-bg: #17434d;
+$navbar-default-brand-color: #ffffff;
+$navbar-default-brand-hover-color: #ffffff;
+$navbar-inverse-bg: #103140;
+$navbar-inverse-border: #103140;
+$navbar-inverse-color: #ffffff;
+$navbar-inverse-link-color: #ffffff;
+$navbar-inverse-link-hover-color: #b8e4e8;
+$navbar-inverse-link-hover-bg: #17434d;
+$navbar-inverse-link-active-color: #ffffff;
+$navbar-inverse-link-active-bg: #17434d;
+$navbar-inverse-brand-color: #ffffff;
+$navbar-inverse-brand-hover-color: #ffffff;
+
+// Panels and form controls
+$panel-bg: #ffffff;
+$panel-default-border: #d6e0e3;
+$panel-default-heading-bg: #f3f6f7;
+$input-border: #cdd9de;
+$input-border-focus: #087f8c;
+$border-radius-base: 6px;
+$border-radius-large: 10px;
+$border-radius-small: 4px;
+$btn-primary-color: #ffffff;
+$btn-primary-bg: #087f8c;
+$btn-primary-border: #087f8c;
+</css_variables>
+<dark_theme display_value=""/>
+<default>false</default>
+<embeddable_macroponents/>
+<enable_ais>true</enable_ais>
+<enable_certificate_based_authentication>false</enable_certificate_based_authentication>
+<enable_embeddables>false</enable_embeddables>
+<enable_favorites>false</enable_favorites>
+<hide_portal_name>false</hide_portal_name>
+<homepage display_value="uscm_supervisor_dashboard">42ed3ab97d0113107f44e2907d73bd77</homepage>
+<icon/>
+<inactive>false</inactive>
+<kb_knowledge_base display_value=""/>
+<kb_knowledge_page display_value=""/>
+<login_page display_value="login">6995a144cb11120000f8d856634c9c25</login_page>
+<logo/>
+<logo_alt_text>USCM Municipal Command Center</logo_alt_text>
+<notfound_page display_value=""/>
+<quick_start_config/>
+<rtl_enabled>false</rtl_enabled>
+<sc_catalog display_value=""/>
+<sc_catalog_page display_value=""/>
+<sc_category_page display_value=""/>
+<search_application display_value="Service Portal Default Search Application">00731b9d5b231010d9a5ce1a8581c7dd</search_application>
+<search_results_configuration display_value="Service Portal Search">80eb579d53671010968addeeff7b1215</search_results_configuration>
+<sp_chat_queue display_value=""/>
+<sp_rectangle_menu display_value=""/>
+<sys_class_name>sp_portal</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 02:44:31</sys_created_on>
+<sys_id>706d3a797d0113107f44e2907d73bdbd</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>USCM Municipal Command Center</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_portal_706d3a797d0113107f44e2907d73bdbd</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 10:11:37</sys_updated_on>
+<theme display_value="Coral">281507c44317d210ca4c1f425db8f2fd</theme>
+<title>USCM Municipal Command Center</title>
+<ts_index_group display_value=""/>
+<url_suffix>uscm_supervisor</url_suffix>
+</sp_portal>
+<sp_portal action="INSERT_OR_UPDATE">
+<alternate_portal display_value=""/>
+<communication_channels/>
+<css_variables>/* USCM brand palette */
+
+$brand-primary: #087f8c;
+$brand-success: #21805f;
+$brand-info: #287da1;
+$brand-warning: #b7791f;
+$brand-danger: #c03939;
+
+/* Application background and typography */
+
+$body-bg: #f2f6f7;
+$text-color: #103140;
+$link-color: #087f8c;
+$link-hover-color: #065e68;
+
+/* Primary navigation */
+
+$navbar-inverse-bg: #103140;
+$navbar-inverse-border: #103140;
+$navbar-inverse-color: #ffffff;
+$navbar-inverse-link-color: #ffffff;
+$navbar-inverse-link-hover-color: #b8e4e8;
+$navbar-inverse-link-hover-bg: #17434d;
+$navbar-inverse-link-active-color: #ffffff;
+$navbar-inverse-link-active-bg: #17434d;
+$navbar-inverse-brand-color: #ffffff;
+$navbar-inverse-brand-hover-color: #ffffff;
+
+/* Default navigation */
+
+$navbar-default-bg: #103140;
+$navbar-default-border: #103140;
+$navbar-default-color: #ffffff;
+$navbar-default-link-color: #ffffff;
+$navbar-default-link-hover-color: #b8e4e8;
+$navbar-default-link-hover-bg: #17434d;
+$navbar-default-link-active-color: #ffffff;
+$navbar-default-link-active-bg: #17434d;
+$navbar-default-brand-color: #ffffff;
+$navbar-default-brand-hover-color: #ffffff;
+
+/* Panels and containers */
+
+$panel-bg: #ffffff;
+$panel-default-border: #d6e0e3;
+$panel-default-heading-bg: #f3f6f7;
+
+/* Form controls */
+
+$input-bg: #ffffff;
+$input-border: #cdd9de;
+$input-border-focus: #087f8c;
+
+/* Component styling */
+
+$border-radius-base: 6px;
+$border-radius-large: 10px;
+$border-radius-small: 4px;
+
+/* Primary buttons */
+
+$btn-primary-color: #ffffff;
+$btn-primary-bg: #087f8c;
+$btn-primary-border: #087f8c;</css_variables>
+<dark_theme display_value=""/>
+<default>false</default>
+<embeddable_macroponents/>
+<enable_ais>true</enable_ais>
+<enable_certificate_based_authentication>false</enable_certificate_based_authentication>
+<enable_embeddables>false</enable_embeddables>
+<enable_favorites>false</enable_favorites>
+<hide_portal_name>false</hide_portal_name>
+<homepage display_value="uscm_officer_dashboard">ac1165ddd48513107f44c638f3ceb5b5</homepage>
+<icon/>
+<inactive>false</inactive>
+<kb_knowledge_base display_value=""/>
+<kb_knowledge_page display_value=""/>
+<login_page display_value="login">6995a144cb11120000f8d856634c9c25</login_page>
+<logo/>
+<logo_alt_text>USCM Department Officer Portal</logo_alt_text>
+<notfound_page display_value=""/>
+<quick_start_config/>
+<rtl_enabled>false</rtl_enabled>
+<sc_catalog display_value=""/>
+<sc_catalog_page display_value=""/>
+<sc_category_page display_value=""/>
+<search_application display_value="Service Portal Default Search Application">00731b9d5b231010d9a5ce1a8581c7dd</search_application>
+<search_results_configuration display_value="Service Portal Search">80eb579d53671010968addeeff7b1215</search_results_configuration>
+<sp_chat_queue display_value=""/>
+<sp_rectangle_menu display_value="USCM Department Officer Menu">f4ea0321550913107f44738ff39786ea</sp_rectangle_menu>
+<sys_class_name>sp_portal</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 06:41:07</sys_created_on>
+<sys_id>3470219dd48513107f44c638f3ceb503</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_name>USCM Department Officer Portal</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_portal_3470219dd48513107f44c638f3ceb503</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 06:34:40</sys_updated_on>
+<theme display_value="Coral">281507c44317d210ca4c1f425db8f2fd</theme>
+<title>USCM Department Officer Portal</title>
+<ts_index_group display_value=""/>
+<url_suffix>uscm_officer</url_suffix>
+</sp_portal>
+<sp_portal action="INSERT_OR_UPDATE">
+<alternate_portal display_value=""/>
+<communication_channels/>
+<css_variables>
+// Primary brand colours
+$brand-primary: #087f8c;
+$brand-success: #21805f;
+$brand-info: #287da1;
+$brand-warning: #b7791f;
+$brand-danger: #c03939;
+
+// Page appearance
+$body-bg: #e8edef;
+$text-color: #103140;
+$link-color: #087f8c;
+$link-hover-color: #065e68;
+
+// Navigation header
+$navbar-inverse-bg: #103140;
+$navbar-inverse-border: #103140;
+$navbar-inverse-color: #ffffff;
+$navbar-inverse-link-color: #ffffff;
+$navbar-inverse-link-hover-color: #b8e4e8;
+$navbar-inverse-link-hover-bg: #17434d;
+$navbar-inverse-link-active-color: #ffffff;
+$navbar-inverse-link-active-bg: #17434d;
+$navbar-inverse-brand-color: #ffffff;
+$navbar-inverse-brand-hover-color: #ffffff;
+
+// Default navigation appearance
+$navbar-default-bg: #103140;
+$navbar-default-border: #103140;
+$navbar-default-color: #ffffff;
+$navbar-default-link-color: #ffffff;
+$navbar-default-link-hover-color: #b8e4e8;
+$navbar-default-link-hover-bg: #17434d;
+$navbar-default-link-active-color: #ffffff;
+$navbar-default-link-active-bg: #17434d;
+$navbar-default-brand-color: #ffffff;
+$navbar-default-brand-hover-color: #ffffff;
+
+// Component appearance
+$panel-bg: #ffffff;
+$panel-default-border: #d6e0e3;
+$panel-default-heading-bg: #f3f6f7;
+$input-border: #cdd9de;
+$input-border-focus: #087f8c;
+$border-radius-base: 6px;
+$border-radius-large: 10px;
+$border-radius-small: 4px;
+
+// Primary button appearance
+$btn-primary-color: #ffffff;
+$btn-primary-bg: #087f8c;
+$btn-primary-border: #087f8c;
+</css_variables>
+<dark_theme display_value=""/>
+<default>false</default>
+<embeddable_macroponents/>
+<enable_ais>true</enable_ais>
+<enable_certificate_based_authentication>false</enable_certificate_based_authentication>
+<enable_embeddables>false</enable_embeddables>
+<enable_favorites>false</enable_favorites>
+<hide_portal_name>false</hide_portal_name>
+<homepage display_value="uscm_field_worker_dashboard">2de3003c340513107f44a44c1268c3b8</homepage>
+<icon/>
+<inactive>false</inactive>
+<kb_knowledge_base display_value=""/>
+<kb_knowledge_page display_value=""/>
+<login_page display_value="login">6995a144cb11120000f8d856634c9c25</login_page>
+<logo/>
+<logo_alt_text>USCM Field Worker Portal</logo_alt_text>
+<notfound_page display_value=""/>
+<quick_start_config/>
+<rtl_enabled>false</rtl_enabled>
+<sc_catalog display_value=""/>
+<sc_catalog_page display_value=""/>
+<sc_category_page display_value=""/>
+<search_application display_value="Service Portal Default Search Application">00731b9d5b231010d9a5ce1a8581c7dd</search_application>
+<search_results_configuration display_value="Service Portal Search">80eb579d53671010968addeeff7b1215</search_results_configuration>
+<sp_chat_queue display_value=""/>
+<sp_rectangle_menu display_value="USCM Field Worker Navigation Menu">98ce7c8d044913107f4470eb95159903</sp_rectangle_menu>
+<sys_class_name>sp_portal</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 09:33:38</sys_created_on>
+<sys_id>b9dd704d044913107f4470eb95159905</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>USCM Field Worker Portal</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_portal_b9dd704d044913107f4470eb95159905</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 02:20:47</sys_updated_on>
+<theme display_value="Coral">281507c44317d210ca4c1f425db8f2fd</theme>
+<title>USCM Field Worker Portal</title>
+<ts_index_group display_value=""/>
+<url_suffix>uscm_worker</url_suffix>
+</sp_portal>
+</unload>
