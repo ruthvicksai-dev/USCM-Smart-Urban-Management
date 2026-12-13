@@ -1,0 +1,3661 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 11:23:48">
+<sys_script_include action="INSERT_OR_UPDATE">
+<access>package_private</access>
+<active>true</active>
+<api_name>x_snc_smart_urba_0.USCMComplaintAnalyzer</api_name>
+<caller_access/>
+<client_callable>false</client_callable>
+<description>USCM complaint analysis engine for automatic service classification, severity assessment, confidence scoring, complaint summary generation and manual review recommendations.</description>
+<mobile_callable>false</mobile_callable>
+<name>USCMComplaintAnalyzer</name>
+<sandbox_callable>false</sandbox_callable>
+<script><![CDATA[
+var USCMComplaintAnalyzer = Class.create();
+
+USCMComplaintAnalyzer.prototype = {
+
+    initialize: function() {},
+
+    analyze: function(title, description) {
+
+        var titleText = this._context(title);
+        var bodyText = this._context(description);
+        var text = titleText + ' ' + bodyText;
+
+        var result = {
+            category: '',
+            subcategory: '',
+            subcategory_code: '',
+            severity: 'medium',
+            confidence: 0,
+            summary: '',
+            ai_status: 'manual_review',
+            manual_review: true,
+            matched_indicators: [],
+            reasoning: '',
+            recommended_action: '',
+            recommended_priority: '3',
+            ambiguous: false,
+            review_reason: '',
+            analysis_method: 'rule_based'
+        };
+
+        // ==========================================
+        // 1. CONTEXTUAL MUNICIPAL KNOWLEDGE BASE
+        // ==========================================
+
+        var rules = [
+
+            // WATER
+
+            ['Water', 'Water Leakage', 'WATER_LEAKAGE',
+                ['water leakage', 'pipeline leakage',
+                 'leaking pipe', 'water leak',
+                 'leaking pipeline', 'water leaking',
+                 'pipe leakage', 'water escaping'],
+                ['water pipe', 'pipe', 'pipeline', 'water'],
+                ['leaking', 'leak', 'leakage',
+                 'escaping', 'flowing out', 'dripping'],
+                'Request the Water Department to inspect the affected pipeline, identify the leakage source and arrange necessary repairs to prevent further water loss and service disruption.'],
+
+            ['Water', 'Water Supply Interruption', 'WATER_SUPPLY',
+                ['water supply interruption', 'no water supply',
+                 'no water', 'water shortage',
+                 'water supply disruption',
+                 'water supply stopped',
+                 'without water'],
+                ['water', 'water supply', 'tap'],
+                ['stopped', 'unavailable', 'interrupted',
+                 'not coming', 'shortage'],
+                'Request the Water Department to investigate the supply interruption, identify the underlying cause and restore normal water distribution.'],
+
+            ['Water', 'Low Water Pressure', 'WATER_PRESSURE',
+                ['low water pressure', 'weak water flow',
+                 'reduced water pressure', 'low pressure'],
+                ['water', 'tap', 'water supply'],
+                ['weak flow', 'low pressure',
+                 'slow flow', 'reduced pressure'],
+                'Request inspection of the distribution network, pumps and valves to identify pressure-related issues and restore adequate water supply.'],
+
+            ['Water', 'Water Contamination', 'WATER_CONTAMINATION',
+                ['contaminated water', 'dirty water',
+                 'polluted water', 'unsafe drinking water',
+                 'water contamination', 'muddy water'],
+                ['water', 'drinking water', 'tap water'],
+                ['dirty', 'polluted', 'contaminated',
+                 'muddy', 'bad smell', 'unsafe'],
+                'Request qualified water quality assessment, identify potential contamination sources and arrange corrective measures to protect public health.'],
+
+            ['Water', 'Pipeline Damage', 'WATER_PIPELINE',
+                ['pipe burst', 'burst pipe',
+                 'pipeline damage', 'damaged pipeline',
+                 'broken pipeline', 'broken water pipe',
+                 'pipeline burst'],
+                ['water pipe', 'pipe', 'pipeline'],
+                ['burst', 'broken', 'damaged',
+                 'cracked', 'ruptured'],
+                'Request inspection of the damaged pipeline, assess the extent of damage and arrange repairs to restore reliable water distribution.'],
+
+            // ROADS
+
+            ['Roads', 'Potholes', 'ROADS_POTHOLE',
+                ['pothole', 'potholes', 'hole in road',
+                 'holes in road', 'road pothole',
+                 'road potholes'],
+                ['road', 'street', 'road surface'],
+                ['holes', 'hole', 'potholes',
+                 'pothole', 'deep holes'],
+                'Request the Roads Department to inspect the affected road, assess the pothole damage and arrange necessary repairs to ensure safe and smooth traffic movement.'],
+
+            ['Roads', 'Road Damage', 'ROADS_DAMAGE',
+                ['road damage', 'damaged road',
+                 'broken road', 'road crack',
+                 'road cracks', 'collapsed road',
+                 'uneven road'],
+                ['road', 'street', 'road surface'],
+                ['damaged', 'broken', 'cracked',
+                 'collapsed', 'uneven'],
+                'Request the Roads Department to assess the damaged road surface and arrange restoration measures to improve road safety and accessibility.'],
+
+            ['Roads', 'Waterlogging', 'ROADS_WATERLOGGING',
+                ['waterlogging', 'water logging',
+                 'waterlogged road', 'flooded road',
+                 'standing water on road',
+                 'rainwater accumulation'],
+                ['road', 'street', 'drainage'],
+                ['flooded', 'water accumulated',
+                 'standing water', 'waterlogged'],
+                'Request inspection of the affected road and drainage network, identify the cause of water accumulation and arrange corrective maintenance.'],
+
+            ['Roads', 'Damaged Footpath', 'ROADS_FOOTPATH',
+                ['damaged footpath', 'broken footpath',
+                 'damaged pavement', 'broken sidewalk',
+                 'footpath'],
+                ['footpath', 'sidewalk', 'pavement'],
+                ['broken', 'damaged', 'cracked',
+                 'blocked', 'uneven'],
+                'Request inspection and restoration of the affected pedestrian pathway to improve accessibility and pedestrian safety.'],
+
+            ['Roads', 'Damaged Road Sign', 'ROADS_SIGN',
+                ['damaged road sign', 'broken road sign',
+                 'missing road sign', 'damaged traffic sign',
+                 'road sign'],
+                ['road sign', 'traffic sign', 'signboard'],
+                ['damaged', 'broken', 'missing',
+                 'fallen', 'unreadable'],
+                'Request inspection of the affected road signage and arrange suitable repair or replacement to maintain road safety.'],
+
+            // POWER
+
+            ['Power', 'Power Outage', 'POWER_OUTAGE',
+                ['power outage', 'power cut',
+                 'no electricity', 'power failure',
+                 'electricity outage',
+                 'power supply interruption',
+                 'blackout', 'without electricity'],
+                ['power', 'electricity', 'electric supply'],
+                ['stopped', 'unavailable', 'interrupted',
+                 'not coming', 'failure'],
+                'Request the Power Department to investigate the electricity interruption and arrange qualified technical assessment to restore normal service.'],
+
+            ['Power', 'Streetlight Failure', 'POWER_STREETLIGHT',
+                ['streetlight failure', 'street light failure',
+                 'streetlight', 'streetlights',
+                 'street light', 'street lights'],
+                ['streetlight', 'street light',
+                 'streetlights', 'street lights'],
+                ['not working', 'broken', 'failed',
+                 'not glowing', 'damaged'],
+                'Request inspection of the affected streetlight and arrange qualified maintenance to restore public lighting and improve visibility.'],
+
+            ['Power', 'Transformer Failure', 'POWER_TRANSFORMER',
+                ['transformer failure', 'transformer fault',
+                 'transformer overheating',
+                 'damaged transformer', 'transformer'],
+                ['transformer'],
+                ['failed', 'fault', 'overheating',
+                 'damaged', 'not working'],
+                'Request qualified electrical personnel to assess the transformer condition and arrange corrective maintenance to restore reliable electricity service.'],
+
+            ['Power', 'Exposed Electrical Wiring', 'POWER_WIRING',
+                ['exposed live wire', 'exposed electrical wiring',
+                 'exposed wire', 'live wire',
+                 'dangling wire', 'electrical wiring',
+                 'electric shock'],
+                ['wire', 'wires', 'electrical wiring',
+                 'electric cable'],
+                ['exposed', 'dangling', 'live',
+                 'damaged', 'hanging'],
+                'Request qualified electrical personnel to secure the affected area, assess the reported wiring issue and resolve the potential public safety hazard.'],
+
+            ['Power', 'Damaged Electric Pole', 'POWER_POLE',
+                ['damaged electric pole', 'broken electric pole',
+                 'fallen electric pole', 'leaning electric pole',
+                 'electric pole', 'electricity pole'],
+                ['electric pole', 'electricity pole',
+                 'power pole'],
+                ['fallen', 'leaning', 'broken',
+                 'damaged', 'unstable'],
+                'Request qualified electrical personnel to assess the damaged pole, secure the affected area and arrange appropriate repair or replacement.'],
+
+            // GENERAL CATEGORY FALLBACKS
+
+            ['Water', 'Other', 'WATER_OTHER',
+                ['water', 'water pump',
+                 'water tank', 'pipeline'],
+                [], [],
+                'Request the Water Department to investigate the reported issue and determine suitable corrective measures.'],
+
+            ['Roads', 'Other', 'ROADS_OTHER',
+                ['road', 'roads', 'road infrastructure'],
+                [], [],
+                'Request the Roads Department to assess the reported infrastructure issue and arrange appropriate maintenance.'],
+
+            ['Power', 'Other', 'POWER_OTHER',
+                ['electricity', 'electrical', 'power'],
+                [], [],
+                'Request qualified departmental personnel to assess the reported electrical issue and determine corrective measures.'],
+
+            // LEGACY CLASSIFICATIONS
+
+            ['Sanitation', '', '',
+                ['garbage collection', 'waste collection',
+                 'overflowing bin', 'sewage',
+                 'drainage blockage', 'drain blockage',
+                 'garbage', 'waste', 'litter',
+                 'sanitation'],
+                ['garbage', 'waste', 'drain', 'bin'],
+                ['overflowing', 'blocked',
+                 'accumulated', 'not collected'],
+                'Request the Sanitation Department to inspect the affected location and arrange corrective services to maintain public hygiene.'],
+
+            ['General Maintenance', '', '',
+                ['public facility', 'park maintenance',
+                 'broken bench', 'damaged bench',
+                 'public property', 'facility maintenance',
+                 'general maintenance', 'maintenance'],
+                ['park', 'bench', 'public facility'],
+                ['broken', 'damaged', 'not working'],
+                'Request municipal maintenance personnel to inspect the affected facility and arrange suitable repair or restoration.']
+        ];
+
+        // ==========================================
+        // 2. CONTEXTUAL CLASSIFICATION ENGINE
+        // ==========================================
+
+        var candidates = [];
+        var categoryScores = {};
+
+        for (var i = 0; i < rules.length; i++) {
+
+            var rule = rules[i];
+
+            var evidence = this._scoreRule(
+                rule,
+                titleText,
+                bodyText
+            );
+
+            if (evidence.score > 0) {
+
+                candidates.push({
+                    category: rule[0],
+                    subcategory: rule[1],
+                    code: rule[2],
+                    score: evidence.score,
+                    indicators: evidence.indicators,
+                    relationship: evidence.relationship,
+                    action: rule[6]
+                });
+
+                categoryScores[rule[0]] = Math.max(
+                    categoryScores[rule[0]] || 0,
+                    evidence.score
+                );
+            }
+        }
+
+        candidates.sort(function(a, b) {
+            return b.score - a.score;
+        });
+
+        var rankedCategories = [];
+
+        for (var name in categoryScores) {
+
+            if (categoryScores.hasOwnProperty(name)) {
+
+                rankedCategories.push({
+                    name: name,
+                    score: categoryScores[name]
+                });
+            }
+        }
+
+        rankedCategories.sort(function(a, b) {
+            return b.score - a.score;
+        });
+
+        // ==========================================
+        // 3. CONFIDENCE AND AMBIGUITY
+        // ==========================================
+
+        if (candidates.length > 0) {
+
+            var best = candidates[0];
+
+            result.category = best.category;
+            result.subcategory = best.subcategory;
+            result.subcategory_code = best.code;
+            result.matched_indicators = best.indicators;
+            result.recommended_action = best.action;
+
+            var secondScore =
+                rankedCategories.length > 1 ?
+                rankedCategories[1].score : 0;
+
+            var margin = best.score - secondScore;
+
+            result.ambiguous =
+                secondScore >= 12 &&
+                secondScore >= best.score * 0.65;
+
+            for (var n = 1; n < candidates.length; n++) {
+
+                var alternative = candidates[n];
+
+                if (
+                    alternative.category === best.category &&
+                    alternative.code !== best.code &&
+                    alternative.subcategory !== 'Other' &&
+                    alternative.score >= best.score * 0.85
+                ) {
+
+                    result.ambiguous = true;
+                    break;
+                }
+            }
+
+            result.confidence = Math.min(
+                98,
+                Math.round(
+                    45 +
+                    Math.min(best.score, 40) +
+                    Math.min(margin, 10) +
+                    (best.relationship ? 5 : 0)
+                )
+            );
+
+            if (best.subcategory === 'Other') {
+
+                result.confidence = Math.min(
+                    result.confidence, 70
+                );
+            }
+
+            if (result.ambiguous) {
+
+                result.confidence = Math.min(
+                    result.confidence, 65
+                );
+            }
+
+            result.reasoning =
+                'Context-aware rule-based classification. ' +
+                'Matched evidence: ' +
+                best.indicators.join(', ') +
+                '. Context score: ' + best.score +
+                '. Competing score: ' + secondScore +
+                '. Object-problem relationship: ' +
+                (best.relationship ? 'Detected' : 'Not detected') +
+                '. Confidence is a heuristic evidence score.';
+
+        } else {
+
+            result.reasoning =
+                'No reliable municipal service evidence identified.';
+
+            result.recommended_action =
+                'Request supervisor assessment and additional complaint details to identify the correct service category and departmental response.';
+        }
+
+        // ==========================================
+        // 4. CONTEXTUAL SEVERITY ASSESSMENT
+        // ==========================================
+
+        var critical = [
+            'critical',
+            'emergency',
+            'immediate danger',
+            'major flooding',
+            'collapsed',
+            'exposed live wire',
+            'exposed electrical wiring',
+            'electric shock',
+            'unsafe drinking water',
+            'road collapse',
+            'risk to life',
+            'live wire on road'
+        ];
+
+        var high = [
+            'major',
+            'severe',
+            'burst',
+            'overflow',
+            'overflowing',
+            'outage',
+            'heavy leakage',
+            'flooding',
+            'contaminated water',
+            'overheating',
+            'blackout',
+            'entire area',
+            'road blocked',
+            'no water supply',
+            'water supply interruption',
+            'water supply stopped',
+            'no electricity',
+            'without water',
+            'without electricity'
+        ];
+
+        var low = [
+            'minor',
+            'small',
+            'slight',
+            'routine'
+        ];
+
+        var criticalHits = this._hits(text, critical);
+        var highHits = this._hits(text, high);
+        var lowHits = this._hits(text, low);
+
+        var impact = this._assessImpact(text);
+
+        result.severity = criticalHits.length ?
+            'critical' :
+            (
+                highHits.length ||
+                (
+                    result.category &&
+                    impact.significant
+                )
+            ) ?
+                'high' :
+                (
+                    lowHits.length &&
+                    result.category &&
+                    !result.ambiguous
+                ) ?
+                    'low' : 'medium';
+
+        result.severity_indicators =
+            criticalHits.concat(highHits, lowHits);
+
+        if (impact.significant) {
+
+            result.severity_indicators.push(
+                'Significant reported impact'
+            );
+        }
+
+        // ==========================================
+        // 5. PUBLIC SAFETY ASSESSMENT
+        // ==========================================
+
+        var safetyHits = this._hits(text, [
+            'immediate danger',
+            'electric shock',
+            'exposed live wire',
+            'exposed electrical wiring',
+            'live wire',
+            'unsafe drinking water',
+            'collapsed',
+            'road collapse',
+            'risk to life',
+            'major flooding'
+        ]);
+
+        result.public_safety = safetyHits.length ?
+
+            'Potential safety hazard reported; verify urgently' :
+
+            'No explicit safety hazard identified; not verified';
+
+        // ==========================================
+        // 6. SERVICE DISRUPTION AND IMPACT
+        // ==========================================
+
+        var disruptionHits = this._hits(text, [
+            'no water',
+            'no water supply',
+            'no electricity',
+            'power outage',
+            'blackout',
+            'road blocked',
+            'water supply disruption',
+            'water supply interruption',
+            'without water',
+            'without electricity'
+        ]);
+
+        result.service_disruption =
+            disruptionHits.length ?
+
+            'Disruption reported; extent requires verification' :
+
+            'Extent not established from description';
+
+        result.issue_overview = result.category ?
+
+            'Reported ' +
+            (result.subcategory || result.category) +
+            ' issue. Contextual classification is based on complaint text.' :
+
+            'Insufficient information to identify the service issue.';
+
+        if (impact.details.length > 0) {
+
+            result.reasoning +=
+                ' Reported impact: ' +
+                impact.details.join('; ') +
+                '. Requires departmental verification.';
+        }
+
+        // ==========================================
+        // 7. AUTOMATIC PRIORITY MAPPING
+        // ==========================================
+
+        var priorityMap = {
+            critical: '1',
+            high: '2',
+            medium: '3',
+            low: '4'
+        };
+
+        result.recommended_priority =
+            priorityMap[result.severity];
+
+        // ==========================================
+        // 8. MANUAL REVIEW SAFEGUARDS
+        // ==========================================
+
+        var reasons = [];
+
+        if (!result.category) {
+
+            reasons.push(
+                'Unknown service category'
+            );
+        }
+
+        if (result.ambiguous) {
+
+            reasons.push(
+                'Competing contextual indicators'
+            );
+        }
+
+        if (result.confidence < 80) {
+
+            reasons.push(
+                'Insufficient classification confidence'
+            );
+        }
+
+        if (result.severity === 'critical') {
+
+            reasons.push(
+                'Critical severity requires supervisor review'
+            );
+        }
+
+        if (this._possiblyResolved(title, description)) {
+
+            reasons.push(
+                'Complaint may describe a resolved or historical issue'
+            );
+        }
+
+        result.manual_review = reasons.length > 0;
+
+        result.ai_status = result.manual_review ?
+            'manual_review' : 'completed';
+
+        result.review_reason = reasons.join('; ');
+
+        // ==========================================
+        // 9. CONTEXTUAL RECOMMENDATIONS
+        // ==========================================
+
+        if (result.severity === 'critical') {
+
+            result.recommended_action =
+                'Escalate immediately for supervisor review. ' +
+                result.recommended_action;
+
+        } else if (result.severity === 'high') {
+
+            result.recommended_action =
+                'Prioritize departmental assessment. ' +
+                result.recommended_action;
+        }
+
+        if (impact.significant) {
+
+            result.recommended_action +=
+                ' Verify the reported impact and coordinate appropriate service restoration measures.';
+        }
+
+        result.summary = this.formatReport(result);
+
+        return result;
+    },
+
+    // ==============================================
+    // 10. COMPACT AI SUMMARY WITH CATEGORY FALLBACK
+    // ==============================================
+
+    formatReport: function(result) {
+
+        var severity = String(
+            result.final_severity ||
+            result.severity ||
+            'medium'
+        ).toLowerCase();
+
+        var priority = String(
+            result.final_priority ||
+            result.recommended_priority ||
+            '3'
+        );
+
+        var severityLabel =
+            severity.charAt(0).toUpperCase() +
+            severity.slice(1);
+
+        var confidence = Number(
+            result.confidence || 0
+        );
+
+        if (isNaN(confidence)) {
+            confidence = 0;
+        }
+
+        confidence = Math.max(
+            0, Math.min(100, confidence)
+        );
+
+        var issue =
+            result.subcategory &&
+            result.subcategory !== 'Other' ?
+
+            result.subcategory :
+
+            result.category ||
+            'Unidentified service issue';
+
+        var confidenceLabel = confidence + '%';
+
+        // Display validated selected-category fallback.
+        // Do not modify independent AI predictions.
+
+        if (
+            result.classification_fallback &&
+            result.selected_category
+        ) {
+
+            issue = result.selected_category;
+
+            if (result.selected_subcategory) {
+
+                issue += ' - ' +
+                    result.selected_subcategory;
+            }
+
+            confidenceLabel =
+                'Insufficient textual evidence';
+        }
+
+        var action = String(
+            result.recommended_action ||
+            'Request supervisor assessment and appropriate departmental action.'
+        );
+
+        if (
+            result.manual_review &&
+            !result.source_note &&
+            !result.source_validation &&
+            severity !== 'critical'
+        ) {
+
+            action =
+                'Request supervisor validation before departmental assignment. ' +
+                action;
+        }
+
+        var lines = [
+
+            'AI ANALYSIS SUMMARY',
+
+            '',
+
+            'Issue: ' + issue,
+
+            'Severity: ' + severityLabel +
+                ' | Priority: P' + priority,
+
+            'Confidence: ' + confidenceLabel,
+
+            '',
+
+            'Recommended Action: ' + action
+        ];
+
+        if (result.manual_review) {
+
+            lines.push(
+                '',
+                'Review: ' +
+                (
+                    result.review_reason ||
+                    'Supervisor verification required.'
+                )
+            );
+        }
+
+        if (result.source_note) {
+
+            lines.push(
+                '',
+                'Source: ' + result.source_note
+            );
+        }
+
+        return lines.join('\n');
+    },
+
+    // ==============================================
+    // 11. CONTEXTUAL EVIDENCE SCORING
+    // ==============================================
+
+    _scoreRule: function(rule, title, body) {
+
+        var indicators = [];
+        var score = 0;
+        var relationship = false;
+
+        var phrases = rule[3].slice(0);
+
+        phrases.sort(function(a, b) {
+            return b.length - a.length;
+        });
+
+        var accepted = [];
+
+        for (var i = 0; i < phrases.length; i++) {
+
+            var phrase = phrases[i];
+
+            var inTitle = this._contains(
+                title, phrase
+            );
+
+            var inBody = this._contains(
+                body, phrase
+            );
+
+            if (!inTitle && !inBody) {
+                continue;
+            }
+
+            var overlap = false;
+
+            for (var j = 0; j < accepted.length; j++) {
+
+                if (this._contains(
+                    accepted[j], phrase
+                )) {
+
+                    overlap = true;
+                    break;
+                }
+            }
+
+            if (overlap) {
+                continue;
+            }
+
+            accepted.push(phrase);
+            indicators.push(phrase);
+
+            var weight =
+                phrase.indexOf(' ') >= 0 ?
+                18 : 12;
+
+            if (inTitle) {
+                weight += 6;
+            }
+
+            if (inTitle && inBody) {
+                weight += 3;
+            }
+
+            if (rule[1] === 'Other') {
+                weight = 3;
+            }
+
+            score += weight;
+        }
+
+        var clauses = (
+            title + ' | ' + body
+        ).split('|');
+
+        for (var c = 0; c < clauses.length; c++) {
+
+            var clause = clauses[c];
+
+            for (var o = 0; o < rule[4].length; o++) {
+
+                for (var p = 0; p < rule[5].length; p++) {
+
+                    if (this._near(
+                        clause,
+                        rule[4][o],
+                        rule[5][p],
+                        12
+                    )) {
+
+                        relationship = true;
+
+                        indicators.push(
+                            'Context: ' +
+                            rule[4][o] + ' + ' +
+                            rule[5][p]
+                        );
+
+                        break;
+                    }
+                }
+
+                if (relationship) {
+                    break;
+                }
+            }
+
+            if (relationship) {
+                break;
+            }
+        }
+
+        if (relationship) {
+            score += 22;
+        }
+
+        if (score > 0 && rule[1] !== 'Other') {
+
+            var activeHits = this._hits(
+                title + ' ' + body,
+                [
+                    'still',
+                    'currently',
+                    'continuously',
+                    'since',
+                    'not working',
+                    'not coming',
+                    'requires repair'
+                ]
+            );
+
+            if (activeHits.length > 0) {
+
+                score += 4;
+
+                indicators.push(
+                    'Active issue context'
+                );
+            }
+        }
+
+        if (rule[1] === 'Other') {
+            score = Math.min(score, 9);
+        }
+
+        return {
+            score: score,
+            indicators: indicators,
+            relationship: relationship
+        };
+    },
+
+    // ==============================================
+    // 12. CONTEXT AND NEGATION PROCESSING
+    // ==============================================
+
+    _context: function(value) {
+
+        var raw = String(value || '')
+            .toLowerCase()
+            .replace(/[\u2018\u2019]/g, "'")
+            .replace(/\bisn't\b/g, 'is not')
+            .replace(/\baren't\b/g, 'are not')
+            .replace(/\bdoesn't\b/g, 'does not');
+
+        raw = raw
+
+            .replace(
+                /\bno water leakage\b/g,
+                'no leakage'
+            )
+
+            .replace(
+                /\bno water leaks?\b/g,
+                'no leakage'
+            )
+
+            .replace(
+                /\bno water supply\b/g,
+                'water supply interruption'
+            )
+
+            .replace(
+                /\bno water\b(?!\s+(?:leak|leakage|damage|contamination))/g,
+                'water supply interruption'
+            )
+
+            .replace(
+                /\bno electricity\b/g,
+                'power outage'
+            )
+
+            .replace(
+                /\bwithout electricity\b/g,
+                'power outage'
+            )
+
+            .replace(
+                /\bwithout water\b/g,
+                'water supply interruption'
+            )
+
+            .replace(
+                /\bwater is not coming\b/g,
+                'water supply interruption'
+            )
+
+            .replace(
+                /\belectricity is not coming\b/g,
+                'power outage'
+            );
+
+        var clauses = raw.split(
+            /[.!?;,\n]+|\b(?:but|however|although|yet|and)\b/
+        );
+
+        var output = [];
+
+        for (var i = 0; i < clauses.length; i++) {
+
+            var clause = this._normalize(
+                clauses[i]
+            );
+
+            clause = clause
+
+                .replace(
+                    /\bnot working\b/g,
+                    'operational failure'
+                )
+
+                .replace(
+                    /\bnot glowing\b/g,
+                    'operational failure'
+                )
+
+                .replace(
+                    /\bnot coming\b/g,
+                    'unavailable'
+                )
+
+                .replace(
+                    /\bnot collected\b/g,
+                    'collection failure'
+                );
+
+            if (
+                /\b(?:no|not|never|denies|denied|without)\b/.test(
+                    clause
+                )
+            ) {
+
+                clause = clause.replace(
+                    /\b(?:no|not|never|denies|denied|without)\b.*$/,
+                    ''
+                );
+            }
+
+            if (
+                /\b(?:working properly|working normally|working fine|functioning normally|no issue)\b/.test(
+                    clause
+                )
+            ) {
+                continue;
+            }
+
+            clause = clause
+
+                .replace(
+                    /\boperational failure\b/g,
+                    'not working'
+                )
+
+                .replace(
+                    /\bcollection failure\b/g,
+                    'not collected'
+                );
+
+            if (clause) {
+                output.push(clause);
+            }
+        }
+
+        return output.join(' | ');
+    },
+
+    // ==============================================
+    // 13. TEXT NORMALIZATION
+    // ==============================================
+
+    _normalize: function(value) {
+
+        return String(value || '')
+
+            .toLowerCase()
+
+            .replace(/[^a-z0-9\s]/g, ' ')
+
+            .replace(/\bpotholes?\b/g, function(match) {
+                return match;
+            })
+
+            .replace(/\bpipe line\b/g, 'pipeline')
+
+            .replace(/\bwater logging\b/g, 'waterlogging')
+
+            .replace(/\s+/g, ' ')
+
+            .replace(/^\s+|\s+$/g, '');
+    },
+
+    // ==============================================
+    // 14. EXACT PHRASE MATCHING
+    // ==============================================
+
+    _contains: function(text, phrase) {
+
+        return (' ' + text + ' ').indexOf(
+            ' ' + phrase + ' '
+        ) !== -1;
+    },
+
+    // ==============================================
+    // 15. MATCHED INDICATOR EXTRACTION
+    // ==============================================
+
+    _hits: function(text, phrases) {
+
+        var hits = [];
+
+        for (var i = 0; i < phrases.length; i++) {
+
+            if (this._contains(text, phrases[i])) {
+
+                hits.push(phrases[i]);
+            }
+        }
+
+        return hits;
+    },
+
+    // ==============================================
+    // 16. OBJECT-PROBLEM PROXIMITY
+    // ==============================================
+
+    _near: function(text, object, problem, distance) {
+
+        var words = text.split(/\s+/);
+
+        var objectWords = object.split(' ');
+        var problemWords = problem.split(' ');
+
+        for (var i = 0; i < words.length; i++) {
+
+            if (
+                words.slice(
+                    i, i + objectWords.length
+                ).join(' ') !== object
+            ) {
+                continue;
+            }
+
+            for (var j = 0; j < words.length; j++) {
+
+                if (
+                    words.slice(
+                        j, j + problemWords.length
+                    ).join(' ') === problem &&
+                    Math.abs(i - j) <= distance
+                ) {
+
+                    return true;
+                }
+            }
+        }
+
+        return false;
+    },
+
+    // ==============================================
+    // 17. REPORTED IMPACT ASSESSMENT
+    // ==============================================
+
+    _assessImpact: function(text) {
+
+        var result = {
+            significant: false,
+            details: []
+        };
+
+        var people = text.match(
+            /\b(\d+)\s+(households|families|houses|residents|people)\b/
+        );
+
+        if (people) {
+
+            var count = Number(people[1]);
+
+            result.details.push(
+                'Reported count: ' +
+                count + ' ' + people[2]
+            );
+
+            if (
+                count >= 100 &&
+                /\b(?:affected|without|interruption|outage|disruption)\b/.test(text)
+            ) {
+
+                result.significant = true;
+            }
+        }
+
+        var duration = text.match(
+            /\b(?:for|since)\s+(\d+)\s+(hours?|days?|weeks?)\b/
+        );
+
+        if (duration) {
+
+            var amount = Number(duration[1]);
+            var unit = duration[2];
+
+            var hours = amount;
+
+            if (unit.indexOf('day') === 0) {
+                hours = amount * 24;
+            }
+
+            if (unit.indexOf('week') === 0) {
+                hours = amount * 168;
+            }
+
+            result.details.push(
+                'Reported duration: ' +
+                amount + ' ' + unit
+            );
+
+            if (
+                hours >= 48 &&
+                /\b(?:outage|interruption|disruption|unavailable)\b/.test(text)
+            ) {
+
+                result.significant = true;
+            }
+        }
+
+        return result;
+    },
+
+    // ==============================================
+    // 18. RESOLVED ISSUE DETECTION
+    // ==============================================
+
+    _possiblyResolved: function(title, description) {
+
+        var text = this._normalize(
+            String(title || '') + ' ' +
+            String(description || '')
+        );
+
+        return /\b(?:was repaired|already repaired|has been repaired|issue resolved|already resolved|was fixed|already fixed|service restored)\b/.test(
+            text
+        );
+    },
+
+    type: 'USCMComplaintAnalyzer'
+};
+]]></script>
+<sys_class_name>sys_script_include</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 06:51:01</sys_created_on>
+<sys_id>66627fa7d9b013107f44efbf13f0459e</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_name>USCMComplaintAnalyzer</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_script_include_66627fa7d9b013107f44efbf13f0459e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 11:44:46</sys_updated_on>
+</sys_script_include>
+<sys_script_include action="INSERT_OR_UPDATE">
+<access>package_private</access>
+<active>true</active>
+<api_name>x_snc_smart_urba_0.	USCMAssetRiskPredictor</api_name>
+<caller_access/>
+<client_callable>false</client_callable>
+<description>Calculates service asset risk scores using recent sensor anomalies, maintenance history and asset age. Provides risk classification and preventive maintenance recommendations.</description>
+<mobile_callable>false</mobile_callable>
+<name>	USCMAssetRiskPredictor</name>
+<sandbox_callable>false</sandbox_callable>
+<script><![CDATA[var USCMAssetRiskPredictor = Class.create();
+
+USCMAssetRiskPredictor.prototype = {
+
+    initialize: function() {},
+
+    calculate: function(assetId) {
+
+        // ==========================================
+        // 1. CONFIGURATION
+        // ==========================================
+
+        var ASSET_TABLE =
+            'x_snc_smart_urba_0_service_asset';
+
+        var SENSOR_TABLE =
+            'x_snc_smart_urba_0_sensor_reading';
+
+        var COMPLAINT_TABLE =
+            'x_snc_smart_urba_0_urban_service_issue';
+
+        var asset = new GlideRecord(ASSET_TABLE);
+
+        if (!asset.get(assetId)) {
+
+            throw new Error(
+                'Service Asset not found.'
+            );
+        }
+
+        var sensorRisk = 0;
+        var maintenanceRisk = 0;
+        var ageRisk = 0;
+        var complaintRisk = 0;
+
+        var totalReadings = 0;
+        var warningCount = 0;
+        var criticalCount = 0;
+        var normalCount = 0;
+        var unknownCount = 0;
+
+        var recentCriticalCount = 0;
+        var recentWarningCount = 0;
+
+        var complaintCount = 0;
+        var criticalComplaintCount = 0;
+        var highComplaintCount = 0;
+
+        var reasoning = [];
+        var dataWarnings = [];
+
+        var now = new GlideDateTime();
+
+        // ==========================================
+        // 2. ANALYZE SENSOR HISTORY
+        // ==========================================
+
+        var reading = new GlideRecord(SENSOR_TABLE);
+
+        reading.addQuery(
+            'service_asset',
+            assetId
+        );
+
+        reading.addQuery(
+            'recorded_at',
+            '>=',
+            gs.daysAgo(30)
+        );
+
+        reading.addQuery(
+            'recorded_at',
+            '<=',
+            now.getValue()
+        );
+
+        reading.orderByDesc('recorded_at');
+        reading.setLimit(50);
+        reading.query();
+
+        var latestReadingDate = '';
+        var latestReadingStatus = '';
+
+        while (reading.next()) {
+
+            totalReadings++;
+
+            var status = String(
+                reading.getDisplayValue('status') ||
+                reading.getValue('status') ||
+                ''
+            ).toLowerCase();
+
+            var recordedAt =
+                reading.getValue('recorded_at');
+
+            var readingAge =
+                this._daysSince(recordedAt);
+
+            if (totalReadings === 1) {
+
+                latestReadingDate = recordedAt;
+                latestReadingStatus = status;
+            }
+
+            if (status === 'critical') {
+
+                criticalCount++;
+
+                if (
+                    readingAge !== null &&
+                    readingAge <= 7
+                ) {
+
+                    recentCriticalCount++;
+                }
+
+            } else if (status === 'warning') {
+
+                warningCount++;
+
+                if (
+                    readingAge !== null &&
+                    readingAge <= 7
+                ) {
+
+                    recentWarningCount++;
+                }
+
+            } else if (status === 'normal') {
+
+                normalCount++;
+
+            } else {
+
+                unknownCount++;
+            }
+        }
+
+        // ==========================================
+        // 3. SENSOR RISK CALCULATION
+        // Maximum contribution: 40 points
+        // ==========================================
+
+        var validReadings =
+            criticalCount +
+            warningCount +
+            normalCount;
+
+        var abnormalRate = 0;
+        var criticalRate = 0;
+
+        if (validReadings > 0) {
+
+            abnormalRate =
+                (criticalCount + warningCount) /
+                validReadings;
+
+            criticalRate =
+                criticalCount / validReadings;
+
+            var frequencyRisk =
+
+                criticalRate * 25 +
+
+                (warningCount / validReadings) * 12;
+
+            var recurrenceRisk = Math.min(
+                10,
+                recentCriticalCount * 3 +
+                recentWarningCount
+            );
+
+            var latestStatusRisk = 0;
+
+            var latestAge =
+                this._daysSince(latestReadingDate);
+
+            if (
+                latestAge !== null &&
+                latestAge <= 7
+            ) {
+
+                if (latestReadingStatus === 'critical') {
+
+                    latestStatusRisk = 5;
+
+                } else if (
+                    latestReadingStatus === 'warning'
+                ) {
+
+                    latestStatusRisk = 2;
+                }
+            }
+
+            sensorRisk = Math.min(
+
+                40,
+
+                Math.round(
+                    frequencyRisk +
+                    recurrenceRisk +
+                    latestStatusRisk
+                )
+            );
+
+            reasoning.push(
+
+                'Sensor assessment: ' +
+
+                validReadings +
+                ' recognized readings, ' +
+
+                criticalCount +
+                ' critical and ' +
+
+                warningCount +
+                ' warning readings. ' +
+
+                'Abnormal reading rate: ' +
+
+                Math.round(abnormalRate * 100) +
+
+                '%. Sensor risk: ' +
+
+                sensorRisk + '/40.'
+            );
+
+            if (validReadings < 5) {
+
+                dataWarnings.push(
+                    'Limited sensor reading history.'
+                );
+            }
+
+        } else {
+
+            dataWarnings.push(
+                'No recognized sensor readings available ' +
+                'within the last 30 days.'
+            );
+        }
+
+        if (unknownCount > 0) {
+
+            dataWarnings.push(
+
+                unknownCount +
+
+                ' sensor readings have unrecognized status values.'
+            );
+        }
+
+        // ==========================================
+        // 4. MAINTENANCE RISK
+        // Maximum contribution: 25 points
+        // ==========================================
+
+        var maintenanceDays = this._daysSince(
+
+            asset.getValue(
+                'last_maintenance_date'
+            )
+        );
+
+        if (maintenanceDays === null) {
+
+            maintenanceRisk = 10;
+
+            dataWarnings.push(
+                'Maintenance date unavailable or invalid.'
+            );
+
+        } else if (maintenanceDays >= 365) {
+
+            maintenanceRisk = 25;
+
+        } else if (maintenanceDays >= 180) {
+
+            maintenanceRisk = 18;
+
+        } else if (maintenanceDays >= 90) {
+
+            maintenanceRisk = 10;
+
+        } else if (maintenanceDays >= 30) {
+
+            maintenanceRisk = 5;
+        }
+
+        reasoning.push(
+
+            'Maintenance assessment: ' +
+
+            (
+                maintenanceDays === null ?
+
+                'Date unavailable' :
+
+                maintenanceDays +
+                ' days since last maintenance'
+            ) +
+
+            '. Maintenance risk: ' +
+
+            maintenanceRisk + '/25.'
+        );
+
+        // ==========================================
+        // 5. ASSET AGE RISK
+        // Maximum contribution: 20 points
+        // ==========================================
+
+        var ageDays = this._daysSince(
+
+            asset.getValue(
+                'installation_date'
+            )
+        );
+
+        if (ageDays === null) {
+
+            dataWarnings.push(
+                'Installation date unavailable or invalid.'
+            );
+
+        } else if (ageDays >= 3650) {
+
+            ageRisk = 20;
+
+        } else if (ageDays >= 1825) {
+
+            ageRisk = 15;
+
+        } else if (ageDays >= 730) {
+
+            ageRisk = 10;
+
+        } else if (ageDays >= 365) {
+
+            ageRisk = 5;
+        }
+
+        reasoning.push(
+
+            'Asset lifecycle assessment: ' +
+
+            (
+                ageDays === null ?
+
+                'Installation date unavailable' :
+
+                ageDays + ' days in service'
+            ) +
+
+            '. Age risk: ' +
+
+            ageRisk + '/20.'
+        );
+
+        // ==========================================
+        // 6. HISTORICAL COMPLAINT ANALYSIS
+        // Maximum contribution: 15 points
+        // ==========================================
+
+        var complaint = new GlideRecord(
+            COMPLAINT_TABLE
+        );
+
+        complaint.addQuery(
+            'service_asset',
+            assetId
+        );
+
+        complaint.addQuery(
+            'sys_created_on',
+            '>=',
+            gs.daysAgo(180)
+        );
+
+        complaint.orderByDesc('sys_created_on');
+        complaint.query();
+
+        while (complaint.next()) {
+
+            var correlationId = String(
+
+                complaint.getValue(
+                    'correlation_id'
+                ) || ''
+            );
+
+            // Exclude automatically generated
+            // predictive maintenance complaints.
+            // Prevent self-reinforcing risk scores.
+
+            if (
+                correlationId.indexOf(
+                    'USCM-PM-'
+                ) === 0
+            ) {
+
+                continue;
+            }
+
+            complaintCount++;
+
+            var complaintSeverity =
+                complaint.getValue('severity');
+
+            if (complaintSeverity === 'critical') {
+
+                criticalComplaintCount++;
+
+            } else if (
+                complaintSeverity === 'high'
+            ) {
+
+                highComplaintCount++;
+            }
+        }
+
+        complaintRisk = Math.min(
+
+            15,
+
+            complaintCount * 2 +
+
+            criticalComplaintCount * 3 +
+
+            highComplaintCount
+        );
+
+        reasoning.push(
+
+            'Complaint history: ' +
+
+            complaintCount +
+
+            ' linked non-predictive complaints ' +
+
+            'within the last 180 days. ' +
+
+            'Critical complaints: ' +
+
+            criticalComplaintCount +
+
+            '. High severity complaints: ' +
+
+            highComplaintCount +
+
+            '. Complaint risk: ' +
+
+            complaintRisk + '/15.'
+        );
+
+        // ==========================================
+        // 7. CALCULATE BASE RISK
+        // ==========================================
+
+        var baseScore = Math.min(
+
+            100,
+
+            sensorRisk +
+
+            maintenanceRisk +
+
+            ageRisk +
+
+            complaintRisk
+        );
+
+        var score = baseScore;
+
+        // ==========================================
+        // 8. OPERATIONAL CONDITION ADJUSTMENT
+        // ==========================================
+
+        var operationalStatus = String(
+
+            asset.getValue(
+                'operational_status'
+            ) || ''
+        ).toLowerCase();
+
+        if (operationalStatus === 'failed') {
+
+            score = Math.max(score, 75);
+
+            reasoning.push(
+
+                'Operational adjustment: Asset marked ' +
+
+                'as failed. Minimum risk score of 75 applied.'
+            );
+
+        } else if (
+            operationalStatus === 'degraded'
+        ) {
+
+            score = Math.max(score, 50);
+
+            reasoning.push(
+
+                'Operational adjustment: Asset marked ' +
+
+                'as degraded. Minimum risk score of 50 applied.'
+            );
+
+        } else if (
+            operationalStatus === 'under_maintenance'
+        ) {
+
+            score = Math.max(score, 25);
+
+            reasoning.push(
+
+                'Asset is currently under maintenance.'
+            );
+
+        } else if (!operationalStatus) {
+
+            dataWarnings.push(
+                'Operational status unavailable.'
+            );
+        }
+
+        score = Math.max(
+
+            0,
+
+            Math.min(
+                100,
+                Math.round(score)
+            )
+        );
+
+        // ==========================================
+        // 9. ASSESS DATA COMPLETENESS
+        // ==========================================
+
+        var confidence = 0;
+
+        if (validReadings >= 10) {
+
+            confidence += 40;
+
+        } else if (validReadings >= 5) {
+
+            confidence += 30;
+
+        } else if (validReadings > 0) {
+
+            confidence += 15;
+        }
+
+        if (maintenanceDays !== null) {
+
+            confidence += 20;
+        }
+
+        if (ageDays !== null) {
+
+            confidence += 20;
+        }
+
+        if (operationalStatus) {
+
+            confidence += 20;
+        }
+
+        confidence = Math.min(
+            100,
+            confidence
+        );
+
+        var confidenceLevel =
+
+            confidence >= 80 ?
+
+                'high' :
+
+                confidence >= 50 ?
+
+                    'medium' :
+
+                    'low';
+
+        // ==========================================
+        // 10. DETERMINE FINAL RISK LEVEL
+        // ==========================================
+
+        var level = 'low';
+
+        var recommendation =
+            'Continue routine asset monitoring.';
+
+        var recommendedPriority = '4';
+
+        if (score >= 75) {
+
+            level = 'critical';
+
+            recommendedPriority = '1';
+
+            recommendation =
+
+                'Request prompt qualified asset inspection ' +
+
+                'and verify infrastructure condition.';
+
+        } else if (score >= 50) {
+
+            level = 'high';
+
+            recommendedPriority = '2';
+
+            recommendation =
+
+                'Schedule priority preventive maintenance.';
+
+        } else if (score >= 25) {
+
+            level = 'medium';
+
+            recommendedPriority = '3';
+
+            recommendation =
+
+                'Schedule preventive inspection.';
+        }
+
+        // ==========================================
+        // 11. MAINTENANCE ELIGIBILITY
+        // ==========================================
+
+        var isActive =
+
+            asset.getValue('active') === '1' ||
+
+            asset.getValue('active') === 'true';
+
+        var maintenanceEligible =
+
+            isActive &&
+
+            score >= 50 &&
+
+            operationalStatus !== 'decommissioned' &&
+
+            operationalStatus !== 'under_maintenance';
+
+        // ==========================================
+        // 12. SPECIAL OPERATIONAL CONDITIONS
+        // ==========================================
+
+        if (!isActive) {
+
+            recommendation =
+
+                'Inactive asset. Exclude from ' +
+
+                'maintenance automation.';
+
+        } else if (
+            operationalStatus === 'failed'
+        ) {
+
+            recommendation =
+
+                'Asset recorded as failed. Request ' +
+
+                'prompt corrective maintenance.';
+
+        } else if (
+            operationalStatus === 'under_maintenance'
+        ) {
+
+            recommendation =
+
+                'Review ongoing maintenance before ' +
+
+                'creating additional work orders.';
+
+        } else if (
+            operationalStatus === 'decommissioned'
+        ) {
+
+            recommendation =
+
+                'Asset decommissioned. Exclude from ' +
+
+                'maintenance automation.';
+        }
+
+        if (validReadings === 0) {
+
+            recommendation +=
+
+                ' Recent sensor data unavailable.';
+        }
+
+        if (confidenceLevel === 'low') {
+
+            recommendation +=
+
+                ' Limited supporting data; verify asset ' +
+
+                'condition before maintenance decisions.';
+        }
+
+        // ==========================================
+        // 13. GENERATE STRUCTURED RISK REPORT
+        // ==========================================
+
+        var report = [
+
+            'ASSET RISK ASSESSMENT REPORT',
+
+            '',
+
+            '1. ASSET INFORMATION',
+
+            'Asset: ' +
+
+                asset.getValue('asset_name'),
+
+            'Operational Status: ' +
+
+                operationalStatus,
+
+            '',
+
+            '2. RISK SCORE BREAKDOWN',
+
+            'Sensor Risk: ' +
+
+                sensorRisk + '/40',
+
+            'Maintenance Risk: ' +
+
+                maintenanceRisk + '/25',
+
+            'Asset Age Risk: ' +
+
+                ageRisk + '/20',
+
+            'Complaint History Risk: ' +
+
+                complaintRisk + '/15',
+
+            'Base Risk Score: ' +
+
+                baseScore + '/100',
+
+            'Operational Adjustment: +' +
+
+                (score - baseScore),
+
+            'Final Risk Score: ' +
+
+                score + '/100',
+
+            'Risk Level: ' +
+
+                level.toUpperCase(),
+
+            'Recommended Priority: P' +
+
+                recommendedPriority,
+
+            '',
+
+            '3. SENSOR ANALYSIS',
+
+            'Total Readings: ' +
+
+                totalReadings,
+
+            'Normal Readings: ' +
+
+                normalCount,
+
+            'Warning Readings: ' +
+
+                warningCount,
+
+            'Critical Readings: ' +
+
+                criticalCount,
+
+            'Abnormal Reading Rate: ' +
+
+                Math.round(abnormalRate * 100) + '%',
+
+            '',
+
+            '4. DATA COMPLETENESS',
+
+            'Evidence Completeness: ' +
+
+                confidence + '/100',
+
+            'Completeness Level: ' +
+
+                confidenceLevel.toUpperCase(),
+
+            'Data Limitations: ' +
+
+                (
+                    dataWarnings.length ?
+
+                    dataWarnings.join('; ') :
+
+                    'No identified data completeness warnings.'
+                ),
+
+            '',
+
+            '5. DECISION REASONING',
+
+            reasoning.join('\n'),
+
+            '',
+
+            '6. MAINTENANCE RECOMMENDATION',
+
+            recommendation,
+
+            'Maintenance Eligible: ' +
+
+                (
+                    maintenanceEligible ?
+
+                    'Yes' : 'No'
+                ),
+
+            '',
+
+            'Assessment Method: Weighted rule-based ' +
+
+            'risk estimation. Not a verified failure probability.'
+
+        ].join('\n');
+
+        // ==========================================
+        // 14. RETURN COMPLETE ASSESSMENT
+        // ==========================================
+
+        return {
+
+            // Existing integration fields.
+
+            asset_id: assetId,
+
+            asset_name:
+                asset.getValue('asset_name'),
+
+            operational_status:
+                operationalStatus,
+
+            base_risk_score:
+                baseScore,
+
+            risk_score:
+                score,
+
+            risk_level:
+                level,
+
+            sensor_risk:
+                sensorRisk,
+
+            maintenance_risk:
+                maintenanceRisk,
+
+            age_risk:
+                ageRisk,
+
+            operational_risk_adjustment:
+                score - baseScore,
+
+            total_readings:
+                totalReadings,
+
+            warning_count:
+                warningCount,
+
+            critical_count:
+                criticalCount,
+
+            maintenance_days:
+                maintenanceDays,
+
+            asset_age_days:
+                ageDays,
+
+            sensor_data_available:
+                validReadings > 0,
+
+            maintenance_eligible:
+                maintenanceEligible,
+
+            recommendation:
+                recommendation,
+
+            // Advanced assessment fields.
+
+            complaint_risk:
+                complaintRisk,
+
+            complaint_count:
+                complaintCount,
+
+            critical_complaint_count:
+                criticalComplaintCount,
+
+            high_complaint_count:
+                highComplaintCount,
+
+            normal_count:
+                normalCount,
+
+            unknown_count:
+                unknownCount,
+
+            valid_readings:
+                validReadings,
+
+            recent_critical_count:
+                recentCriticalCount,
+
+            recent_warning_count:
+                recentWarningCount,
+
+            abnormal_rate:
+                Math.round(abnormalRate * 100),
+
+            critical_rate:
+                Math.round(criticalRate * 100),
+
+            latest_reading_date:
+                latestReadingDate,
+
+            latest_reading_status:
+                latestReadingStatus,
+
+            risk_confidence:
+                confidence,
+
+            confidence_level:
+                confidenceLevel,
+
+            recommended_priority:
+                recommendedPriority,
+
+            reasoning:
+                reasoning.join('\n'),
+
+            data_warnings:
+                dataWarnings,
+
+            risk_summary:
+                report,
+
+            analysis_method:
+                'weighted_rule_based',
+
+            analyzed_at:
+                now.getValue()
+        };
+    },
+
+    // ==============================================
+    // 15. SAFE DATE CALCULATION
+    // ==============================================
+
+    _daysSince: function(value) {
+
+        if (!value) {
+
+            return null;
+        }
+
+        try {
+
+            var dateValue = String(value);
+
+            if (
+                /^\d{4}-\d{2}-\d{2}$/
+                    .test(dateValue)
+            ) {
+
+                dateValue += ' 00:00:00';
+            }
+
+            var date = new GlideDateTime(
+                dateValue
+            );
+
+            if (!date.isValid()) {
+
+                return null;
+            }
+
+            var now = new GlideDateTime();
+
+            var difference =
+
+                Number(now.getNumericValue()) -
+
+                Number(date.getNumericValue());
+
+            if (
+                isNaN(difference) ||
+                difference < 0
+            ) {
+
+                return null;
+            }
+
+            return Math.floor(
+                difference / 86400000
+            );
+
+        } catch (e) {
+
+            return null;
+        }
+    },
+
+    type: 'USCMAssetRiskPredictor'
+};]]></script>
+<sys_class_name>sys_script_include</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 19:57:52</sys_created_on>
+<sys_id>e7f926067d4593107f44e2907d73bd12</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_name>	USCMAssetRiskPredictor</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_script_include_e7f926067d4593107f44e2907d73bd12</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 09:54:17</sys_updated_on>
+</sys_script_include>
+<sys_script_include action="INSERT_OR_UPDATE">
+<access>package_private</access>
+<active>true</active>
+<api_name>x_snc_smart_urba_0.USCMAIAnalysisManager</api_name>
+<caller_access/>
+<client_callable>false</client_callable>
+<description>Stores enhanced AI predictions, recommendations, reasoning and analysis errors while preventing duplicate history records.</description>
+<mobile_callable>false</mobile_callable>
+<name>USCMAIAnalysisManager</name>
+<sandbox_callable>false</sandbox_callable>
+<script><![CDATA[var USCMAIAnalysisManager = Class.create();
+
+USCMAIAnalysisManager.prototype = {
+
+    initialize: function() {},
+
+    saveAnalysis: function(complaint, result, errorDetails) {
+
+        // ==========================================
+        // 1. VALIDATE COMPLAINT
+        // ==========================================
+
+        if (!complaint || !complaint.isValidRecord()) {
+
+            throw new Error(
+                'Invalid complaint record.'
+            );
+        }
+
+        result = result || {};
+
+        var status = complaint.getValue('ai_status');
+
+        if (
+            status !== 'completed' &&
+            status !== 'manual_review' &&
+            status !== 'failed'
+        ) {
+
+            return '';
+        }
+
+        // ==========================================
+        // 2. INITIALIZE AI ANALYSIS HISTORY
+        // ==========================================
+
+        var analysis = new GlideRecord(
+            'x_snc_smart_urba_0_ai_analysis'
+        );
+
+        var complaintId =
+            complaint.getUniqueValue();
+
+        // Prevent duplicate history records.
+
+        analysis.addQuery(
+            'urban_service_issue',
+            complaintId
+        );
+
+        analysis.setLimit(1);
+        analysis.query();
+
+        if (analysis.next()) {
+
+            gs.info(
+                'USCM: Existing AI Analysis history retained for ' +
+                complaint.getValue('number')
+            );
+
+            return String(
+                analysis.getUniqueValue()
+            );
+        }
+
+        analysis.initialize();
+
+        // ==========================================
+        // 3. LINK COMPLAINT AND ANALYSIS STATUS
+        // ==========================================
+
+        analysis.setValue(
+            'urban_service_issue',
+            complaintId
+        );
+
+        analysis.setValue(
+            'analysis_status',
+            status
+        );
+
+        var confidence = Number(
+            result.confidence || 0
+        );
+
+        if (isNaN(confidence)) {
+            confidence = 0;
+        }
+
+        confidence = Math.max(
+            0,
+            Math.min(100, confidence)
+        );
+
+        analysis.setValue(
+            'confidence_score',
+            Math.round(confidence)
+        );
+
+        analysis.setValue(
+            'manual_review_required',
+            status !== 'completed'
+        );
+
+        analysis.setValue(
+            'analysis_method',
+            'rule_based'
+        );
+
+        analysis.setValue(
+            'analyzed_at',
+            new GlideDateTime().getValue()
+        );
+
+        // ==========================================
+        // 4. STORE COMPLETE STRUCTURED AI REPORT
+        // ==========================================
+
+        var summary = String(
+            complaint.getValue('ai_summary') ||
+            result.summary ||
+            ''
+        );
+
+        analysis.setValue(
+            'analysis_summary',
+            summary.substring(0, 4500)
+        );
+
+        // ==========================================
+        // 5. PRESERVE ORIGINAL AI PREDICTION
+        // ==========================================
+
+        var validSeverities = [
+            'critical',
+            'high',
+            'medium',
+            'low'
+        ];
+
+        var predictedSeverity =
+            result.severity || 'medium';
+
+        if (
+            validSeverities.indexOf(
+                predictedSeverity
+            ) === -1
+        ) {
+
+            predictedSeverity = 'medium';
+        }
+
+        analysis.setValue(
+            'predicted_severity',
+            predictedSeverity
+        );
+
+        // ==========================================
+        // 6. STORE FINAL PRIORITY RECOMMENDATION
+        // ==========================================
+
+        var priorityMap = {
+
+            critical: '1',
+            high: '2',
+            medium: '3',
+            low: '4'
+        };
+
+        var finalSeverity =
+            result.final_severity ||
+            complaint.getValue('severity') ||
+            predictedSeverity;
+
+        var finalPriority = String(
+            result.final_priority ||
+            result.recommended_priority ||
+            priorityMap[finalSeverity] ||
+            '3'
+        );
+
+        if (
+            ['1', '2', '3', '4']
+                .indexOf(finalPriority) === -1
+        ) {
+
+            finalPriority =
+                priorityMap[finalSeverity] || '3';
+        }
+
+        analysis.setValue(
+            'recommended_priority',
+            finalPriority
+        );
+
+        // Optional enhanced fields.
+        // Only populated if they exist.
+
+        this._setIfValid(
+            analysis,
+            'final_severity',
+            finalSeverity
+        );
+
+        this._setIfValid(
+            analysis,
+            'final_priority',
+            finalPriority
+        );
+
+        this._setIfValid(
+            analysis,
+            'predicted_priority',
+            result.predicted_priority || ''
+        );
+
+        // ==========================================
+        // 7. EXPLAINABLE AI INDICATORS
+        // ==========================================
+
+        var indicators =
+            result.matched_indicators || [];
+
+        if (typeof indicators === 'string') {
+
+            indicators = [indicators];
+        }
+
+        if (typeof indicators.join !== 'function') {
+
+            indicators = [];
+        }
+
+        this._setIfValid(
+            analysis,
+            'matched_indicators',
+            indicators.join(', ').substring(0, 1000)
+        );
+
+        var reasoning = [
+
+            String(result.reasoning || ''),
+
+            'Original predicted severity: ' +
+                predictedSeverity,
+
+            'Final recommended severity: ' +
+                finalSeverity,
+
+            'Final recommended priority: P' +
+                finalPriority,
+
+            'Stored complaint severity: ' +
+                complaint.getValue('severity'),
+
+            'Stored complaint priority: ' +
+                complaint.getValue('priority')
+
+        ];
+
+        if (result.source_note) {
+
+            reasoning.push(
+                'Source validation: ' +
+                result.source_note
+            );
+        }
+
+        this._setIfValid(
+            analysis,
+            'prediction_reasoning',
+            reasoning.join('\n')
+                .substring(0, 2000)
+        );
+
+        // ==========================================
+        // 8. RECOMMENDED CORRECTIVE ACTION
+        // ==========================================
+
+        this._setIfValid(
+            analysis,
+            'recommended_action',
+            String(
+                result.recommended_action ||
+                'Request supervisor assessment.'
+            ).substring(0, 2000)
+        );
+
+        // ==========================================
+        // 9. MANUAL REVIEW DETAILS
+        // ==========================================
+
+        this._setIfValid(
+            analysis,
+            'review_reason',
+            String(
+                result.review_reason || ''
+            ).substring(0, 1000)
+        );
+
+        this._setIfValid(
+            analysis,
+            'ambiguous_complaint',
+            result.ambiguous === true
+        );
+
+        this._setIfValid(
+            analysis,
+            'error_details',
+            String(
+                errorDetails || ''
+            ).substring(0, 1000)
+        );
+
+        // ==========================================
+        // 10. OPTIONAL ADVANCED IMPACT FIELDS
+        // ==========================================
+
+        this._setIfValid(
+            analysis,
+            'public_safety',
+            String(
+                result.public_safety || ''
+            ).substring(0, 1000)
+        );
+
+        this._setIfValid(
+            analysis,
+            'service_disruption',
+            String(
+                result.service_disruption || ''
+            ).substring(0, 1000)
+        );
+
+        this._setIfValid(
+            analysis,
+            'source_validation',
+            String(
+                result.source_note || ''
+            ).substring(0, 1000)
+        );
+
+        // ==========================================
+        // 11. MAP PREDICTED SERVICE CATEGORY
+        // ==========================================
+
+        var categoryId = '';
+        var predictedGroupId = '';
+
+        if (result.category) {
+
+            var category = new GlideRecord(
+                'x_snc_smart_urba_0_service_category'
+            );
+
+            category.addQuery(
+                'category_name',
+                result.category
+            );
+
+            if (category.isValidField('active')) {
+
+                category.addQuery(
+                    'active',
+                    true
+                );
+            }
+
+            category.setLimit(2);
+            category.query();
+
+            if (category.next()) {
+
+                var candidateId =
+                    category.getUniqueValue();
+
+                var candidateGroup =
+                    category.getValue(
+                        'assignment_group'
+                    );
+
+                // Accept only a unique match.
+
+                if (!category.next()) {
+
+                    categoryId = candidateId;
+
+                    predictedGroupId =
+                        candidateGroup || '';
+
+                    analysis.setValue(
+                        'predicted_category',
+                        categoryId
+                    );
+                }
+            }
+        }
+
+        // ==========================================
+        // 12. MAP PREDICTED SUBCATEGORY
+        // ==========================================
+
+        if (
+            categoryId &&
+            result.subcategory_code
+        ) {
+
+            var subcategory = new GlideRecord(
+                'x_snc_smart_urba_0_service_subcategory'
+            );
+
+            if (
+                subcategory.isValidField(
+                    'subcategory_code'
+                )
+            ) {
+
+                subcategory.addQuery(
+                    'subcategory_code',
+                    result.subcategory_code
+                );
+
+                subcategory.addQuery(
+                    'service_category',
+                    categoryId
+                );
+
+                if (
+                    subcategory.isValidField('active')
+                ) {
+
+                    subcategory.addQuery(
+                        'active',
+                        true
+                    );
+                }
+
+                subcategory.setLimit(2);
+                subcategory.query();
+
+                if (subcategory.next()) {
+
+                    var subcategoryId =
+                        subcategory.getUniqueValue();
+
+                    if (!subcategory.next()) {
+
+                        this._setIfValid(
+                            analysis,
+                            'predicted_subcategory',
+                            subcategoryId
+                        );
+                    }
+                }
+            }
+        }
+
+        // ==========================================
+        // 13. SOURCE-AWARE DEPARTMENT RECOMMENDATION
+        // ==========================================
+
+        var source =
+            complaint.getValue('source');
+
+        var correlationId = String(
+            complaint.getValue('correlation_id') || ''
+        );
+
+        var isTrustedSource =
+            source === 'iot_sensor' ||
+            (
+                source === 'municipal_officer' &&
+                correlationId.indexOf('USCM-PM-') === 0 &&
+                !!complaint.getValue('service_asset')
+            );
+
+        var recommendedGroupId =
+            predictedGroupId;
+
+        if (isTrustedSource) {
+
+            // Use the registered complaint category
+            // for trusted source recommendations.
+
+            recommendedGroupId = '';
+
+            var selectedCategoryId =
+                complaint.getValue(
+                    'service_category'
+                );
+
+            if (selectedCategoryId) {
+
+                var selectedCategory =
+                    new GlideRecord(
+                        'x_snc_smart_urba_0_service_category'
+                    );
+
+                if (
+                    selectedCategory.get(
+                        selectedCategoryId
+                    )
+                ) {
+
+                    recommendedGroupId =
+                        selectedCategory.getValue(
+                            'assignment_group'
+                        ) || '';
+                }
+            }
+        }
+
+        if (recommendedGroupId) {
+
+            analysis.setValue(
+                'recommended_department',
+                recommendedGroupId
+            );
+        }
+
+        // ==========================================
+        // 14. INSERT AI AUDIT HISTORY
+        // ==========================================
+
+        var analysisId = analysis.insert();
+
+        if (!analysisId) {
+
+            throw new Error(
+                'AI Analysis history insertion failed.'
+            );
+        }
+
+        // ==========================================
+        // 15. SYSTEM LOGGING
+        // ==========================================
+
+        gs.info(
+
+            'USCM: Advanced AI history created' +
+
+            ' | Complaint: ' +
+                complaint.getValue('number') +
+
+            ' | Predicted severity: ' +
+                predictedSeverity +
+
+            ' | Final severity: ' +
+                finalSeverity +
+
+            ' | Recommended priority: P' +
+                finalPriority +
+
+            ' | Confidence: ' +
+                confidence +
+
+            ' | Status: ' +
+                status
+        );
+
+        return String(analysisId);
+    },
+
+    // ==============================================
+    // 16. SAFE OPTIONAL FIELD ASSIGNMENT
+    // ==============================================
+
+    _setIfValid: function(record, field, value) {
+
+        if (record.isValidField(field)) {
+
+            record.setValue(field, value);
+        }
+    },
+
+    type: 'USCMAIAnalysisManager'
+};]]></script>
+<sys_class_name>sys_script_include</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 14:09:15</sys_created_on>
+<sys_id>442a1d067dc953107f44e2907d73bd7c</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>USCMAIAnalysisManager</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_script_include_442a1d067dc953107f44e2907d73bd7c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 09:50:30</sys_updated_on>
+</sys_script_include>
+<sys_script_include action="INSERT_OR_UPDATE">
+<access>package_private</access>
+<active>true</active>
+<api_name>x_snc_smart_urba_0.USCMCitizenVerification</api_name>
+<caller_access/>
+<client_callable>false</client_callable>
+<description>Handles citizen resolution verification for USCM complaints.
+
+Validates citizen authorization, complaint ownership, verification status and feedback. Processes acceptance by closing the complaint and rejection by reopening it and incrementing the reopen count.
+
+For rejected resolutions, updates the latest completed associated Work Order by setting Verification Status to Failed and storing the citizen's rejection feedback in Verification Notes.
+
+Maintains complaint and Work Order verification records for the citizen resolution workflow.</description>
+<mobile_callable>false</mobile_callable>
+<name>USCMCitizenVerification</name>
+<sandbox_callable>false</sandbox_callable>
+<script><![CDATA[var USCMCitizenVerification = Class.create();
+
+USCMCitizenVerification.prototype = {
+
+    initialize: function() {
+    },
+
+    verify: function(sysId, decision, feedback) {
+
+        var result = {
+            success: false,
+            message: ''
+        };
+
+        // 1. Authorization
+        if (!gs.getSession().isLoggedIn() ||
+            !gs.hasRole('x_snc_smart_urba_0.user')) {
+
+            result.message = 'Unauthorized access.';
+            return result;
+        }
+
+        // 2. Validate complaint ID
+        if (!sysId || !/^[0-9a-f]{32}$/i.test(sysId)) {
+
+            result.message = 'Invalid complaint.';
+            return result;
+        }
+
+        // 3. Validate decision
+        if (decision !== 'accept' &&
+            decision !== 'reject') {
+
+            result.message = 'Invalid verification action.';
+            return result;
+        }
+
+        feedback = String(feedback || '').trim();
+
+        if (feedback.length > 1000) {
+
+            result.message =
+                'Feedback cannot exceed 1000 characters.';
+
+            return result;
+        }
+
+        if (decision === 'reject' && !feedback) {
+
+            result.message =
+                'Please provide a reason for rejection.';
+
+            return result;
+        }
+
+        // 4. Retrieve and validate complaint
+        var issue = new GlideRecord(
+            'x_snc_smart_urba_0_urban_service_issue'
+        );
+
+        if (!issue.get(sysId) ||
+            issue.getValue('citizen') != gs.getUserID() ||
+            issue.getValue('state') != '13' ||
+            issue.getValue('verification_status') != 'pending') {
+
+            result.message =
+                'You are not authorized to verify this complaint.';
+
+            return result;
+        }
+
+        // 5. Retrieve latest completed Work Order
+        var workOrder = new GlideRecord(
+            'x_snc_smart_urba_0_uscm_work_order'
+        );
+
+        workOrder.addQuery(
+            'u_related_complaint',
+            sysId
+        );
+
+        workOrder.addQuery('state', '3');
+
+        workOrder.orderByDesc('u_actual_end');
+        workOrder.orderByDesc('sys_created_on');
+
+        workOrder.setLimit(1);
+        workOrder.query();
+
+        if (!workOrder.next()) {
+
+            gs.error(
+                'USCM P5: No completed Work Order found for ' +
+                issue.getValue('number')
+            );
+
+            result.message =
+                'No completed Work Order is available for verification.';
+
+            return result;
+        }
+
+        // 6. Protect previously verified Work Orders
+        if (workOrder.getValue('u_verification_status') !==
+            'pending') {
+
+            result.message =
+                'The latest completed Work Order is not awaiting verification. Please contact support.';
+
+            return result;
+        }
+
+        // 7. Update complaint verification details
+        issue.setValue('citizen_feedback', feedback);
+
+        issue.setValue(
+            'verified_at',
+            new GlideDateTime().getValue()
+        );
+
+        if (decision === 'accept') {
+
+            issue.setValue(
+                'verification_status',
+                'accepted'
+            );
+
+            issue.setValue('state', '3');
+
+        } else {
+
+            var reopenCount = parseInt(
+                issue.getValue('reopen_count'), 10
+            ) || 0;
+
+            issue.setValue(
+                'verification_status',
+                'rejected'
+            );
+
+            issue.setValue(
+                'reopen_count',
+                reopenCount + 1
+            );
+
+            issue.setValue('state', '14');
+            issue.setValue('active', true);
+        }
+
+        if (!issue.update()) {
+
+            result.message =
+                'Unable to update the complaint.';
+
+            return result;
+        }
+
+        // 8. Synchronize completed Work Order
+        workOrder.setValue(
+            'u_verification_status',
+            decision === 'accept' ? 'passed' : 'failed'
+        );
+
+        workOrder.setValue(
+            'u_verification_notes',
+            feedback
+        );
+
+        if (!workOrder.update()) {
+
+            gs.error(
+                'USCM P5: Work Order verification synchronization failed. ' +
+                'Complaint: ' + issue.getValue('number') +
+                ', Work Order: ' + workOrder.getValue('number') +
+                ', Decision: ' + decision
+            );
+
+            result.message =
+                'Complaint verification was saved, but Work Order synchronization failed. Please contact support.';
+
+            return result;
+        }
+
+        // 9. Log successful synchronization
+        gs.info(
+            'USCM P5: Citizen verification successful. ' +
+            'Complaint: ' + issue.getValue('number') +
+            ', Work Order: ' + workOrder.getValue('number') +
+            ', Decision: ' + decision
+        );
+
+        // 10. Return successful result
+        result.success = true;
+
+        if (decision === 'accept') {
+
+            result.message =
+                'Resolution accepted. Your complaint has been closed.';
+
+        } else {
+
+            result.message =
+                'Resolution rejected. Your complaint has been reopened.';
+        }
+
+        return result;
+    },
+
+    type: 'USCMCitizenVerification'
+};]]></script>
+<sys_class_name>sys_script_include</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 15:23:06</sys_created_on>
+<sys_id>f197e177607013107f4448a8a3b660a4</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_name>USCMCitizenVerification</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy>read</sys_policy>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_script_include_f197e177607013107f4448a8a3b660a4</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 10:27:45</sys_updated_on>
+</sys_script_include>
+<sys_script_include action="INSERT_OR_UPDATE">
+<access>package_private</access>
+<active>true</active>
+<api_name>x_snc_smart_urba_0.USCMDepartmentOfficerAssigner</api_name>
+<caller_access/>
+<client_callable>false</client_callable>
+<description/>
+<mobile_callable>false</mobile_callable>
+<name>USCMDepartmentOfficerAssigner</name>
+<sandbox_callable>false</sandbox_callable>
+<script><![CDATA[var USCMDepartmentOfficerAssigner = Class.create();
+
+USCMDepartmentOfficerAssigner.prototype = {
+
+    initialize: function() {
+    },
+
+    assignOfficer: function(complaint) {
+
+        var groupId = complaint.getValue('assignment_group');
+
+        if (!groupId) {
+            return this._markPending(
+                complaint,
+                'No assignment group available.'
+            );
+        }
+
+        // Find the rotation record for this department.
+        var rotation = new GlideRecord(
+            'x_snc_smart_urba_0_uscm_department_officer_rotation'
+        );
+
+        rotation.addQuery('assignment_group', groupId);
+        rotation.addQuery('active', true);
+        rotation.setLimit(1);
+        rotation.query();
+
+        if (!rotation.next()) {
+            return this._markPending(
+                complaint,
+                'No active officer rotation record for department.'
+            );
+        }
+
+        // Find active department officers.
+        var officers = [];
+
+        var member = new GlideRecord('sys_user_grmember');
+        member.addQuery('group', groupId);
+        member.query();
+
+        while (member.next()) {
+
+            var userId = member.getValue('user');
+
+            var user = new GlideRecord('sys_user');
+
+            if (!user.get(userId)) {
+                continue;
+            }
+
+            if (user.getValue('active') != '1') {
+                continue;
+            }
+
+            // Verify department officer role.
+            var roleCheck = new GlideRecord('sys_user_has_role');
+
+            roleCheck.addQuery('user', userId);
+            roleCheck.addQuery(
+                'role.name',
+                'x_snc_smart_urba_0.department_officer'
+            );
+
+            roleCheck.setLimit(1);
+            roleCheck.query();
+
+            if (roleCheck.next()) {
+                officers.push(userId);
+            }
+        }
+
+        // No eligible officer found.
+        if (officers.length == 0) {
+            return this._markPending(
+                complaint,
+                'No active department officers found.'
+            );
+        }
+
+        // Sort for consistent rotation.
+        officers.sort();
+
+        // Read the independent officer rotation index.
+        var index = parseInt(
+            rotation.getValue('next_officer_index'), 10
+        );
+
+        if (isNaN(index) || index < 0) {
+            index = 0;
+        }
+
+        var selectedIndex = index % officers.length;
+        var selectedOfficer = officers[selectedIndex];
+
+        // Assign the department officer.
+        complaint.setValue(
+            'assigned_department_officer',
+            selectedOfficer
+        );
+
+        complaint.setValue(
+            'officer_assignment_pending',
+            false
+        );
+
+        // Advance only the officer rotation.
+        rotation.setValue(
+            'next_officer_index',
+            (selectedIndex + 1) % officers.length
+        );
+
+        rotation.update();
+
+        gs.info(
+            'USCM: Department officer assigned to complaint ' +
+            complaint.getValue('number') +
+            ' | Officer: ' + selectedOfficer
+        );
+
+        return true;
+    },
+
+    _markPending: function(complaint, reason) {
+
+        complaint.setValue(
+            'assigned_department_officer',
+            ''
+        );
+
+        complaint.setValue(
+            'officer_assignment_pending',
+            true
+        );
+
+        gs.warn(
+            'USCM: Supervisor officer assignment required. ' +
+            'Complaint: ' + complaint.getValue('number') +
+            ' | Reason: ' + reason
+        );
+
+        return false;
+    },
+
+    type: 'USCMDepartmentOfficerAssigner'
+};
+]]></script>
+<sys_class_name>sys_script_include</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 07:23:11</sys_created_on>
+<sys_id>778725ddd4c513107f44c638f3ceb53c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCMDepartmentOfficerAssigner</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy>read</sys_policy>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_script_include_778725ddd4c513107f44c638f3ceb53c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 07:23:11</sys_updated_on>
+</sys_script_include>
+<sys_script_include action="INSERT_OR_UPDATE">
+<access>package_private</access>
+<active>true</active>
+<api_name>x_snc_smart_urba_0.USCMIoTComplaintManager</api_name>
+<caller_access/>
+<client_callable>false</client_callable>
+<description>Manages automatic Urban Service Issue generation from critical IoT sensor readings. Retrieves trusted service asset information, checks for existing unresolved IoT complaints, creates new complaints when required, links sensor readings to associated complaints and supports existing department routing and worker assignment automation.</description>
+<mobile_callable>false</mobile_callable>
+<name>USCMIoTComplaintManager</name>
+<sandbox_callable>false</sandbox_callable>
+<script><![CDATA[
+var USCMIoTComplaintManager = Class.create();
+
+USCMIoTComplaintManager.prototype = {
+
+    initialize: function() {
+        this.issueTable =
+            'x_snc_smart_urba_0_urban_service_issue';
+
+        this.readingTable =
+            'x_snc_smart_urba_0_sensor_reading';
+
+        this.assetTable =
+            'x_snc_smart_urba_0_service_asset';
+
+        this.configTable =
+            'x_snc_smart_urba_0_sensor_configuration';
+    },
+
+    processReading: function(readingId) {
+
+        try {
+
+            // 1. Retrieve stored sensor reading
+            var reading = new GlideRecord(
+                this.readingTable
+            );
+
+            if (!reading.get(readingId)) {
+                return this._fail(
+                    'Sensor reading not found'
+                );
+            }
+
+            // 2. Process critical readings only
+            if (reading.getValue('status') !== 'critical') {
+                return {
+                    success: true,
+                    complaint_generated: false,
+                    message: 'Reading is not critical'
+                };
+            }
+
+            // 3. Retrieve trusted sensor configuration
+            var config = new GlideRecord(
+                this.configTable
+            );
+
+            config.addQuery(
+                'sensor_id',
+                reading.getValue('sensor_id')
+            );
+
+            config.addQuery('active', true);
+            config.setLimit(1);
+            config.query();
+
+            if (!config.next()) {
+                return this._fail(
+                    'Active sensor configuration not found'
+                );
+            }
+
+            if (config.getValue(
+                'auto_generate_complaint') !== '1') {
+
+                return {
+                    success: true,
+                    complaint_generated: false,
+                    message: 'Complaint automation disabled'
+                };
+            }
+
+            // 4. Verify trusted sensor mapping
+            if (config.getValue('service_asset') !==
+                reading.getValue('service_asset') ||
+                config.getValue('sensor_type') !==
+                reading.getValue('sensor_type') ||
+                config.getValue('unit') !==
+                reading.getValue('unit')) {
+
+                return this._fail(
+                    'Sensor configuration mismatch'
+                );
+            }
+
+            // 5. Retrieve associated asset
+            var asset = new GlideRecord(
+                this.assetTable
+            );
+
+            if (!asset.get(
+                reading.getValue('service_asset')
+            ) || asset.getValue('active') !== '1') {
+
+                return this._fail(
+                    'Service Asset is invalid or inactive'
+                );
+            }
+
+            // 6. Prevent reprocessing a linked reading
+            var linkedId =
+                reading.getValue('related_complaint');
+
+            if (linkedId) {
+
+                var linked = new GlideRecord(
+                    this.issueTable
+                );
+
+                if (linked.get(linkedId)) {
+                    return {
+                        success: true,
+                        complaint_generated: false,
+                        duplicate_prevented: true,
+                        complaint_sys_id: linkedId,
+                        complaint_number:
+                            linked.getValue('number'),
+                        message: 'Reading already linked'
+                    };
+                }
+            }
+
+            // 7. Check existing unresolved IoT complaint
+            var existing = new GlideRecord(
+                this.issueTable
+            );
+
+            existing.addQuery(
+                'service_asset',
+                asset.getUniqueValue()
+            );
+
+            existing.addQuery('source', 'iot_sensor');
+            existing.addQuery('state', 'NOT IN', '3,7');
+
+            existing.orderByDesc('sys_created_on');
+            existing.setLimit(1);
+            existing.query();
+
+            if (existing.next()) {
+
+                if (!this._linkReading(
+                    reading,
+                    existing.getUniqueValue(),
+                    false
+                )) {
+                    return this._fail(
+                        'Unable to link existing complaint'
+                    );
+                }
+
+                return {
+                    success: true,
+                    complaint_generated: false,
+                    duplicate_prevented: true,
+                    complaint_sys_id:
+                        existing.getUniqueValue(),
+                    complaint_number:
+                        existing.getValue('number'),
+                    message:
+                        'Existing IoT complaint reused'
+                };
+            }
+
+            // 8. Prepare complaint details
+            var sensorId =
+                reading.getValue('sensor_id');
+
+            var sensorType =
+                reading.getDisplayValue('sensor_type');
+
+            var assetName =
+                asset.getValue('asset_name');
+
+            var readingValue =
+                reading.getValue('reading_value');
+
+            var unit =
+                reading.getValue('unit');
+
+            var threshold =
+                reading.getValue('threshold_value');
+
+            var title =
+                'IoT Alert - Critical ' +
+                sensorType + ' - ' + assetName;
+
+            var description =
+                'Automatically generated IoT complaint.\n\n' +
+                'Sensor ID: ' + sensorId + '\n' +
+                'Sensor Type: ' + sensorType + '\n' +
+                'Service Asset: ' + assetName + '\n' +
+                'Reading: ' + readingValue +
+                    ' ' + unit + '\n' +
+                'Critical Threshold: ' +
+                    threshold + ' ' + unit + '\n' +
+                'Recorded At: ' +
+                    reading.getDisplayValue(
+                        'recorded_at') + '\n\n' +
+                'Municipal inspection and corrective ' +
+                'action are required.';
+
+            // 9. Create Urban Service Issue
+            var issue = new GlideRecord(
+                this.issueTable
+            );
+
+            issue.initialize();
+
+            issue.setValue(
+                'short_description',
+                title.substring(0, 160)
+            );
+
+            issue.setValue(
+                'description',
+                description
+            );
+
+            issue.setValue(
+                'service_asset',
+                asset.getUniqueValue()
+            );
+
+            issue.setValue(
+                'service_category',
+                asset.getValue('service_category')
+            );
+
+            issue.setValue(
+                'service_area',
+                asset.getValue('service_area')
+            );
+
+            issue.setValue(
+                'street_landmark',
+                asset.getValue('street_landmark')
+            );
+
+            if (issue.isValidField('latitude') &&
+                asset.getValue('latitude')) {
+
+                issue.setValue(
+                    'latitude',
+                    asset.getValue('latitude')
+                );
+            }
+
+            if (issue.isValidField('longitude') &&
+                asset.getValue('longitude')) {
+
+                issue.setValue(
+                    'longitude',
+                    asset.getValue('longitude')
+                );
+            }
+
+            issue.setValue('source', 'iot_sensor');
+            issue.setValue('severity', 'critical');
+            issue.setValue('state', '1');
+            issue.setValue('active', true);
+
+            issue.setValue(
+                'verification_status',
+                'not_requested'
+            );
+
+            // Existing Business Rules remain enabled
+            var issueId = issue.insert();
+
+            if (!issueId) {
+                return this._fail(
+                    'Unable to create IoT complaint'
+                );
+            }
+
+            // 10. Link newly generated complaint
+            if (!this._linkReading(
+                reading,
+                issueId,
+                true
+            )) {
+
+                gs.error(
+                    'USCM IoT: Complaint created but ' +
+                    'reading link failed. Complaint: ' +
+                    issueId
+                );
+
+                return {
+                    success: false,
+                    complaint_generated: true,
+                    complaint_sys_id: String(issueId),
+                    message:
+                        'Complaint created but linking failed'
+                };
+            }
+
+            return {
+                success: true,
+                complaint_generated: true,
+                duplicate_prevented: false,
+                complaint_sys_id: String(issueId),
+                complaint_number:
+                    issue.getValue('number'),
+                message:
+                    'IoT complaint created successfully'
+            };
+
+        } catch (ex) {
+
+            gs.error(
+                'USCM IoT Complaint Manager Error: ' +
+                ex.message
+            );
+
+            return this._fail(
+                'Internal complaint processing error'
+            );
+        }
+    },
+
+    _linkReading: function(reading, issueId, generated) {
+
+        reading.setValue(
+            'related_complaint',
+            issueId
+        );
+
+        reading.setValue(
+            'complaint_generated',
+            generated
+        );
+
+        return !!reading.update();
+    },
+
+    _fail: function(message) {
+
+        return {
+            success: false,
+            complaint_generated: false,
+            message: message
+        };
+    },
+
+    type: 'USCMIoTComplaintManager'
+};]]></script>
+<sys_class_name>sys_script_include</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:49:58</sys_created_on>
+<sys_id>5ff40740c1c513107f4425e1218ced5e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCMIoTComplaintManager</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy>read</sys_policy>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_script_include_5ff40740c1c513107f4425e1218ced5e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:49:58</sys_updated_on>
+</sys_script_include>
+</unload>
