@@ -1,0 +1,843 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:26:13">
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 19:44:03</sys_created_on>
+<sys_id>0117ea8e7d0593107f44e2907d73bdf9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>task</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_0117ea8e7d0593107f44e2907d73bdf9</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 19:44:03</sys_updated_on>
+<target_name>task</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>uscm.roads.worker2</sys_created_by>
+<sys_created_on>2026-12-07 05:01:06</sys_created_on>
+<sys_id>0230c801048113107f4470eb9515997a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>sys_user_group</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_0230c801048113107f4470eb9515997a</sys_update_name>
+<sys_updated_by>uscm.roads.worker2</sys_updated_by>
+<sys_updated_on>2026-12-07 05:01:06</sys_updated_on>
+<target_name>sys_user_group</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:44:16</sys_created_on>
+<sys_id>0cb0b247b43053107f440155239a4519</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>sys_user_has_role</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_0cb0b247b43053107f440155239a4519</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:44:16</sys_updated_on>
+<target_name>sys_user_has_role</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 19:44:04</sys_created_on>
+<sys_id>0d17ea8e7d0593107f44e2907d73bdff</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>sc_cat_item_delivery_plan</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_0d17ea8e7d0593107f44e2907d73bdff</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 19:44:04</sys_updated_on>
+<target_name>sc_cat_item_delivery_plan</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 06:37:02</sys_created_on>
+<sys_id>10f233717dc513107f44e2907d73bd99</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>task_sla</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_10f233717dc513107f44e2907d73bd99</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 06:37:02</sys_updated_on>
+<target_name>task_sla</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 14:21:47</sys_created_on>
+<sys_id>145d11ca7dc953107f44e2907d73bdd1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>Glide API: event management</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_145d11ca7dc953107f44e2907d73bdd1</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 14:21:47</sys_updated_on>
+<target_name>Glide API: event management</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>scriptable</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 06:37:02</sys_created_on>
+<sys_id>14f233717dc513107f44e2907d73bd6e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>contract_sla</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_14f233717dc513107f44e2907d73bd6e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 06:37:02</sys_updated_on>
+<target_name>contract_sla</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 15:28:33</sys_created_on>
+<sys_id>2f037a4cc10513107f4425e1218ced9f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>RESTAPIRequest</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_2f037a4cc10513107f4425e1218ced9f</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 15:28:33</sys_updated_on>
+<target_name>RESTAPIRequest</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>scriptable</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 10:01:02</sys_created_on>
+<sys_id>394b3328344113107f44a44c1268c301</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>Glide API: string utilities</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_394b3328344113107f44a44c1268c301</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 10:01:02</sys_updated_on>
+<target_name>Glide API: string utilities</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>scriptable</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 19:44:04</sys_created_on>
+<sys_id>45172e8e7d0593107f44e2907d73bd34</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>sys_sentiment_details</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_45172e8e7d0593107f44e2907d73bd34</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 19:44:04</sys_updated_on>
+<target_name>sys_sentiment_details</target_name>
+<target_scope display_value="Platform AI Agents and Skills">1923d9ddd1d22110f877c76675ff5b9d</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 19:44:04</sys_created_on>
+<sys_id>49172e8e7d0593107f44e2907d73bd2e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>core_company</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_49172e8e7d0593107f44e2907d73bd2e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 19:44:04</sys_updated_on>
+<target_name>core_company</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 19:44:04</sys_created_on>
+<sys_id>49172e8e7d0593107f44e2907d73bd45</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>cmn_location</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_49172e8e7d0593107f44e2907d73bd45</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 19:44:04</sys_updated_on>
+<target_name>cmn_location</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:18:15</sys_created_on>
+<sys_id>4bbae28fb47c13107f440155239a4541</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>sys_user_role</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_4bbae28fb47c13107f440155239a4541</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:18:15</sys_updated_on>
+<target_name>sys_user_role</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 19:44:04</sys_created_on>
+<sys_id>4d172e8e7d0593107f44e2907d73bd28</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>service_offering</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_4d172e8e7d0593107f44e2907d73bd28</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 19:44:04</sys_updated_on>
+<target_name>service_offering</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>uscm_citizen_1</sys_created_by>
+<sys_created_on>2026-12-03 07:40:36</sys_created_on>
+<sys_id>4f5e7bafd9b413107f44efbf13f0450d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>GlideRecordSecure.getValue</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_4f5e7bafd9b413107f44efbf13f0450d</sys_update_name>
+<sys_updated_by>uscm_citizen_1</sys_updated_by>
+<sys_updated_on>2026-12-03 07:40:36</sys_updated_on>
+<target_name>GlideRecordSecure.getValue</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>scriptable</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:18:15</sys_created_on>
+<sys_id>4fbaaa8fb47c13107f440155239a45db</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>sys_user</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_4fbaaa8fb47c13107f440155239a45db</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:18:15</sys_updated_on>
+<target_name>sys_user</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 07:44:16</sys_created_on>
+<sys_id>4feb4d16218913107f4435af177f1f4f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>AssessmentUtils</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_4feb4d16218913107f4435af177f1f4f</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 07:44:16</sys_updated_on>
+<target_name>AssessmentUtils</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_script_include</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 15:28:33</sys_created_on>
+<sys_id>63037a4cc10513107f4425e1218ceda3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>RESTAPIRequestBody</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_63037a4cc10513107f4425e1218ceda3</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 15:28:33</sys_updated_on>
+<target_name>RESTAPIRequestBody</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>scriptable</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:50:44</sys_created_on>
+<sys_id>7a22fe0bb43053107f440155239a45f7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>GlideRecord.update</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_7a22fe0bb43053107f440155239a45f7</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:50:44</sys_updated_on>
+<target_name>GlideRecord.update</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>scriptable</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 20:18:32</sys_created_on>
+<sys_id>86fe6a4e7d4593107f44e2907d73bdec</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>sys_dictionary</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_86fe6a4e7d4593107f44e2907d73bdec</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 20:18:32</sys_updated_on>
+<target_name>sys_dictionary</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 14:24:47</sys_created_on>
+<sys_id>880e910e7dc953107f44e2907d73bd8d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>sysevent_register</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_880e910e7dc953107f44e2907d73bd8d</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 14:24:47</sys_updated_on>
+<target_name>sysevent_register</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 14:59:13</sys_created_on>
+<sys_id>8c19fbaafc8553107f4408bfc0cf3d74</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>asmt_metric_type</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_8c19fbaafc8553107f4408bfc0cf3d74</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 14:59:13</sys_updated_on>
+<target_name>asmt_metric_type</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 11:38:10</sys_created_on>
+<sys_id>a3d7384a7d4553107f44e2907d73bdaf</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>ScopedGlideElement</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_a3d7384a7d4553107f44e2907d73bdaf</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 11:38:10</sys_updated_on>
+<target_name>ScopedGlideElement</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>scriptable</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>uscm_citizen_1</sys_created_by>
+<sys_created_on>2026-12-11 12:38:08</sys_created_on>
+<sys_id>af2f0e5a214553107f4435af177f1f73</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>asmt_assessment_instance_question</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_af2f0e5a214553107f4435af177f1f73</sys_update_name>
+<sys_updated_by>uscm_citizen_1</sys_updated_by>
+<sys_updated_on>2026-12-11 12:38:08</sys_updated_on>
+<target_name>asmt_assessment_instance_question</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 19:54:45</sys_created_on>
+<sys_id>b18926427d4593107f44e2907d73bd12</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>sys_script</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_b18926427d4593107f44e2907d73bd12</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 19:54:45</sys_updated_on>
+<target_name>sys_script</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 19:44:04</sys_created_on>
+<sys_id>c1172e8e7d0593107f44e2907d73bd15</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>ast_contract</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_c1172e8e7d0593107f44e2907d73bd15</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 19:44:04</sys_updated_on>
+<target_name>ast_contract</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 19:44:04</sys_created_on>
+<sys_id>c9172e8e7d0593107f44e2907d73bd10</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>cmdb_ci</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_c9172e8e7d0593107f44e2907d73bd10</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 19:44:04</sys_updated_on>
+<target_name>cmdb_ci</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 19:44:04</sys_created_on>
+<sys_id>c9172e8e7d0593107f44e2907d73bd19</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>cmdb_ci_service</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_c9172e8e7d0593107f44e2907d73bd19</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 19:44:04</sys_updated_on>
+<target_name>cmdb_ci_service</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 19:44:04</sys_created_on>
+<sys_id>c9172e8e7d0593107f44e2907d73bd1e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>wf_activity</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_c9172e8e7d0593107f44e2907d73bd1e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 19:44:04</sys_updated_on>
+<target_name>wf_activity</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 19:44:04</sys_created_on>
+<sys_id>c9172e8e7d0593107f44e2907d73bd23</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>sc_cat_item_delivery_task</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_c9172e8e7d0593107f44e2907d73bd23</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 19:44:04</sys_updated_on>
+<target_name>sc_cat_item_delivery_task</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>uscm.roads.worker2</sys_created_by>
+<sys_created_on>2026-12-07 05:01:07</sys_created_on>
+<sys_id>ca300c01048113107f4470eb951599cf</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>sys_attachment</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_ca300c01048113107f4470eb951599cf</sys_update_name>
+<sys_updated_by>uscm.roads.worker2</sys_updated_by>
+<sys_updated_on>2026-12-07 05:01:07</sys_updated_on>
+<target_name>sys_attachment</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:18:15</sys_created_on>
+<sys_id>cbbae28fb47c13107f440155239a4544</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>sys_user_grmember</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_cbbae28fb47c13107f440155239a4544</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:18:15</sys_updated_on>
+<target_name>sys_user_grmember</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 14:59:13</sys_created_on>
+<sys_id>cc19fbaafc8553107f4408bfc0cf3d6f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>asmt_metric</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_cc19fbaafc8553107f4408bfc0cf3d6f</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 14:59:13</sys_updated_on>
+<target_name>asmt_metric</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>uscm_citizen_1</sys_created_by>
+<sys_created_on>2026-12-11 07:53:27</sys_created_on>
+<sys_id>d90e0d5a218913107f4435af177f1f3d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>AssessmentCreation.conditionTrigger</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_d90e0d5a218913107f4435af177f1f3d</sys_update_name>
+<sys_updated_by>uscm_citizen_1</sys_updated_by>
+<sys_updated_on>2026-12-11 07:53:27</sys_updated_on>
+<target_name>AssessmentCreation.conditionTrigger</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>scriptable</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:10:55</sys_created_on>
+<sys_id>e05b924bb4f413107f440155239a4509</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>GlideRecord.insert</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_e05b924bb4f413107f440155239a4509</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:10:55</sys_updated_on>
+<target_name>GlideRecord.insert</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>scriptable</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 15:24:43</sys_created_on>
+<sys_id>e322fac8c10513107f4425e1218ced39</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>ScriptableServiceResultBuilder.setBody</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_e322fac8c10513107f4425e1218ced39</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 15:24:43</sys_updated_on>
+<target_name>ScriptableServiceResultBuilder.setBody</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>scriptable</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>uscm_citizen_1</sys_created_by>
+<sys_created_on>2026-12-11 12:38:08</sys_created_on>
+<sys_id>e32f0e5a214553107f4435af177f1f69</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>asmt_assessment_instance</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_e32f0e5a214553107f4435af177f1f69</sys_update_name>
+<sys_updated_by>uscm_citizen_1</sys_updated_by>
+<sys_updated_on>2026-12-11 12:38:08</sys_updated_on>
+<target_name>asmt_assessment_instance</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 15:24:43</sys_created_on>
+<sys_id>eb22fac8c10513107f4425e1218ced34</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>ScriptableServiceResultBuilder.setStatus</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_eb22fac8c10513107f4425e1218ced34</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 15:24:43</sys_updated_on>
+<target_name>ScriptableServiceResultBuilder.setStatus</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>scriptable</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>uscm_citizen_1</sys_created_by>
+<sys_created_on>2026-12-11 12:38:08</sys_created_on>
+<sys_id>eb2f0e5a214553107f4435af177f1f6f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>EWDDynamicFilterHelper</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_eb2f0e5a214553107f4435af177f1f6f</sys_update_name>
+<sys_updated_by>uscm_citizen_1</sys_updated_by>
+<sys_updated_on>2026-12-11 12:38:08</sys_updated_on>
+<target_name>EWDDynamicFilterHelper</target_name>
+<target_scope display_value="SPM Enterprise-Wide Deployment">53ef4356ff66321041d5ffffffffff36</target_scope>
+<target_type>sys_script_include</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>read</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:10:55</sys_created_on>
+<sys_id>ec5b1a0bb4f413107f440155239a45ed</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>sys_choice</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_ec5b1a0bb4f413107f440155239a45ed</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:10:55</sys_updated_on>
+<target_name>sys_choice</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>sys_db_object</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 13:04:22</sys_created_on>
+<sys_id>f8bbed7e047c13107f4427299b27f0f9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>GlideRecord.setValue</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_f8bbed7e047c13107f4427299b27f0f9</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-11-30 13:04:22</sys_updated_on>
+<target_name>GlideRecord.setValue</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>scriptable</target_type>
+</sys_scope_privilege>
+<sys_scope_privilege action="INSERT_OR_UPDATE">
+<operation>execute</operation>
+<source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope>
+<status>allowed</status>
+<sys_class_name>sys_scope_privilege</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:16:11</sys_created_on>
+<sys_id>fc4ae287b47c13107f440155239a453f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>Glide API: user roles and groups</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_scope_privilege_fc4ae287b47c13107f440155239a453f</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:16:11</sys_updated_on>
+<target_name>Glide API: user roles and groups</target_name>
+<target_scope display_value="Global">global</target_scope>
+<target_type>scriptable</target_type>
+</sys_scope_privilege>
+</unload>
