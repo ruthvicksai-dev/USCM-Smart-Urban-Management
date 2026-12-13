@@ -1,0 +1,787 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:44:39">
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Citizen Home - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_home">1e9f74c8540513107f44a2a913dd30ec</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 05:10:24</sys_created_on>
+<sys_id>162f255c40c113107f44361c091030ef</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Citizen Home - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_162f255c40c113107f44361c091030ef</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 05:10:24</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Department Work Orders - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_officer_work_orders">41144a19d4c913107f44c638f3ceb594</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 09:17:58</sys_created_on>
+<sys_id>16940659d4c913107f44c638f3ceb52e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Department Work Orders - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_16940659d4c913107f44c638f3ceb52e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 09:17:58</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Worker Work Order Details - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_worker_work_order_details">51b01441040513107f4470eb95159993</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 06:52:32</sys_created_on>
+<sys_id>1eb99881044513107f4470eb95159904</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Worker Work Order Details - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_1eb99881044513107f4470eb95159904</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 06:52:32</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM My Assigned Complaints - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_worker_complaints">3ff937f0044113107f4470eb95159937</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 04:44:13</sys_created_on>
+<sys_id>225cb334044113107f4470eb95159929</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM My Assigned Complaints - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_225cb334044113107f4470eb95159929</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 04:44:13</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Supervisor SLA and Alerts - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_supervisor_sla_alerts">2009eb7d7d4513107f44e2907d73bd0e</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 06:36:23</sys_created_on>
+<sys_id>22c2f3fd7d8513107f44e2907d73bdd7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Supervisor SLA and Alerts - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_22c2f3fd7d8513107f44e2907d73bdd7</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 06:36:23</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>Municipal AI &amp; IoT Monitoring - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_supervisor_intelligence">b4f19cce7d8913107f44e2907d73bd76</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 08:54:08</sys_created_on>
+<sys_id>245298027dc913107f44e2907d73bd6f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>Municipal AI &amp; IoT Monitoring - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_245298027dc913107f44e2907d73bd6f</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 08:54:08</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name>breadcrumbs-container</class_name>
+<container_class_name/>
+<name>USCM Report an Urban Issue - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="_uscm_report_issue">85b26faefcc153107f4408bfc0cf3d80</sp_page>
+<subheader>true</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 13:21:31</sys_created_on>
+<sys_id>45b263eefcc153107f4408bfc0cf3db5</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>USCM Report an Urban Issue - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_45b263eefcc153107f4408bfc0cf3db5</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 13:22:33</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Supervisor Work Orders - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_supervisor_work_orders">261a8b717d8113107f44e2907d73bd4e</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:42:52</sys_created_on>
+<sys_id>4d1b8fb17d8113107f44e2907d73bd1d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Supervisor Work Orders - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_4d1b8fb17d8113107f44e2907d73bd1d</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:42:52</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Department Performance - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_officer_performance">5ff29699d48d13107f44c638f3ceb55a</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 10:26:23</sys_created_on>
+<sys_id>60441291d4cd13107f44c638f3ceb58b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Department Performance - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_60441291d4cd13107f44c638f3ceb58b</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 10:26:23</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Supervisor Complaint Details - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_supervisor_complaint_details">ce464bb97d4113107f44e2907d73bd28</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:29:52</sys_created_on>
+<sys_id>62184bb97d4113107f44e2907d73bd33</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Supervisor Complaint Details - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_62184bb97d4113107f44e2907d73bd33</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:29:52</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Supervisor Workforce - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_supervisor_workforce">d380677d7d0513107f44e2907d73bde1</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 05:28:51</sys_created_on>
+<sys_id>655323f17d4513107f44e2907d73bdb8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Supervisor Workforce - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_655323f17d4513107f44e2907d73bdb8</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 05:28:51</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>Citizen Satisfaction &amp; Feedback - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_supervisor_feedback">0ab3f322fc8553107f4408bfc0cf3dc0</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 14:58:54</sys_created_on>
+<sys_id>6bf8bf6afc8553107f4408bfc0cf3d68</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>Citizen Satisfaction &amp; Feedback - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_6bf8bf6afc8553107f4408bfc0cf3d68</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 14:58:54</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM My Work Orders - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_worker_work_orders">8566804d048113107f4470eb9515994d</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 06:00:04</sys_created_on>
+<sys_id>79bd80c904c113107f4470eb951599fa</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM My Work Orders - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_79bd80c904c113107f4470eb951599fa</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 06:00:04</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Supervisor Complaints - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_supervisor_complaints">ae0487b57d4113107f44e2907d73bd43</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:17:45</sys_created_on>
+<sys_id>81554b397d4113107f44e2907d73bd30</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Supervisor Complaints - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_81554b397d4113107f44e2907d73bd30</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:17:45</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>Municipal Analytics and Reporting - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_supervisor_analytics">0999988e7dc913107f44e2907d73bdf0</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 09:27:00</sys_created_on>
+<sys_id>82d990ce7dc913107f44e2907d73bd4d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>Municipal Analytics and Reporting - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_82d990ce7dc913107f44e2907d73bd4d</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 09:27:00</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Command Center Dashboard - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_supervisor_dashboard">42ed3ab97d0113107f44e2907d73bd77</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:03:31</sys_created_on>
+<sys_id>b812cbb17d4113107f44e2907d73bd6e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Command Center Dashboard - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_b812cbb17d4113107f44e2907d73bd6e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:03:31</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Worker Complaint Details - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_worker_complaint_details">f6dd73f8044113107f4470eb951599ae</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 04:59:27</sys_created_on>
+<sys_id>bddf3ff8044113107f4470eb951599df</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Worker Complaint Details - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_bddf3ff8044113107f4470eb951599df</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 04:59:27</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Department Complaint Details - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_officer_complaint_details">db896a6d55c113107f44738ff39786c1</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 06:40:08</sys_created_on>
+<sys_id>c81a6aad55c113107f44738ff39786b4</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>USCM Department Complaint Details - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_c81a6aad55c113107f44738ff39786b4</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 06:40:27</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Supervisor Work Order Details - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_supervisor_work_order_details">f3fbcb757d8113107f44e2907d73bdd1</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 04:08:04</sys_created_on>
+<sys_id>cad01f7d7d8113107f44e2907d73bd83</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Supervisor Work Order Details - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_cad01f7d7d8113107f44e2907d73bd83</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 04:08:04</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Supervisor Departments - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_supervisor_departments">03bc57757d0513107f44e2907d73bd49</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 05:04:49</sys_created_on>
+<sys_id>d1dd9bb57d0513107f44e2907d73bd8b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Supervisor Departments - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_d1dd9bb57d0513107f44e2907d73bd8b</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 05:04:49</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Field Worker Dashboard - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_field_worker_dashboard">2de3003c340513107f44a44c1268c3b8</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 10:51:35</sys_created_on>
+<sys_id>d6d6887c344513107f44a44c1268c373</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>USCM Field Worker Dashboard - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_d6d6887c344513107f44a44c1268c373</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 10:56:22</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Field Worker Monitoring - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_officer_workers">19bc0259d40d13107f44c638f3ceb5af</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 09:55:36</sys_created_on>
+<sys_id>e93d4691d40d13107f44c638f3ceb52a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Field Worker Monitoring - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_e93d4691d40d13107f44c638f3ceb52a</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 09:55:36</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>My Complaints - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_my_complaints">8acb77efd97413107f44efbf13f045e7</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:33:56</sys_created_on>
+<sys_id>e9dc3367d9b413107f44efbf13f045e1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>My Complaints - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_e9dc3367d9b413107f44efbf13f045e1</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 07:33:56</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Department Officer Dashboard - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_officer_dashboard">ac1165ddd48513107f44c638f3ceb5b5</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 06:54:58</sys_created_on>
+<sys_id>efd32155d4c513107f44c638f3ceb51c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Department Officer Dashboard - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_efd32155d4c513107f44c638f3ceb51c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 06:54:58</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Department Complaints - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_officer_complaints">4779e1d1d40913107f44c638f3ceb57d</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 07:26:23</sys_created_on>
+<sys_id>f70b6595d40913107f44c638f3ceb532</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM Department Complaints - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_f70b6595d40913107f44c638f3ceb532</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 07:26:23</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>Complaint Details - Container 1</name>
+<order>1</order>
+<semantic_tag/>
+<sp_page display_value="uscm_complaint_details">68b68833d9b813107f44efbf13f04539</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:18:08</sys_created_on>
+<sys_id>f8f64473d9b813107f44efbf13f0458c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>Complaint Details - Container 1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_f8f64473d9b813107f44efbf13f0458c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:18:08</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Report an Urban Issue - Container 2</name>
+<order>2</order>
+<semantic_tag/>
+<sp_page display_value="_uscm_report_issue">85b26faefcc153107f4408bfc0cf3d80</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 13:21:32</sys_created_on>
+<sys_id>01b263eefcc153107f4408bfc0cf3dde</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>USCM Report an Urban Issue - Container 2</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_01b263eefcc153107f4408bfc0cf3dde</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 13:22:33</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+<sp_container action="INSERT_OR_UPDATE">
+<aria_label/>
+<background_color/>
+<background_image/>
+<background_style>default</background_style>
+<bootstrap_alt>false</bootstrap_alt>
+<class_name/>
+<container_class_name/>
+<name>USCM Report an Urban Issue - Container 3</name>
+<order>3</order>
+<semantic_tag/>
+<sp_page display_value="_uscm_report_issue">85b26faefcc153107f4408bfc0cf3d80</sp_page>
+<subheader>false</subheader>
+<sys_class_name>sp_container</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 13:21:32</sys_created_on>
+<sys_id>95b263eefcc153107f4408bfc0cf3df0</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>USCM Report an Urban Issue - Container 3</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_container_95b263eefcc153107f4408bfc0cf3df0</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 13:22:33</sys_updated_on>
+<title/>
+<width>container</width>
+</sp_container>
+</unload>
