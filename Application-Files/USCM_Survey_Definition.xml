@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:07:40">
+<asmt_metric_type action="INSERT_OR_UPDATE">
+<active>true</active>
+<allow_public>false</allow_public>
+<allow_retake>false</allow_retake>
+<anonymize>false</anonymize>
+<business_rule display_value=""/>
+<chat_survey>false</chat_survey>
+<condition table="asmt_metric_type">sys_id=05340d56214913107f4435af177f1f6a^EQ<item goto="false" or="false" field="sys_id" endquery="false" value="05340d56214913107f4435af177f1f6a" operator="=" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</condition>
+<default_filter/>
+<delete_business_rule display_value=""/>
+<description>Measures citizen satisfaction with municipal complaint resolution, service quality, resolution time and communication to support continuous service improvement across Water, Roads and Power departments.</description>
+<disable_ui_action display_value=""/>
+<display_all_filters>false</display_all_filters>
+<display_field>name</display_field>
+<duration>1970-01-08 00:00:00</duration>
+<enable_ui_action display_value=""/>
+<end_note/>
+<enforce_condition>false</enforce_condition>
+<evaluation_method>survey</evaluation_method>
+<filter_condition/>
+<filter_table/>
+<introduction><![CDATA[<p><strong>Your Feedback Matters</strong></p>
+<p>Help us improve our municipal services by sharing your experience with the complaint resolution process.</p>
+<p><strong>Rating Guide</strong></p>
+<p>1 – Very Dissatisfied<br />2 – Dissatisfied<br />3 – Neutral<br />4 – Satisfied<br />5 – Very Satisfied</p>
+<p>Participation is completely voluntary and will not affect your complaint status or access to future municipal services.</p>
+<p>Please avoid including sensitive personal information in your feedback.</p>]]></introduction>
+<job display_value=""/>
+<live_feed>false</live_feed>
+<name>USCM Citizen Satisfaction Survey</name>
+<not_show_intro_note>true</not_show_intro_note>
+<notify_if_overdue>false</notify_if_overdue>
+<notify_user>true</notify_user>
+<one_click_survey>false</one_click_survey>
+<overdue_notify_user display_value=""/>
+<portal_pagination>none</portal_pagination>
+<publish_state>published</publish_state>
+<roles>survey_admin,survey_reader,x_snc_smart_urba_0.supervisor</roles>
+<sample_metric display_value=""/>
+<scale_factor>10</scale_factor>
+<schedule_period>0</schedule_period>
+<schedule_type>on_demand</schedule_type>
+<scoring_type>percent</scoring_type>
+<signature display_value=""/>
+<source_table>x_snc_smart_urba_0_urban_service_issue</source_table>
+<survey_owners>6816f79cc0a8016401c5a33be04be441</survey_owners>
+<sys_class_name>asmt_metric_type</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 07:10:33</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>05340d56214913107f4435af177f1f6a</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_name>USCM Citizen Satisfaction Survey</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>asmt_metric_type_05340d56214913107f4435af177f1f6a</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 15:44:00</sys_updated_on>
+<table>asmt_metric_type</table>
+<url>/sp?id=uscm_my_complaints</url>
+<user_field/>
+<user_field_business_rule display_value=""/>
+</asmt_metric_type>
+</unload>
