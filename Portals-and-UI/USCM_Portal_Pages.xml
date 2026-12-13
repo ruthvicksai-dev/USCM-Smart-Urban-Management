@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:42:32">
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_supervisor_feedback</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.supervisor</roles>
+<seo_script display_value=""/>
+<short_description>Monitor citizen satisfaction, survey responses and departmental service quality.</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 14:37:04</sys_created_on>
+<sys_id>0ab3f322fc8553107f4408bfc0cf3dc0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_supervisor_feedback</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_0ab3f322fc8553107f4408bfc0cf3dc0</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 14:37:04</sys_updated_on>
+<title>Citizen Satisfaction &amp; Feedback</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_supervisor_analytics</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.supervisor</roles>
+<seo_script display_value=""/>
+<short_description>Centralized municipal performance analytics, departmental comparisons, complaint lifecycle trends, w</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 09:26:32</sys_created_on>
+<sys_id>0999988e7dc913107f44e2907d73bdf0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_supervisor_analytics</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_0999988e7dc913107f44e2907d73bdf0</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 09:26:32</sys_updated_on>
+<title>Municipal Analytics and Reporting</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_supervisor_intelligence</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.supervisor</roles>
+<seo_script display_value=""/>
+<short_description>Centralized monitoring of AI complaint analysis, IoT sensor configurations, infrastructure readings </short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 08:53:45</sys_created_on>
+<sys_id>b4f19cce7d8913107f44e2907d73bd76</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_supervisor_intelligence</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_b4f19cce7d8913107f44e2907d73bd76</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 08:53:45</sys_updated_on>
+<title>Municipal AI &amp; IoT Monitoring</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_supervisor_sla_alerts</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.supervisor</roles>
+<seo_script display_value=""/>
+<short_description>Municipal Command Center page providing centralized monitoring of complaint response and resolution </short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 05:54:21</sys_created_on>
+<sys_id>2009eb7d7d4513107f44e2907d73bd0e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_supervisor_sla_alerts</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_2009eb7d7d4513107f44e2907d73bd0e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 05:54:21</sys_updated_on>
+<title>USCM Supervisor SLA and Alerts</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_supervisor_workforce</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.supervisor</roles>
+<seo_script display_value=""/>
+<short_description>Centralized municipal workforce monitoring, workload analysis and field worker performance oversight</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 05:17:13</sys_created_on>
+<sys_id>d380677d7d0513107f44e2907d73bde1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_supervisor_workforce</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_d380677d7d0513107f44e2907d73bde1</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 05:17:13</sys_updated_on>
+<title>USCM Supervisor Workforce</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_supervisor_departments</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.supervisor</roles>
+<seo_script display_value=""/>
+<short_description>Municipal department performance and operational monitoring workspace.</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 05:00:42</sys_created_on>
+<sys_id>03bc57757d0513107f44e2907d73bd49</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_supervisor_departments</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_03bc57757d0513107f44e2907d73bd49</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 05:00:42</sys_updated_on>
+<title>USCM Supervisor Departments</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_supervisor_work_order_details</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.supervisor</roles>
+<seo_script display_value=""/>
+<short_description>Municipal work order investigation and execution monitoring</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:47:44</sys_created_on>
+<sys_id>f3fbcb757d8113107f44e2907d73bdd1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_supervisor_work_order_details</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_f3fbcb757d8113107f44e2907d73bdd1</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:47:44</sys_updated_on>
+<title>USCM Supervisor Work Order Details</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_supervisor_work_orders</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.supervisor</roles>
+<seo_script display_value=""/>
+<short_description/>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:39:18</sys_created_on>
+<sys_id>261a8b717d8113107f44e2907d73bd4e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_supervisor_work_orders</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_261a8b717d8113107f44e2907d73bd4e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:39:18</sys_updated_on>
+<title>USCM Supervisor Work Orders</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_supervisor_complaint_details</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.supervisor</roles>
+<seo_script display_value=""/>
+<short_description/>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:23:10</sys_created_on>
+<sys_id>ce464bb97d4113107f44e2907d73bd28</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_supervisor_complaint_details</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_ce464bb97d4113107f44e2907d73bd28</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:23:10</sys_updated_on>
+<title>USCM Supervisor Complaint Details</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_supervisor_complaints</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.supervisor</roles>
+<seo_script display_value=""/>
+<short_description>City-wide complaint monitoring and supervisory operational oversight.</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:12:52</sys_created_on>
+<sys_id>ae0487b57d4113107f44e2907d73bd43</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_supervisor_complaints</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_ae0487b57d4113107f44e2907d73bd43</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:12:52</sys_updated_on>
+<title>USCM Supervisor Complaints</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_supervisor_dashboard</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.supervisor</roles>
+<seo_script display_value=""/>
+<short_description>Centralized municipal operations dashboard for city-wide complaint monitoring, departmental performa</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 02:46:52</sys_created_on>
+<sys_id>42ed3ab97d0113107f44e2907d73bd77</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_supervisor_dashboard</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_42ed3ab97d0113107f44e2907d73bd77</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 02:46:52</sys_updated_on>
+<title>USCM Command Center Dashboard</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_officer_complaint_details</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.department_officer</roles>
+<seo_script display_value=""/>
+<short_description/>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 06:38:51</sys_created_on>
+<sys_id>db896a6d55c113107f44738ff39786c1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_officer_complaint_details</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_db896a6d55c113107f44738ff39786c1</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 06:38:51</sys_updated_on>
+<title>USCM Department Complaint Details</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_officer_performance</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.department_officer</roles>
+<seo_script display_value=""/>
+<short_description>Department-specific operational performance and citizen verification analytics</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 10:21:37</sys_created_on>
+<sys_id>5ff29699d48d13107f44c638f3ceb55a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_officer_performance</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_5ff29699d48d13107f44c638f3ceb55a</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 10:21:37</sys_updated_on>
+<title>USCM Department Performance</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_officer_workers</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.department_officer</roles>
+<seo_script display_value=""/>
+<short_description>Departmental workforce monitoring and operational workload analysis</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 09:54:35</sys_created_on>
+<sys_id>19bc0259d40d13107f44c638f3ceb5af</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_officer_workers</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_19bc0259d40d13107f44c638f3ceb5af</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 09:54:35</sys_updated_on>
+<title>USCM Field Worker Monitoring</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_officer_work_orders</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.department_officer</roles>
+<seo_script display_value=""/>
+<short_description>Departmental work order monitoring, execution tracking and citizen verification review.</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 09:16:30</sys_created_on>
+<sys_id>41144a19d4c913107f44c638f3ceb594</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_officer_work_orders</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_41144a19d4c913107f44c638f3ceb594</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 09:16:30</sys_updated_on>
+<title>USCM Department Work Orders</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_officer_complaints</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.department_officer</roles>
+<seo_script display_value=""/>
+<short_description>Departmental complaint monitoring and operational review</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 07:20:25</sys_created_on>
+<sys_id>4779e1d1d40913107f44c638f3ceb57d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_officer_complaints</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_4779e1d1d40913107f44c638f3ceb57d</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 07:20:25</sys_updated_on>
+<title>USCM Department Complaints</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_officer_dashboard</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.department_officer</roles>
+<seo_script display_value=""/>
+<short_description>	Department-level dashboard for monitoring complaints, work orders, field workers and citizen verifi</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 06:43:54</sys_created_on>
+<sys_id>ac1165ddd48513107f44c638f3ceb5b5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_officer_dashboard</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_ac1165ddd48513107f44c638f3ceb5b5</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 06:43:54</sys_updated_on>
+<title>USCM Department Officer Dashboard</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_worker_work_order_details</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.field_worker</roles>
+<seo_script display_value=""/>
+<short_description>Provides field workers with a dedicated interface for work order execution, completion documentation</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 06:14:01</sys_created_on>
+<sys_id>51b01441040513107f4470eb95159993</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_worker_work_order_details</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_51b01441040513107f4470eb95159993</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 06:14:01</sys_updated_on>
+<title>USCM Worker Work Order Details</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_worker_work_orders</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.field_worker</roles>
+<seo_script display_value=""/>
+<short_description>Dedicated interface for field workers to manage, monitor and execute assigned municipal work orders.</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 05:33:39</sys_created_on>
+<sys_id>8566804d048113107f4470eb9515994d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_worker_work_orders</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_8566804d048113107f4470eb9515994d</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 05:33:39</sys_updated_on>
+<title>USCM My Work Orders</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_worker_complaint_details</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.field_worker</roles>
+<seo_script display_value=""/>
+<short_description>Provides field workers with detailed information about assigned complaints, location, evidence, prog</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 04:51:41</sys_created_on>
+<sys_id>f6dd73f8044113107f4470eb951599ae</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_worker_complaint_details</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_f6dd73f8044113107f4470eb951599ae</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 04:51:41</sys_updated_on>
+<title>USCM Worker Complaint Details</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_worker_complaints</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.field_worker</roles>
+<seo_script display_value=""/>
+<short_description>Provides field workers with secure access to their assigned municipal service complaints and compla</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 04:35:29</sys_created_on>
+<sys_id>3ff937f0044113107f4470eb95159937</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_worker_complaints</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_3ff937f0044113107f4470eb95159937</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 04:35:29</sys_updated_on>
+<title>USCM My Assigned Complaints</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_field_worker_dashboard</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.field_worker</roles>
+<seo_script display_value=""/>
+<short_description>Operational dashboard for field workers to manage assigned complaints, work orders and service compl</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 10:40:00</sys_created_on>
+<sys_id>2de3003c340513107f44a44c1268c3b8</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>uscm_field_worker_dashboard</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_2de3003c340513107f44a44c1268c3b8</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 10:56:22</sys_updated_on>
+<title>USCM Field Worker Dashboard</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_home</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles>x_snc_smart_urba_0.user</roles>
+<seo_script display_value=""/>
+<short_description>Central homepage for citizens to report urban issues and track their complaints.</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 07:07:24</sys_created_on>
+<sys_id>1e9f74c8540513107f44a2a913dd30ec</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_home</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_1e9f74c8540513107f44a2a913dd30ec</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 07:07:24</sys_updated_on>
+<title>USCM Citizen Home</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_complaint_details</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles/>
+<seo_script display_value=""/>
+<short_description/>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:17:25</sys_created_on>
+<sys_id>68b68833d9b813107f44efbf13f04539</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_complaint_details</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_68b68833d9b813107f44efbf13f04539</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:17:25</sys_updated_on>
+<title>Complaint Details</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+<sp_page action="INSERT_OR_UPDATE">
+<category>custom</category>
+<css/>
+<draft>false</draft>
+<dynamic_title_structure/>
+<human_readable_url_structure/>
+<id>uscm_my_complaints</id>
+<internal>false</internal>
+<omit_watcher>false</omit_watcher>
+<public>false</public>
+<roles/>
+<seo_script display_value=""/>
+<short_description>Allows citizens to view and track their submitted urban service complaints.</short_description>
+<sys_class_name>sp_page</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:30:30</sys_created_on>
+<sys_id>8acb77efd97413107f44efbf13f045e7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>uscm_my_complaints</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_page_8acb77efd97413107f44efbf13f045e7</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 07:30:30</sys_updated_on>
+<title>My Complaints</title>
+<use_seo_script>false</use_seo_script>
+</sp_page>
+</unload>
