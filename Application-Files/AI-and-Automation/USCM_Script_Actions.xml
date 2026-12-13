@@ -1,0 +1,1593 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 11:14:07">
+<sysevent_script_action action="INSERT_OR_UPDATE">
+<active>true</active>
+<condition_script/>
+<description/>
+<event_name>x_snc_smart_urba_0.uscm.ai_analysis</event_name>
+<name>USCM - Execute Delayed AI Analysis</name>
+<order>100</order>
+<script><![CDATA[
+(function executeAction(current, event) {
+
+    var TABLE =
+        'x_snc_smart_urba_0_urban_service_issue';
+
+    var ASSET_TABLE =
+        'x_snc_smart_urba_0_service_asset';
+
+    var CATEGORY_TABLE =
+        'x_snc_smart_urba_0_service_category';
+
+    var SUBCATEGORY_TABLE =
+        'x_snc_smart_urba_0_service_subcategory';
+
+    var complaintId = String(event.parm1 || '');
+
+    var result = null;
+
+    var priorityMap = {
+        critical: '1',
+        high: '2',
+        medium: '3',
+        low: '4'
+    };
+
+    // ==========================================
+    // 1. HELPER FUNCTIONS
+    // ==========================================
+
+    function validId(value) {
+
+        return /^[0-9a-f]{32}$/i.test(
+            String(value || '')
+        );
+    }
+
+    function validSeverity(value) {
+
+        return [
+            'critical',
+            'high',
+            'medium',
+            'low'
+        ].indexOf(value) !== -1;
+    }
+
+    function addReview(reason) {
+
+        result.manual_review = true;
+
+        if (result.ai_status !== 'failed') {
+
+            result.ai_status = 'manual_review';
+        }
+
+        var reasons = result.review_reason ?
+
+            result.review_reason.split('; ') : [];
+
+        if (reasons.indexOf(reason) === -1) {
+
+            reasons.push(reason);
+        }
+
+        result.review_reason = reasons.join('; ');
+    }
+
+    function higherSeverity(first, second) {
+
+        if (!validSeverity(first)) {
+
+            return validSeverity(second) ?
+                second : 'medium';
+        }
+
+        if (!validSeverity(second)) {
+
+            return first;
+        }
+
+        return Number(priorityMap[first]) <=
+            Number(priorityMap[second]) ?
+
+            first : second;
+    }
+
+    function saveRecord(record, message) {
+
+        var updatedId = record.update();
+
+        if (!updatedId || record.isActionAborted()) {
+
+            throw new Error(message);
+        }
+
+        if (!record.get(updatedId)) {
+
+            throw new Error(
+                'Could not reload updated complaint.'
+            );
+        }
+    }
+
+    function activeRecord(record) {
+
+        var value = record.getValue('active');
+
+        return value === '1' || value === 'true';
+    }
+
+    // ==========================================
+    // 2. VALIDATE REGISTERED ASSET
+    // ==========================================
+
+    function validateAsset(complaint) {
+
+        var validation = {
+
+            valid: false,
+
+            reason: '',
+
+            asset_id: '',
+
+            asset_name: '',
+
+            category_id: '',
+
+            category_name: '',
+
+            risk_score: null,
+
+            operational_status: ''
+        };
+
+        var assetId =
+            complaint.getValue('service_asset');
+
+        if (!validId(assetId)) {
+
+            validation.reason =
+                'Missing or invalid service asset reference';
+
+            return validation;
+        }
+
+        var asset = new GlideRecord(ASSET_TABLE);
+
+        if (!asset.get(assetId)) {
+
+            validation.reason =
+                'Linked service asset not found';
+
+            return validation;
+        }
+
+        if (!activeRecord(asset)) {
+
+            validation.reason =
+                'Linked service asset is inactive';
+
+            return validation;
+        }
+
+        var operationalStatus =
+            asset.getValue('operational_status');
+
+        if (operationalStatus === 'decommissioned') {
+
+            validation.reason =
+                'Linked service asset is decommissioned';
+
+            return validation;
+        }
+
+        var assetCategory =
+            asset.getValue('service_category');
+
+        var complaintCategory =
+            complaint.getValue('service_category');
+
+        if (!validId(assetCategory)) {
+
+            validation.reason =
+                'Registered asset category unavailable';
+
+            return validation;
+        }
+
+        if (assetCategory !== complaintCategory) {
+
+            validation.reason =
+                'Complaint category differs from registered asset category';
+
+            return validation;
+        }
+
+        var category = new GlideRecord(
+            CATEGORY_TABLE
+        );
+
+        if (!category.get(assetCategory)) {
+
+            validation.reason =
+                'Registered service category not found';
+
+            return validation;
+        }
+
+        if (
+            category.isValidField('active') &&
+            !activeRecord(category)
+        ) {
+
+            validation.reason =
+                'Registered service category is inactive';
+
+            return validation;
+        }
+
+        var rawScore =
+            asset.getValue('risk_score');
+
+        var score = null;
+
+        if (
+            rawScore !== null &&
+            rawScore !== ''
+        ) {
+
+            var parsedScore = Number(rawScore);
+
+            if (
+                isFinite(parsedScore) &&
+                parsedScore >= 0 &&
+                parsedScore <= 100
+            ) {
+
+                score = parsedScore;
+            }
+        }
+
+        validation.valid = true;
+
+        validation.asset_id = assetId;
+
+        validation.asset_name =
+            asset.getValue('asset_name');
+
+        validation.category_id = assetCategory;
+
+        validation.category_name =
+            category.getValue('category_name') ||
+            complaint.getDisplayValue(
+                'service_category'
+            );
+
+        validation.risk_score = score;
+
+        validation.operational_status =
+            operationalStatus;
+
+        return validation;
+    }
+
+    try {
+
+        // ======================================
+        // 3. VALIDATE INCOMING COMPLAINT
+        // ======================================
+
+        if (!validId(complaintId)) {
+
+            throw new Error(
+                'Invalid complaint sys_id.'
+            );
+        }
+
+        var complaint = new GlideRecord(TABLE);
+
+        if (!complaint.get(complaintId)) {
+
+            throw new Error(
+                'Complaint not found.'
+            );
+        }
+
+        // Process newly submitted complaints only.
+
+        if (complaint.getValue('state') !== '1') {
+
+            return;
+        }
+
+        // ======================================
+        // 4. IDENTIFY COMPLAINT SOURCE
+        // ======================================
+
+        var source =
+            complaint.getValue('source');
+
+        var correlationId = String(
+
+            complaint.getValue(
+                'correlation_id'
+            ) || ''
+        );
+
+        var isIoT =
+            source === 'iot_sensor';
+
+        var isPredictiveMaintenance =
+
+            source === 'municipal_officer' &&
+
+            correlationId.indexOf(
+                'USCM-PM-'
+            ) === 0;
+
+        var originalSeverity =
+            complaint.getValue('severity');
+
+        var originalPriority =
+            complaint.getValue('priority');
+
+        var selectedCategory =
+            complaint.getDisplayValue(
+                'service_category'
+            );
+
+        // ======================================
+        // 5. INITIATE AI PROCESSING
+        // ======================================
+
+        complaint.setValue('state', '10');
+
+        complaint.setValue(
+            'ai_status',
+            'processing'
+        );
+
+        saveRecord(
+
+            complaint,
+
+            'Could not initiate AI Analysis.'
+        );
+
+        if (complaint.getValue('state') !== '10') {
+
+            throw new Error(
+                'AI Processing state was not persisted.'
+            );
+        }
+
+        // ======================================
+        // 6. EXECUTE TEXT CLASSIFIER
+        // ======================================
+
+        var analyzer =
+            new USCMComplaintAnalyzer();
+
+        result = analyzer.analyze(
+
+            complaint.getValue(
+                'short_description'
+            ),
+
+            complaint.getValue(
+                'description'
+            )
+        );
+
+        if (
+            !result ||
+
+            [
+                'completed',
+                'manual_review',
+                'failed'
+            ].indexOf(result.ai_status) === -1
+        ) {
+
+            throw new Error(
+                'Analyzer returned an invalid result.'
+            );
+        }
+
+        // Preserve independent text predictions.
+
+        result.predicted_priority =
+            result.recommended_priority;
+
+        result.original_text_status =
+            result.ai_status;
+
+        result.original_text_review_reason =
+            result.review_reason || '';
+
+        result.original_text_confidence =
+            result.confidence || 0;
+
+        result.original_priority =
+            originalPriority;
+
+        result.final_severity =
+
+            validSeverity(result.severity) ?
+
+                result.severity : 'medium';
+
+        result.source_note =
+
+            'Complaint assessed using ' +
+
+            'contextual text classification.';
+
+        result.source_validation =
+            'Text-based assessment';
+
+        // ======================================
+        // 7. PREDICTIVE MAINTENANCE DECISION
+        // ======================================
+
+        if (isPredictiveMaintenance) {
+
+            var pmAsset = validateAsset(
+                complaint
+            );
+
+            var expectedCorrelation =
+
+                'USCM-PM-' +
+
+                complaint.getValue(
+                    'service_asset'
+                );
+
+            var pmValid = true;
+
+            if (!pmAsset.valid) {
+
+                pmValid = false;
+
+                addReview(pmAsset.reason);
+            }
+
+            if (
+                correlationId !==
+                expectedCorrelation
+            ) {
+
+                pmValid = false;
+
+                addReview(
+                    'Predictive maintenance correlation ID mismatch'
+                );
+            }
+
+            if (
+                pmAsset.risk_score === null ||
+                pmAsset.risk_score < 50
+            ) {
+
+                pmValid = false;
+
+                addReview(
+                    'Current asset risk score does not support automatic maintenance'
+                );
+            }
+
+            if (
+                pmAsset.operational_status ===
+                'under_maintenance'
+            ) {
+
+                pmValid = false;
+
+                addReview(
+                    'Asset is already under maintenance'
+                );
+            }
+
+            if (
+                !validSeverity(originalSeverity)
+            ) {
+
+                pmValid = false;
+
+                addReview(
+                    'Original maintenance severity unavailable'
+                );
+            }
+
+            if (
+                pmValid &&
+                result.ai_status !== 'failed'
+            ) {
+
+                var riskSeverity =
+
+                    pmAsset.risk_score >= 75 ?
+
+                        'critical' : 'high';
+
+                result.final_severity =
+
+                    higherSeverity(
+
+                        riskSeverity,
+
+                        originalSeverity
+                    );
+
+                // Clear text-only review conditions.
+                // Raw predictions remain unchanged.
+
+                result.ai_status = 'completed';
+
+                result.manual_review = false;
+
+                result.review_reason = '';
+
+                result.source_validation =
+
+                    'Asset and category references validated; ' +
+
+                    'correlation ID matched';
+
+                result.source_note =
+
+                    'Predictive maintenance assessment. ' +
+
+                    'Registered asset: ' +
+
+                    pmAsset.asset_name +
+
+                    '. Registered category: ' +
+
+                    pmAsset.category_name +
+
+                    '. Current risk score: ' +
+
+                    pmAsset.risk_score +
+
+                    '/100. Final severity: ' +
+
+                    result.final_severity +
+
+                    '. Text prediction retained for audit purposes.';
+
+                result.issue_overview =
+
+                    'Automatically generated maintenance ' +
+
+                    'request for ' +
+
+                    pmAsset.asset_name +
+
+                    ', registered under ' +
+
+                    pmAsset.category_name +
+
+                    '.';
+
+                result.recommended_action =
+
+                    'Inspect the linked service asset and ' +
+
+                    'verify its maintenance requirements.';
+
+                if (
+                    pmAsset.operational_status ===
+                    'failed'
+                ) {
+
+                    result.final_severity =
+                        'critical';
+
+                    result.recommended_action =
+
+                        'Asset recorded as failed. ' +
+
+                        'Request corrective maintenance.';
+                }
+
+                if (
+                    originalSeverity !== riskSeverity
+                ) {
+
+                    addReview(
+
+                        'Original severity differs from current asset risk classification'
+                    );
+                }
+
+                result.reasoning =
+
+                    String(result.reasoning || '') +
+
+                    '\nOriginal text status: ' +
+
+                    result.original_text_status +
+
+                    '\nOriginal text review reasons: ' +
+
+                    (
+                        result.original_text_review_reason ||
+                        'None'
+                    ) +
+
+                    '\nFinal decision based on registered ' +
+
+                    'asset information and current risk score.' +
+
+                    '\nText confidence is not asset risk confidence.';
+
+            } else {
+
+                result.source_validation =
+
+                    'Predictive maintenance validation failed';
+
+                result.source_note =
+
+                    'Predictive maintenance evidence ' +
+
+                    'requires supervisor verification.';
+
+                result.final_severity =
+
+                    higherSeverity(
+
+                        result.final_severity,
+
+                        originalSeverity
+                    );
+
+                addReview(
+
+                    'Predictive maintenance source requires validation'
+                );
+            }
+
+        // ======================================
+        // 8. IOT SENSOR DECISION
+        // ======================================
+
+        } else if (isIoT) {
+
+            var iotAsset = validateAsset(
+                complaint
+            );
+
+            if (!iotAsset.valid) {
+
+                addReview(iotAsset.reason);
+            }
+
+            if (!validSeverity(originalSeverity)) {
+
+                addReview(
+
+                    'Sensor-determined severity unavailable'
+                );
+            }
+
+            result.final_severity =
+
+                higherSeverity(
+
+                    originalSeverity,
+
+                    result.final_severity
+                );
+
+            result.source_validation =
+
+                iotAsset.valid ?
+
+                    'Asset and category references validated; ' +
+
+                    'sensor event provenance not verified' :
+
+                    'IoT asset validation failed';
+
+            result.source_note =
+
+                'IoT complaint assessment. ' +
+
+                'Original sensor severity: ' +
+
+                originalSeverity +
+
+                '. Text-predicted severity: ' +
+
+                result.severity +
+
+                '. Final severity: ' +
+
+                result.final_severity +
+
+                '. The higher valid severity is retained.';
+
+            result.issue_overview =
+
+                'Sensor-generated infrastructure alert ' +
+
+                'requiring assessment of the linked asset.';
+
+            if (
+                validSeverity(originalSeverity) &&
+                result.final_severity !==
+                    originalSeverity
+            ) {
+
+                addReview(
+
+                    'Text assessment indicates higher severity than sensor assessment'
+                );
+            }
+
+            if (
+                result.category &&
+                String(result.category).toLowerCase() !==
+                String(selectedCategory || '').toLowerCase()
+            ) {
+
+                addReview(
+
+                    'Sensor category differs from text prediction'
+                );
+            }
+
+        // ======================================
+        // 9. CITIZEN / OFFICER DECISION
+        // WITH SELECTED CATEGORY FALLBACK
+        // ======================================
+
+        } else {
+
+            var categoryId =
+                complaint.getValue(
+                    'service_category'
+                );
+
+            var selectedCategoryRecord =
+                new GlideRecord(CATEGORY_TABLE);
+
+            var categoryValid =
+
+                validId(categoryId) &&
+
+                selectedCategoryRecord.get(
+                    categoryId
+                );
+
+            if (
+                categoryValid &&
+                selectedCategoryRecord.isValidField('active') &&
+                !activeRecord(selectedCategoryRecord)
+            ) {
+
+                categoryValid = false;
+            }
+
+            if (!categoryValid) {
+
+                addReview(
+
+                    'Selected service category unavailable or inactive'
+                );
+
+            } else if (
+
+                !result.category &&
+
+                result.ai_status !== 'failed'
+
+            ) {
+
+                // Use selected category as operational
+                // context, not as an AI prediction.
+
+                result.classification_fallback = true;
+
+                result.selected_category =
+
+                    selectedCategoryRecord.getValue(
+                        'category_name'
+                    ) ||
+
+                    complaint.getDisplayValue(
+                        'service_category'
+                    );
+
+                result.selected_subcategory = '';
+
+                // Validate selected subcategory.
+
+                if (
+                    complaint.isValidField(
+                        'service_subcategory'
+                    )
+                ) {
+
+                    var subcategoryId =
+                        complaint.getValue(
+                            'service_subcategory'
+                        );
+
+                    if (validId(subcategoryId)) {
+
+                        var subcategoryRecord =
+                            new GlideRecord(
+                                SUBCATEGORY_TABLE
+                            );
+
+                        if (
+
+                            subcategoryRecord.get(
+                                subcategoryId
+                            ) &&
+
+                            subcategoryRecord.getValue(
+                                'service_category'
+                            ) === categoryId &&
+
+                            (
+                                !subcategoryRecord.isValidField('active') ||
+                                activeRecord(subcategoryRecord)
+                            )
+
+                        ) {
+
+                            result.selected_subcategory =
+
+                                complaint.getDisplayValue(
+                                    'service_subcategory'
+                                );
+                        }
+                    }
+                }
+
+                // Preserve actual AI confidence.
+                // Do not fabricate prediction scores.
+
+                result.manual_review = true;
+
+                result.ai_status = 'manual_review';
+
+                result.review_reason =
+
+                    'Insufficient complaint details; ' +
+
+                    'selected service category retained ' +
+
+                    'for supervisor verification';
+
+                result.source_validation =
+
+                    'Registered category fallback';
+
+                result.source_note =
+
+                    'Citizen or officer-selected service ' +
+
+                    'category retained. Independent AI ' +
+
+                    'classification requires more information.';
+
+                result.issue_overview =
+
+                    'Reported ' +
+
+                    result.selected_category +
+
+                    ' service issue requiring clarification.';
+
+                var department =
+                    result.selected_category;
+
+                result.recommended_action =
+
+                    'Request the responsible ' +
+
+                    department +
+
+                    ' department to investigate the ' +
+
+                    'reported issue, obtain additional ' +
+
+                    'information from the complainant ' +
+
+                    'and arrange appropriate corrective ' +
+
+                    'measures after supervisor verification.';
+
+                result.reasoning =
+
+                    String(result.reasoning || '') +
+
+                    '\nClassification fallback: ' +
+
+                    result.selected_category +
+
+                    '\nSelected subcategory: ' +
+
+                    (
+                        result.selected_subcategory ||
+                        'Not available'
+                    ) +
+
+                    '\nNo independent text classification ' +
+
+                    'was established.' +
+
+                    '\nOriginal text review reasons: ' +
+
+                    (
+                        result.original_text_review_reason ||
+                        'None'
+                    );
+
+                if (
+                    result.original_text_review_reason &&
+                    result.original_text_review_reason.indexOf(
+                        'resolved or historical'
+                    ) !== -1
+                ) {
+
+                    addReview(
+
+                        'Complaint may describe a resolved or historical issue'
+                    );
+                }
+
+            } else if (
+
+                result.category &&
+
+                String(result.category).toLowerCase() !==
+
+                String(
+                    selectedCategoryRecord.getValue(
+                        'category_name'
+                    ) || selectedCategory
+                ).toLowerCase()
+
+            ) {
+
+                addReview(
+
+                    'Selected category differs from AI prediction'
+                );
+            }
+        }
+
+        // ======================================
+        // 10. VALIDATE FINAL SEVERITY
+        // ======================================
+
+        if (
+            !validSeverity(
+                result.final_severity
+            )
+        ) {
+
+            result.final_severity = 'medium';
+
+            addReview(
+
+                'Invalid severity requires validation'
+            );
+        }
+
+        if (
+            result.final_severity === 'critical'
+        ) {
+
+            addReview(
+
+                'Critical severity requires supervisor review'
+            );
+
+            var action = String(
+
+                result.recommended_action || ''
+            );
+
+            if (
+                action.indexOf(
+                    'Escalate promptly'
+                ) === -1
+            ) {
+
+                result.recommended_action =
+
+                    'Escalate promptly for qualified ' +
+
+                    'departmental assessment. ' +
+
+                    action;
+            }
+        }
+
+        // ======================================
+        // 11. SYNCHRONIZE PRIORITY
+        // ======================================
+
+        result.final_priority =
+
+            priorityMap[
+                result.final_severity
+            ];
+
+        result.recommended_priority =
+
+            result.final_priority;
+
+        result.manual_review =
+
+            result.ai_status !== 'completed';
+
+        complaint.setValue(
+
+            'severity',
+
+            result.final_severity
+        );
+
+        complaint.setValue(
+
+            'priority',
+
+            result.final_priority
+        );
+
+        // ======================================
+        // 12. GENERATE FINAL AI REPORT
+        // ======================================
+
+        result.summary =
+
+            analyzer.formatReport(result);
+
+        complaint.setValue(
+
+            'ai_status',
+
+            result.ai_status
+        );
+
+        complaint.setValue(
+
+            'ai_confidence',
+
+            result.confidence || 0
+        );
+
+        complaint.setValue(
+
+            'ai_summary',
+
+            String(result.summary || '')
+                .substring(0, 4500)
+        );
+
+        saveRecord(
+
+            complaint,
+
+            'Could not save AI analysis results.'
+        );
+
+        // ======================================
+        // 13. VERIFY PERSISTED VALUES
+        // ======================================
+
+        var actualPriority =
+            complaint.getValue('priority');
+
+        var actualSeverity =
+            complaint.getValue('severity');
+
+        var reportChanged = false;
+
+        if (
+
+            actualPriority !==
+                result.final_priority ||
+
+            actualSeverity !==
+                result.final_severity
+        ) {
+
+            addReview(
+
+                'Stored severity or priority differs from AI recommendation'
+            );
+
+            result.source_note +=
+
+                ' Stored severity: ' +
+
+                actualSeverity +
+
+                '. Stored priority: ' +
+
+                actualPriority +
+
+                '. Workflow configuration review required.';
+
+            reportChanged = true;
+
+            gs.warn(
+
+                'USCM: Severity or priority mismatch' +
+
+                ' | Complaint: ' +
+
+                complaint.getValue('number') +
+
+                ' | Expected priority: ' +
+
+                result.final_priority +
+
+                ' | Stored priority: ' +
+
+                actualPriority
+            );
+        }
+
+        // ======================================
+        // 14. VERIFY DEPARTMENT ASSIGNMENT
+        // ======================================
+
+        if (
+
+            !result.manual_review &&
+
+            !complaint.getValue(
+                'assignment_group'
+            )
+        ) {
+
+            addReview(
+
+                'Department assignment unavailable'
+            );
+
+            reportChanged = true;
+        }
+
+        // ======================================
+        // 15. SAVE FINAL REVIEW INFORMATION
+        // ======================================
+
+        if (reportChanged) {
+
+            result.summary =
+
+                analyzer.formatReport(result);
+
+            complaint.setValue(
+
+                'ai_status',
+
+                result.ai_status
+            );
+
+            complaint.setValue(
+
+                'ai_summary',
+
+                String(result.summary || '')
+                    .substring(0, 4500)
+            );
+
+            saveRecord(
+
+                complaint,
+
+                'Could not save final review status.'
+            );
+        }
+
+        // ======================================
+        // 16. STORE AI ANALYSIS HISTORY
+        // ======================================
+
+        var manager =
+            new USCMAIAnalysisManager();
+
+        manager.saveAnalysis(
+
+            complaint,
+
+            result,
+
+            result.ai_status === 'failed' ?
+
+                'Analyzer reported failure.' : ''
+        );
+
+        // ======================================
+        // 17. ROUTE COMPLAINT
+        // ======================================
+
+        if (
+            complaint.getValue('state') === '10'
+        ) {
+
+            var targetState =
+
+                result.manual_review ?
+
+                    '11' : '12';
+
+            complaint.setValue(
+
+                'state',
+
+                targetState
+            );
+
+            saveRecord(
+
+                complaint,
+
+                'Final complaint routing failed.'
+            );
+
+            if (
+                complaint.getValue('state') !==
+                targetState
+            ) {
+
+                gs.warn(
+
+                    'USCM: Final state differs from requested state' +
+
+                    ' | Complaint: ' +
+
+                    complaint.getValue('number') +
+
+                    ' | Requested: ' +
+
+                    targetState +
+
+                    ' | Actual: ' +
+
+                    complaint.getValue('state')
+                );
+            }
+        }
+
+        // ======================================
+        // 18. FINAL INTEGRATION VERIFICATION
+        // ======================================
+
+        if (
+
+            complaint.getValue('priority') !==
+                result.final_priority ||
+
+            complaint.getValue('severity') !==
+                result.final_severity
+        ) {
+
+            gs.error(
+
+                'USCM: Final workflow changed severity or priority' +
+
+                ' | Complaint: ' +
+
+                complaint.getValue('number') +
+
+                ' | Expected severity: ' +
+
+                result.final_severity +
+
+                ' | Stored severity: ' +
+
+                complaint.getValue('severity') +
+
+                ' | Expected priority: ' +
+
+                result.final_priority +
+
+                ' | Stored priority: ' +
+
+                complaint.getValue('priority')
+            );
+        }
+
+        // ======================================
+        // 19. FINAL EXECUTION LOG
+        // ======================================
+
+        gs.info(
+
+            'USCM: Source-Aware AI Analysis completed' +
+
+            '\nComplaint: ' +
+
+                complaint.getValue('number') +
+
+            '\nSource: ' +
+
+                source +
+
+            '\nSource Validation: ' +
+
+                result.source_validation +
+
+            '\nText Predicted Category: ' +
+
+                (
+                    result.category ||
+                    'Not independently identified'
+                ) +
+
+            '\nRegistered Category: ' +
+
+                selectedCategory +
+
+            '\nCategory Fallback Used: ' +
+
+                (
+                    result.classification_fallback ?
+                    'Yes' : 'No'
+                ) +
+
+            '\nFallback Category: ' +
+
+                (
+                    result.selected_category ||
+                    'Not applicable'
+                ) +
+
+            '\nText Predicted Severity: ' +
+
+                result.severity +
+
+            '\nFinal Recommended Severity: ' +
+
+                result.final_severity +
+
+            '\nStored Severity: ' +
+
+                complaint.getValue('severity') +
+
+            '\nRecommended Priority: ' +
+
+                result.final_priority +
+
+            '\nStored Priority: ' +
+
+                complaint.getValue('priority') +
+
+            '\nText Confidence: ' +
+
+                result.confidence +
+
+            '\nAI Status: ' +
+
+                complaint.getValue('ai_status') +
+
+            '\nFinal State: ' +
+
+                complaint.getValue('state') +
+
+            '\nReview Reason: ' +
+
+                (result.review_reason || 'None')
+        );
+
+        // Existing P2 automation continues to
+        // manage officer assignment, worker
+        // assignment, SLAs and work orders.
+
+    } catch (e) {
+
+        // ======================================
+        // 20. ERROR HANDLING
+        // ======================================
+
+        var errorMessage =
+
+            String(e.message || e);
+
+        gs.error(
+
+            'USCM: Source-Aware AI Analysis error' +
+
+            ' | Complaint ID: ' +
+
+            complaintId +
+
+            ' | Error: ' +
+
+            errorMessage
+        );
+
+        // ======================================
+        // 21. FAILURE RECOVERY
+        // ======================================
+
+        try {
+
+            if (!validId(complaintId)) {
+
+                return;
+            }
+
+            var failedComplaint =
+                new GlideRecord(TABLE);
+
+            if (
+                !failedComplaint.get(
+                    complaintId
+                )
+            ) {
+
+                return;
+            }
+
+            var failedState =
+
+                failedComplaint.getValue(
+                    'state'
+                );
+
+            if (
+
+                failedState !== '10' &&
+
+                failedState !== '11'
+            ) {
+
+                return;
+            }
+
+            var failedSummary = [
+
+                'AI ANALYSIS REPORT',
+
+                '',
+
+                'STATUS: PROCESSING FAILED',
+
+                '',
+
+                'Automated analysis could not be completed.',
+
+                'Supervisor review is required.',
+
+                '',
+
+                'RECOMMENDED ACTION',
+
+                'Review complaint information and verify ' +
+
+                'severity, priority and department assignment.',
+
+                '',
+
+                'Existing complaint values must be validated ' +
+
+                'before further processing.'
+
+            ].join('\n');
+
+            failedComplaint.setValue(
+
+                'ai_status',
+
+                'failed'
+            );
+
+            failedComplaint.setValue(
+
+                'ai_summary',
+
+                failedSummary
+            );
+
+            if (failedState === '10') {
+
+                failedComplaint.setValue(
+
+                    'state',
+
+                    '11'
+                );
+            }
+
+            saveRecord(
+
+                failedComplaint,
+
+                'Failure recovery update unsuccessful.'
+            );
+
+            var failedResult = result || {
+
+                confidence: 0,
+
+                severity:
+
+                    failedComplaint.getValue(
+                        'severity'
+                    ) || 'medium',
+
+                matched_indicators: [],
+
+                reasoning:
+                    'AI processing failed.',
+
+                recommended_action:
+                    'Request supervisor assessment.',
+
+                ambiguous: false
+            };
+
+            failedResult.ai_status = 'failed';
+
+            failedResult.manual_review = true;
+
+            failedResult.review_reason =
+                'AI processing failure';
+
+            failedResult.summary =
+                failedSummary;
+
+            var failureManager =
+                new USCMAIAnalysisManager();
+
+            failureManager.saveAnalysis(
+
+                failedComplaint,
+
+                failedResult,
+
+                errorMessage
+            );
+
+        } catch (routingError) {
+
+            gs.error(
+
+                'USCM: Failure recovery error: ' +
+
+                String(
+
+                    routingError.message ||
+
+                    routingError
+                )
+            );
+        }
+    }
+
+})(current, event);
+]]></script>
+<sys_class_name>sysevent_script_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 11:48:37</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>1628300e7d4553107f44e2907d73bdef</sys_id>
+<sys_mod_count>11</sys_mod_count>
+<sys_name>USCM - Execute Delayed AI Analysis</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sysevent_script_action_1628300e7d4553107f44e2907d73bdef</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 11:46:02</sys_updated_on>
+</sysevent_script_action>
+</unload>

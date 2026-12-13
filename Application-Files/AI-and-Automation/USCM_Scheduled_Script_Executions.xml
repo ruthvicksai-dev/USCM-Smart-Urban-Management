@@ -1,0 +1,1408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 11:14:29">
+<sysauto_script action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced>true</advanced>
+<business_calendar display_value=""/>
+<condition/>
+<conditional>false</conditional>
+<entered_run_end/>
+<entered_run_start/>
+<entered_time>1970-01-01 00:00:00</entered_time>
+<max_drift/>
+<name>USCM - Automatic Asset Risk Assessment</name>
+<offset/>
+<offset_type>0</offset_type>
+<repeat_every/>
+<run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+<run_as_tz/>
+<run_dayofmonth>1</run_dayofmonth>
+<run_dayofweek>1</run_dayofweek>
+<run_daysofweek/>
+<run_end/>
+<run_month>1</run_month>
+<run_period>1970-01-01 01:00:00</run_period>
+<run_start>2026-12-10 20:01:21</run_start>
+<run_time>1970-01-01 00:00:00</run_time>
+<run_type>periodically</run_type>
+<run_weekinmonth>1</run_weekinmonth>
+<script><![CDATA[(function executeScheduledJob() {
+
+    // ==========================================
+    // 1. CONFIGURATION
+    // ==========================================
+
+    var DRY_RUN = false;
+
+    var ASSET_TABLE =
+        'x_snc_smart_urba_0_service_asset';
+
+    var processed = 0;
+    var updated = 0;
+    var unchanged = 0;
+    var failed = 0;
+    var skipped = 0;
+    var wouldUpdate = 0;
+
+    var missingSensorData = 0;
+    var lowConfidence = 0;
+
+    var criticalAssets = 0;
+    var highAssets = 0;
+    var mediumAssets = 0;
+    var lowAssets = 0;
+
+    var maintenanceEligible = 0;
+    var totalRiskScore = 0;
+    var assessed = 0;
+
+    var startTime = new GlideDateTime();
+
+    gs.info(
+        'USCM: Advanced Asset Risk Assessment started.'
+    );
+
+    var predictor = new USCMAssetRiskPredictor();
+
+    // ==========================================
+    // 2. RETRIEVE ACTIVE ASSETS
+    // ==========================================
+
+    var asset = new GlideRecord(ASSET_TABLE);
+
+    asset.addQuery('active', true);
+
+    asset.addQuery(
+        'operational_status',
+        '!=',
+        'decommissioned'
+    );
+
+    asset.query();
+
+    // ==========================================
+    // 3. PROCESS INDIVIDUAL ASSETS
+    // ==========================================
+
+    while (asset.next()) {
+
+        processed++;
+
+        var assetId = asset.getUniqueValue();
+
+        var assetName =
+            asset.getValue('asset_name') ||
+            asset.getDisplayValue();
+
+        try {
+
+            // ==================================
+            // 4. EXECUTE RISK PREDICTION
+            // ==================================
+
+            var result = predictor.calculate(
+                assetId
+            );
+
+            // ==================================
+            // 5. VALIDATE PREDICTION RESULT
+            // ==================================
+
+            if (
+                !result ||
+                typeof result.risk_score !== 'number' ||
+                !isFinite(result.risk_score) ||
+                result.risk_score < 0 ||
+                result.risk_score > 100
+            ) {
+
+                throw new Error(
+                    'Invalid calculated risk score.'
+                );
+            }
+
+            var expectedLevel =
+
+                result.risk_score >= 75 ?
+                    'critical' :
+
+                result.risk_score >= 50 ?
+                    'high' :
+
+                result.risk_score >= 25 ?
+                    'medium' :
+
+                    'low';
+
+            if (
+                result.risk_level !== expectedLevel
+            ) {
+
+                throw new Error(
+                    'Risk score and risk level mismatch.'
+                );
+            }
+
+            assessed++;
+
+            totalRiskScore += result.risk_score;
+
+            // ==================================
+            // 6. RISK DISTRIBUTION STATISTICS
+            // ==================================
+
+            switch (result.risk_level) {
+
+                case 'critical':
+                    criticalAssets++;
+                    break;
+
+                case 'high':
+                    highAssets++;
+                    break;
+
+                case 'medium':
+                    mediumAssets++;
+                    break;
+
+                case 'low':
+                    lowAssets++;
+                    break;
+            }
+
+            // ==================================
+            // 7. SENSOR DATA AVAILABILITY
+            // ==================================
+
+            if (!result.sensor_data_available) {
+
+                missingSensorData++;
+
+                gs.warn(
+
+                    'USCM: Recent sensor data unavailable' +
+
+                    ' | Asset: ' + assetName +
+
+                    ' | Risk Score: ' +
+                    result.risk_score
+                );
+            }
+
+            // ==================================
+            // 8. DATA COMPLETENESS VALIDATION
+            // ==================================
+
+            if (result.confidence_level === 'low') {
+
+                lowConfidence++;
+
+                gs.warn(
+
+                    'USCM: Limited risk assessment evidence' +
+
+                    ' | Asset: ' + assetName +
+
+                    ' | Evidence Completeness: ' +
+                    result.risk_confidence + '/100'
+                );
+            }
+
+            // ==================================
+            // 9. MAINTENANCE ELIGIBILITY
+            // ==================================
+
+            if (result.maintenance_eligible) {
+
+                maintenanceEligible++;
+            }
+
+            // ==================================
+            // 10. PREPARE DATABASE UPDATE
+            // ==================================
+
+            var currentAsset = new GlideRecord(
+                ASSET_TABLE
+            );
+
+            if (!currentAsset.get(assetId)) {
+
+                throw new Error(
+                    'Asset could not be reloaded.'
+                );
+            }
+
+            var activeValue =
+                currentAsset.getValue('active');
+
+            if (
+                (
+                    activeValue !== '1' &&
+                    activeValue !== 'true'
+                ) ||
+                currentAsset.getValue(
+                    'operational_status'
+                ) === 'decommissioned'
+            ) {
+
+                skipped++;
+
+                gs.warn(
+                    'USCM: Asset eligibility changed' +
+                    ' | Asset: ' + assetName
+                );
+
+                continue;
+            }
+
+            // Avoid persisting an assessment if
+            // the asset inputs changed during processing.
+
+            if (
+                currentAsset.getValue(
+                    'operational_status'
+                ) !== asset.getValue(
+                    'operational_status'
+                ) ||
+
+                currentAsset.getValue(
+                    'installation_date'
+                ) !== asset.getValue(
+                    'installation_date'
+                ) ||
+
+                currentAsset.getValue(
+                    'last_maintenance_date'
+                ) !== asset.getValue(
+                    'last_maintenance_date'
+                )
+            ) {
+
+                skipped++;
+
+                gs.warn(
+                    'USCM: Asset inputs changed during assessment' +
+                    ' | Asset: ' + assetName
+                );
+
+                continue;
+            }
+
+            var oldScore =
+                currentAsset.getValue('risk_score');
+
+            var changed = false;
+
+            // ==================================
+            // 11. UPDATE CORE RISK SCORE
+            // ==================================
+
+            if (
+                oldScore === null ||
+                oldScore === '' ||
+                Number(oldScore) !== result.risk_score
+            ) {
+
+                currentAsset.setValue(
+                    'risk_score',
+                    result.risk_score
+                );
+
+                changed = true;
+            }
+
+            // ==================================
+            // 12. OPTIONAL RISK LEVEL
+            // ==================================
+
+            changed = setIfChanged(
+
+                currentAsset,
+
+                'risk_level',
+
+                result.risk_level
+
+            ) || changed;
+
+            // ==================================
+            // 13. OPTIONAL RISK COMPONENTS
+            // ==================================
+
+            changed = setIfChanged(
+
+                currentAsset,
+
+                'sensor_risk',
+
+                result.sensor_risk
+
+            ) || changed;
+
+            changed = setIfChanged(
+
+                currentAsset,
+
+                'maintenance_risk',
+
+                result.maintenance_risk
+
+            ) || changed;
+
+            changed = setIfChanged(
+
+                currentAsset,
+
+                'age_risk',
+
+                result.age_risk
+
+            ) || changed;
+
+            changed = setIfChanged(
+
+                currentAsset,
+
+                'complaint_risk',
+
+                result.complaint_risk
+
+            ) || changed;
+
+            // ==================================
+            // 14. OPTIONAL EVIDENCE INFORMATION
+            // ==================================
+
+            changed = setIfChanged(
+
+                currentAsset,
+
+                'risk_confidence',
+
+                result.risk_confidence
+
+            ) || changed;
+
+            changed = setIfChanged(
+
+                currentAsset,
+
+                'confidence_level',
+
+                result.confidence_level
+
+            ) || changed;
+
+            changed = setIfChanged(
+
+                currentAsset,
+
+                'sensor_data_available',
+
+                result.sensor_data_available ?
+                    '1' : '0'
+
+            ) || changed;
+
+            changed = setIfChanged(
+
+                currentAsset,
+
+                'maintenance_eligible',
+
+                result.maintenance_eligible ?
+                    '1' : '0'
+
+            ) || changed;
+
+            // ==================================
+            // 15. OPTIONAL RECOMMENDATION
+            // ==================================
+
+            changed = setIfChanged(
+
+                currentAsset,
+
+                'maintenance_recommendation',
+
+                result.recommendation
+
+            ) || changed;
+
+            // ==================================
+            // 16. OPTIONAL STRUCTURED RISK REPORT
+            // ==================================
+
+            changed = setIfChanged(
+
+                currentAsset,
+
+                'risk_summary',
+
+                result.risk_summary
+
+            ) || changed;
+
+            changed = setIfChanged(
+
+                currentAsset,
+
+                'risk_reasoning',
+
+                result.reasoning
+
+            ) || changed;
+
+            changed = setIfChanged(
+
+                currentAsset,
+
+                'risk_data_warnings',
+
+                (result.data_warnings || [])
+                    .join('; ')
+
+            ) || changed;
+
+            // ==================================
+            // 17. SAVE CHANGED ASSET INFORMATION
+            // ==================================
+
+            if (changed) {
+
+                if (DRY_RUN) {
+
+                    wouldUpdate++;
+
+                    gs.info(
+
+                        'USCM: Dry Run - Asset would be updated' +
+
+                        ' | Asset: ' + assetName +
+
+                        ' | Previous Score: ' + oldScore +
+
+                        ' | Calculated Score: ' +
+                        result.risk_score
+                    );
+
+                } else {
+
+                    // Timestamp only when assessment
+                    // information actually changes.
+
+                    if (
+                        currentAsset.isValidField(
+                            'last_risk_assessment'
+                        )
+                    ) {
+
+                        currentAsset.setValue(
+
+                            'last_risk_assessment',
+
+                            new GlideDateTime().getValue()
+                        );
+                    }
+
+                    var updatedId =
+                        currentAsset.update();
+
+                    if (
+                        !updatedId ||
+                        currentAsset.isActionAborted()
+                    ) {
+
+                        throw new Error(
+                            'Risk assessment update failed.'
+                        );
+                    }
+
+                    // Verify persisted risk score.
+
+                    var verification =
+                        new GlideRecord(ASSET_TABLE);
+
+                    if (
+                        !verification.get(updatedId)
+                    ) {
+
+                        throw new Error(
+                            'Updated asset could not be verified.'
+                        );
+                    }
+
+                    if (
+                        Number(
+                            verification.getValue(
+                                'risk_score'
+                            )
+                        ) !== result.risk_score
+                    ) {
+
+                        throw new Error(
+                            'Persisted risk score mismatch.'
+                        );
+                    }
+
+                    updated++;
+                }
+
+            } else {
+
+                unchanged++;
+            }
+
+            // ==================================
+            // 18. DETAILED ASSET ASSESSMENT LOG
+            // ==================================
+
+            gs.info(
+
+                'USCM Advanced Asset Risk Assessment' +
+
+                '\nAsset: ' + assetName +
+
+                '\nPrevious Risk Score: ' +
+                    oldScore +
+
+                '\nCalculated Risk Score: ' +
+                    result.risk_score + '/100' +
+
+                '\nRisk Level: ' +
+                    result.risk_level +
+
+                '\nSensor Risk: ' +
+                    result.sensor_risk + '/40' +
+
+                '\nMaintenance Risk: ' +
+                    result.maintenance_risk + '/25' +
+
+                '\nAsset Age Risk: ' +
+                    result.age_risk + '/20' +
+
+                '\nComplaint History Risk: ' +
+                    result.complaint_risk + '/15' +
+
+                '\nOperational Adjustment: +' +
+                    result.operational_risk_adjustment +
+
+                '\nSensor Readings: ' +
+                    result.total_readings +
+
+                '\nCritical Readings: ' +
+                    result.critical_count +
+
+                '\nWarning Readings: ' +
+                    result.warning_count +
+
+                '\nHistorical Complaints: ' +
+                    result.complaint_count +
+
+                '\nEvidence Completeness: ' +
+                    result.risk_confidence + '/100' +
+
+                '\nCompleteness Level: ' +
+                    result.confidence_level +
+
+                '\nMaintenance Eligible: ' +
+                    result.maintenance_eligible +
+
+                '\nRecommended Priority: P' +
+                    result.recommended_priority +
+
+                '\nRecommendation: ' +
+                    result.recommendation
+            );
+
+        } catch (e) {
+
+            failed++;
+
+            gs.error(
+
+                'USCM: Advanced Asset Risk Assessment Error' +
+
+                ' | Asset: ' + assetName +
+
+                ' | Asset ID: ' + assetId +
+
+                ' | Error: ' +
+                    String(e.message || e)
+            );
+        }
+    }
+
+    // ==========================================
+    // 19. EXECUTION STATISTICS
+    // ==========================================
+
+    var averageRisk = assessed > 0 ?
+
+        Math.round(
+            totalRiskScore / assessed
+        ) : 0;
+
+    var endTime = new GlideDateTime();
+
+    var duration = Math.max(
+
+        0,
+
+        Math.round(
+
+            (
+                Number(endTime.getNumericValue()) -
+
+                Number(startTime.getNumericValue())
+            ) / 1000
+        )
+    );
+
+    // ==========================================
+    // 20. FINAL EXECUTION REPORT
+    // ==========================================
+
+    gs.info(
+
+        'USCM: Advanced Asset Risk Assessment completed.' +
+
+        '\n----------------------------------------' +
+
+        '\nDry Run: ' + DRY_RUN +
+
+        '\nAssets Processed: ' + processed +
+
+        '\nAssets Assessed: ' + assessed +
+
+        '\nAssets Updated: ' + updated +
+
+        '\nAssets Unchanged: ' + unchanged +
+
+        '\nAssets Skipped: ' + skipped +
+
+        '\nAssets Would Update: ' + wouldUpdate +
+
+        '\nFailed Operations: ' + failed +
+
+        '\n----------------------------------------' +
+
+        '\nCritical Risk Assets: ' + criticalAssets +
+
+        '\nHigh Risk Assets: ' + highAssets +
+
+        '\nMedium Risk Assets: ' + mediumAssets +
+
+        '\nLow Risk Assets: ' + lowAssets +
+
+        '\nAverage Risk Score: ' +
+            averageRisk + '/100' +
+
+        '\n----------------------------------------' +
+
+        '\nMissing Sensor Data: ' +
+            missingSensorData +
+
+        '\nLow Evidence Completeness: ' +
+            lowConfidence +
+
+        '\nMaintenance Eligible Assets: ' +
+            maintenanceEligible +
+
+        '\nExecution Duration: ' +
+            duration + ' seconds' +
+
+        '\n----------------------------------------'
+    );
+
+    // ==========================================
+    // 21. SAFE OPTIONAL FIELD UPDATE
+    // ==========================================
+
+    function setIfChanged(record, field, value) {
+
+        if (!record.isValidField(field)) {
+
+            return false;
+        }
+
+        if (
+            value === undefined ||
+            value === null
+        ) {
+
+            return false;
+        }
+
+        var newValue = String(value);
+
+        var element = record.getElement(field);
+
+        // Respect configured string field length.
+
+        try {
+
+            var descriptor = element.getED();
+
+            var internalType = String(
+                descriptor.getInternalType()
+            );
+
+            var maxLength = Number(
+                descriptor.getLength()
+            );
+
+            if (
+                internalType === 'string' &&
+                maxLength > 0 &&
+                newValue.length > maxLength
+            ) {
+
+                newValue = newValue.substring(
+                    0,
+                    maxLength
+                );
+            }
+
+        } catch (metadataError) {
+
+            // Field metadata access may vary
+            // between application scopes.
+
+            gs.warn(
+                'USCM: Could not inspect field metadata' +
+                ' | Field: ' + field
+            );
+        }
+
+        var oldValue = record.getValue(field);
+
+        if (
+            String(
+                oldValue === null ? '' : oldValue
+            ) === newValue
+        ) {
+
+            return false;
+        }
+
+        record.setValue(
+            field,
+            newValue
+        );
+
+        return true;
+    }
+
+})();]]></script>
+<sys_class_name>sysauto_script</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 20:03:55</sys_created_on>
+<sys_id>d60be2867d4593107f44e2907d73bd42</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>USCM - Automatic Asset Risk Assessment</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sysauto_script_d60be2867d4593107f44e2907d73bd42</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 10:09:28</sys_updated_on>
+<time_zone/>
+<upgrade_safe>false</upgrade_safe>
+</sysauto_script>
+<sysauto_script action="INSERT_OR_UPDATE">
+<active>true</active>
+<advanced>true</advanced>
+<business_calendar display_value=""/>
+<condition/>
+<conditional>false</conditional>
+<entered_run_end/>
+<entered_run_start/>
+<entered_time>1970-01-01 00:00:00</entered_time>
+<max_drift/>
+<name>USCM - Predictive Maintenance Automation</name>
+<offset/>
+<offset_type>0</offset_type>
+<repeat_every/>
+<run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+<run_as_tz/>
+<run_dayofmonth>1</run_dayofmonth>
+<run_dayofweek>1</run_dayofweek>
+<run_daysofweek/>
+<run_end/>
+<run_month>1</run_month>
+<run_period>1970-01-01 01:00:00</run_period>
+<run_start>2026-12-10 20:24:10</run_start>
+<run_time>1970-01-01 00:00:00</run_time>
+<run_type>on_demand</run_type>
+<run_weekinmonth>1</run_weekinmonth>
+<script><![CDATA[(function() {
+
+    // ==========================================
+    // 1. CONFIGURATION
+    // ==========================================
+
+    var DRY_RUN = false;
+
+    var RISK_THRESHOLD = 50;
+    var CRITICAL_THRESHOLD = 75;
+
+    var ASSET_TABLE =
+        'x_snc_smart_urba_0_service_asset';
+
+    var COMPLAINT_TABLE =
+        'x_snc_smart_urba_0_urban_service_issue';
+
+    var created = 0;
+    var skipped = 0;
+    var failed = 0;
+    var eligible = 0;
+    var scanned = 0;
+
+    var criticalCount = 0;
+    var highCount = 0;
+
+    var duplicateCount = 0;
+    var invalidCount = 0;
+
+    gs.info(
+        'USCM: Advanced Predictive Maintenance started.'
+    );
+
+    // ==========================================
+    // 2. RETRIEVE HIGH-RISK ASSETS
+    // ==========================================
+
+    var asset = new GlideRecord(ASSET_TABLE);
+
+    asset.addQuery('active', true);
+
+    asset.addQuery(
+        'risk_score',
+        '>=',
+        RISK_THRESHOLD
+    );
+
+    asset.addQuery(
+        'operational_status',
+        'NOT IN',
+        'decommissioned,under_maintenance'
+    );
+
+    asset.orderByDesc('risk_score');
+    asset.query();
+
+    // ==========================================
+    // 3. PROCESS ELIGIBLE ASSETS
+    // ==========================================
+
+    while (asset.next()) {
+
+        scanned++;
+
+        var assetId = asset.getUniqueValue();
+
+        var assetName =
+            asset.getValue('asset_name') ||
+            asset.getDisplayValue();
+
+        try {
+
+            // ==================================
+            // 4. VALIDATE RISK SCORE
+            // ==================================
+
+            var rawScore =
+                asset.getValue('risk_score');
+
+            var score = Number(rawScore);
+
+            if (
+                rawScore === null ||
+                rawScore === '' ||
+                isNaN(score) ||
+                score < RISK_THRESHOLD ||
+                score > 100
+            ) {
+
+                skipped++;
+                invalidCount++;
+
+                gs.warn(
+                    'USCM: Invalid asset risk score' +
+                    ' | Asset: ' + assetName +
+                    ' | Score: ' + rawScore
+                );
+
+                continue;
+            }
+
+            // ==================================
+            // 5. DETERMINE SEVERITY AND PRIORITY
+            // ==================================
+
+            var isCritical =
+                score >= CRITICAL_THRESHOLD;
+
+            var severity =
+                isCritical ? 'critical' : 'high';
+
+            var priority =
+                isCritical ? '1' : '2';
+
+            var impact =
+                isCritical ? '1' : '2';
+
+            var urgency =
+                isCritical ? '1' : '2';
+
+            var riskLevel =
+                isCritical ? 'Critical' : 'High';
+
+            // ==================================
+            // 6. VALIDATE ASSET INFORMATION
+            // ==================================
+
+            var categoryId =
+                asset.getValue('service_category');
+
+            var areaId =
+                asset.getValue('service_area');
+
+            var landmark =
+                asset.getValue('street_landmark');
+
+            if (!categoryId || !areaId || !landmark) {
+
+                skipped++;
+                invalidCount++;
+
+                gs.warn(
+                    'USCM: Asset information incomplete' +
+                    ' | Asset: ' + assetName +
+                    ' | Category: ' + categoryId +
+                    ' | Area: ' + areaId +
+                    ' | Landmark: ' + landmark
+                );
+
+                continue;
+            }
+
+            // ==================================
+            // 7. PREVENT DUPLICATE COMPLAINTS
+            // ==================================
+
+            var existing = new GlideRecord(
+                COMPLAINT_TABLE
+            );
+
+            existing.addQuery(
+                'service_asset',
+                assetId
+            );
+
+            existing.addQuery(
+                'active',
+                true
+            );
+
+            existing.setLimit(1);
+            existing.query();
+
+            if (existing.next()) {
+
+                skipped++;
+                duplicateCount++;
+
+                gs.info(
+                    'USCM: Duplicate maintenance skipped' +
+                    ' | Asset: ' + assetName +
+                    ' | Existing complaint: ' +
+                    existing.getValue('number')
+                );
+
+                continue;
+            }
+
+            eligible++;
+
+            if (isCritical) {
+
+                criticalCount++;
+
+            } else {
+
+                highCount++;
+            }
+
+            // ==================================
+            // 8. DRY RUN MODE
+            // ==================================
+
+            if (DRY_RUN) {
+
+                gs.info(
+                    'USCM: Maintenance eligible' +
+                    ' | Asset: ' + assetName +
+                    ' | Risk: ' + score +
+                    ' | Severity: ' + severity +
+                    ' | Priority: P' + priority
+                );
+
+                continue;
+            }
+
+            // ==================================
+            // 9. CREATE MAINTENANCE COMPLAINT
+            // ==================================
+
+            var complaint = new GlideRecord(
+                COMPLAINT_TABLE
+            );
+
+            complaint.initialize();
+
+            complaint.setValue(
+                'short_description',
+                'Predictive Maintenance - ' + assetName
+            );
+
+            // ==================================
+            // 10. STRUCTURED MAINTENANCE DETAILS
+            // ==================================
+
+            var description = [
+
+                'PREDICTIVE MAINTENANCE REQUEST',
+
+                '',
+
+                'Automatically generated preventive ' +
+                'maintenance recommendation.',
+
+                '',
+
+                '1. ASSET INFORMATION',
+
+                'Asset: ' + assetName,
+
+                'Category: ' +
+                    asset.getDisplayValue(
+                        'service_category'
+                    ),
+
+                'Service Area: ' +
+                    asset.getDisplayValue(
+                        'service_area'
+                    ),
+
+                'Location: ' + landmark,
+
+                'Operational Status: ' +
+                    asset.getDisplayValue(
+                        'operational_status'
+                    ),
+
+                '',
+
+                '2. RISK ASSESSMENT',
+
+                'Risk Score: ' + score + '/100',
+
+                'Risk Level: ' + riskLevel,
+
+                'Recommended Severity: ' + severity,
+
+                'Recommended Priority: P' + priority,
+
+                '',
+
+                '3. MAINTENANCE RECOMMENDATION',
+
+                isCritical ?
+
+                    'Prioritize qualified inspection of ' +
+                    'the asset and verify its condition.' :
+
+                    'Arrange preventive maintenance ' +
+                    'inspection of the asset.',
+
+                '',
+
+                'This recommendation is generated from ' +
+                'the asset risk assessment. Actual asset ' +
+                'condition requires departmental verification.',
+
+                '',
+
+                '4. PROCESSING INFORMATION',
+
+                'Source: Predictive Maintenance Engine',
+
+                'Classification: Registered Asset Category',
+
+                'Generated At: ' +
+                    new GlideDateTime().getDisplayValue()
+
+            ].join('\n');
+
+            complaint.setValue(
+                'description',
+                description
+            );
+
+            // ==================================
+            // 11. MAP ASSET INFORMATION
+            // ==================================
+
+            complaint.setValue(
+                'service_asset',
+                assetId
+            );
+
+            complaint.setValue(
+                'service_category',
+                categoryId
+            );
+
+            complaint.setValue(
+                'service_area',
+                areaId
+            );
+
+            complaint.setValue(
+                'street_landmark',
+                landmark
+            );
+
+            // Preserve asset subcategory if available.
+
+            if (
+                asset.isValidField(
+                    'service_subcategory'
+                ) &&
+                complaint.isValidField(
+                    'service_subcategory'
+                )
+            ) {
+
+                var subcategoryId =
+                    asset.getValue(
+                        'service_subcategory'
+                    );
+
+                if (subcategoryId) {
+
+                    var subcategory = new GlideRecord(
+                        'x_snc_smart_urba_0_service_subcategory'
+                    );
+
+                    if (
+                        subcategory.get(subcategoryId) &&
+                        subcategory.getValue(
+                            'service_category'
+                        ) === categoryId &&
+                        (
+                            !subcategory.isValidField('active') ||
+                            subcategory.getValue('active') === '1'
+                        )
+                    ) {
+
+                        complaint.setValue(
+                            'service_subcategory',
+                            subcategoryId
+                        );
+                    }
+                }
+            }
+
+            // ==================================
+            // 12. SOURCE AND PRIORITY ASSIGNMENT
+            // ==================================
+
+            complaint.setValue(
+                'source',
+                'municipal_officer'
+            );
+
+            complaint.setValue(
+                'severity',
+                severity
+            );
+
+            complaint.setValue(
+                'priority',
+                priority
+            );
+
+            complaint.setValue(
+                'impact',
+                impact
+            );
+
+            complaint.setValue(
+                'urgency',
+                urgency
+            );
+
+            // ==================================
+            // 13. INITIAL WORKFLOW STATE
+            // ==================================
+
+            complaint.setValue(
+                'state',
+                '1'
+            );
+
+            complaint.setValue(
+                'ai_status',
+                'pending'
+            );
+
+            complaint.setValue(
+                'active',
+                true
+            );
+
+            // ==================================
+            // 14. PREDICTIVE SOURCE IDENTIFICATION
+            // ==================================
+
+            complaint.setValue(
+                'correlation_id',
+                'USCM-PM-' + assetId
+            );
+
+            // ==================================
+            // 15. INSERT COMPLAINT
+            // ==================================
+
+            var complaintId = complaint.insert();
+
+            if (!complaintId) {
+
+                throw new Error(
+                    'Maintenance complaint insertion failed.'
+                );
+            }
+
+            created++;
+
+            // ==================================
+            // 16. VERIFY CREATED RECORD
+            // ==================================
+
+            var verification = new GlideRecord(
+                COMPLAINT_TABLE
+            );
+
+            if (verification.get(complaintId)) {
+
+                gs.info(
+                    'USCM: Maintenance complaint created' +
+
+                    ' | Complaint: ' +
+                    verification.getValue('number') +
+
+                    ' | Asset: ' + assetName +
+
+                    ' | Risk: ' + score +
+
+                    ' | Severity: ' +
+                    verification.getValue('severity') +
+
+                    ' | Priority: P' +
+                    verification.getValue('priority') +
+
+                    ' | AI Status: ' +
+                    verification.getValue('ai_status')
+                );
+
+                if (
+                    verification.getValue('priority') !==
+                    priority ||
+                    verification.getValue('severity') !==
+                    severity
+                ) {
+
+                    gs.warn(
+                        'USCM: Initial severity or priority ' +
+                        'mismatch detected. Verify downstream ' +
+                        'automation for complaint ' +
+                        verification.getValue('number')
+                    );
+                }
+
+            } else {
+
+                gs.warn(
+                    'USCM: Created complaint could not be ' +
+                    'reloaded: ' + complaintId
+                );
+            }
+
+            // Existing delayed AI Business Rule
+            // handles subsequent AI processing.
+
+        } catch (e) {
+
+            failed++;
+
+            gs.error(
+                'USCM: Predictive Maintenance error' +
+
+                ' | Asset: ' + assetName +
+
+                ' | Error: ' +
+                String(e.message || e)
+            );
+        }
+    }
+
+    // ==========================================
+    // 17. FINAL EXECUTION REPORT
+    // ==========================================
+
+    gs.info(
+
+        'USCM: Advanced Predictive Maintenance completed.' +
+
+        '\nDry Run: ' + DRY_RUN +
+
+        '\nAssets Scanned: ' + scanned +
+
+        '\nEligible Assets: ' + eligible +
+
+        '\nCritical Risk Assets: ' + criticalCount +
+
+        '\nHigh Risk Assets: ' + highCount +
+
+        '\nComplaints Created: ' + created +
+
+        '\nAssets Skipped: ' + skipped +
+
+        '\nDuplicate Complaints Prevented: ' +
+            duplicateCount +
+
+        '\nInvalid Asset Records: ' + invalidCount +
+
+        '\nFailed Operations: ' + failed
+    );
+
+})();]]></script>
+<sys_class_name>sysauto_script</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 20:26:22</sys_created_on>
+<sys_id>10403a027d8593107f44e2907d73bd92</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>USCM - Predictive Maintenance Automation</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sysauto_script_10403a027d8593107f44e2907d73bd92</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 09:52:25</sys_updated_on>
+<time_zone/>
+<upgrade_safe>false</upgrade_safe>
+</sysauto_script>
+</unload>
