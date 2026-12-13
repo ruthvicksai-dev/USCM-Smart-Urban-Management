@@ -1,0 +1,886 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:31:07">
+<sys_ui_action action="INSERT_OR_UPDATE">
+<action_name>	uscm_approve_manual_review</action_name>
+<active>true</active>
+<client>false</client>
+<client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+<comments>Allows authorized USCM supervisors and administrators to approve manually reviewed complaints and resume the department assignment workflow.</comments>
+<condition>(gs.hasRole('x_snc_smart_urba_0.supervisor') ||  gs.hasRole('x_snc_smart_urba_0.admin')) &amp;&amp;  current.getValue('state') == '11' &amp;&amp;  current.getValue('ai_status') == 'manual_review'</condition>
+<form_action>true</form_action>
+<form_button>true</form_button>
+<form_button_icon/>
+<form_button_v2>false</form_button_v2>
+<form_context_menu>false</form_context_menu>
+<form_link>false</form_link>
+<form_menu_button_v2>false</form_menu_button_v2>
+<form_style>primary</form_style>
+<format_for_configurable_workspace>false</format_for_configurable_workspace>
+<hint>Approve the reviewed complaint and proceed with department assignment.</hint>
+<isolate_script>false</isolate_script>
+<list_action>false</list_action>
+<list_banner_button>false</list_banner_button>
+<list_button>false</list_button>
+<list_button_icon/>
+<list_choice>false</list_choice>
+<list_context_menu>false</list_context_menu>
+<list_link>false</list_link>
+<list_save_with_form_button>false</list_save_with_form_button>
+<list_style/>
+<messages/>
+<name>Approve Manual Review</name>
+<onclick/>
+<order>140</order>
+<script><![CDATA[
+(function executeAction() {
+
+    action.setRedirectURL(current);
+
+    // 1. Verify authorized reviewer.
+
+    if (!gs.hasRole('x_snc_smart_urba_0.supervisor') &&
+        !gs.hasRole('x_snc_smart_urba_0.admin')) {
+
+        gs.addErrorMessage(
+            'You are not authorized to approve Manual Review.'
+        );
+        return;
+    }
+
+    // 2. Verify record access.
+
+    if (!current.canWrite()) {
+
+        gs.addErrorMessage(
+            'You cannot update this complaint.'
+        );
+        return;
+    }
+
+    // 3. Verify saved complaint status.
+
+    var complaint = new GlideRecordSecure(
+        'x_snc_smart_urba_0_urban_service_issue'
+    );
+
+    if (!complaint.get(current.getUniqueValue()) ||
+        complaint.getValue('state') != '11' ||
+        complaint.getValue('ai_status') != 'manual_review') {
+
+        gs.addErrorMessage(
+            'Complaint is not awaiting Manual Review.'
+        );
+        return;
+    }
+
+    // 4. Verify confirmed service category.
+
+    if (current.service_category.nil()) {
+
+        gs.addErrorMessage(
+            'Please select a valid Service Category.'
+        );
+        return;
+    }
+
+    // 5. Verify confirmed service subcategory.
+
+    if (current.service_subcategory.nil()) {
+
+        gs.addErrorMessage(
+            'Please select a valid Service Subcategory.'
+        );
+        return;
+    }
+
+    // 6. Validate category-subcategory relationship.
+
+    var subcategory = new GlideRecord(
+        'x_snc_smart_urba_0_service_subcategory'
+    );
+
+    subcategory.addQuery(
+        'sys_id',
+        current.getValue('service_subcategory')
+    );
+
+    subcategory.addQuery(
+        'service_category',
+        current.getValue('service_category')
+    );
+
+    subcategory.addQuery('active', true);
+    subcategory.setLimit(1);
+    subcategory.query();
+
+    if (!subcategory.next()) {
+
+        gs.addErrorMessage(
+            'Please select an active Service Subcategory ' +
+            'belonging to the selected Service Category.'
+        );
+        return;
+    }
+
+    // 7. Retrieve confirmed category.
+
+    var category =
+        current.service_category.getRefRecord();
+
+    if (!category.isValidRecord()) {
+
+        gs.addErrorMessage(
+            'Invalid Service Category.'
+        );
+        return;
+    }
+
+    // 8. Verify category is active.
+
+    if (category.isValidField('active') &&
+        category.getValue('active') != '1') {
+
+        gs.addErrorMessage(
+            'Please select an active Service Category.'
+        );
+        return;
+    }
+
+    // 9. Retrieve responsible department.
+
+    var groupId =
+        category.getValue('assignment_group');
+
+    if (!groupId) {
+
+        gs.addErrorMessage(
+            'No department configured for this category.'
+        );
+        return;
+    }
+
+    // 10. Validate assignment group.
+
+    var group = new GlideRecord('sys_user_group');
+
+    if (!group.get(groupId) ||
+        group.getValue('active') != '1') {
+
+        gs.addErrorMessage(
+            'The configured department is invalid or inactive.'
+        );
+        return;
+    }
+
+    // 11. Verify permissions for existing fields.
+
+    var fields = [
+        'service_category',
+        'service_subcategory',
+        'ai_status',
+        'assignment_group',
+        'state'
+    ];
+
+    for (var i = 0; i < fields.length; i++) {
+
+        var field = fields[i];
+
+        if (!current.isValidField(field)) {
+
+            gs.addErrorMessage(
+                'Required field does not exist: ' + field
+            );
+            return;
+        }
+
+        if (!current.getElement(field).canWrite()) {
+
+            gs.addErrorMessage(
+                'Insufficient permission for field: ' + field
+            );
+            return;
+        }
+    }
+
+    // 12. Resume complaint workflow.
+
+    current.setValue('ai_status', 'completed');
+
+    current.setValue('assignment_group', groupId);
+
+    current.setValue('state', '12');
+
+    // 13. Save with existing Business Rules enabled.
+
+    var updatedId = current.update();
+
+    if (!updatedId || current.isActionAborted()) {
+
+        gs.addErrorMessage(
+            'Manual Review approval failed.'
+        );
+        return;
+    }
+
+    // 14. Verify persisted approval results.
+
+    var verified = new GlideRecordSecure(
+        'x_snc_smart_urba_0_urban_service_issue'
+    );
+
+    if (!verified.get(updatedId) ||
+        verified.getValue('state') != '12' ||
+        verified.getValue('ai_status') != 'completed' ||
+        verified.getValue('assignment_group') != groupId) {
+
+        gs.addErrorMessage(
+            'Approval results could not be verified. ' +
+            'Please contact the administrator.'
+        );
+        return;
+    }
+
+    // 15. Record reviewer information.
+
+    gs.info(
+        'USCM: Manual Review approved' +
+        ' | Complaint: ' + verified.getValue('number') +
+        ' | Reviewer: ' + gs.getUserID() +
+        ' | Department: ' + groupId
+    );
+
+    // 16. Display success message.
+
+    gs.addInfoMessage(
+        'Manual Review approved successfully.'
+    );
+
+    action.setRedirectURL(verified);
+
+})();
+]]></script>
+<show_form_icon_only>false</show_form_icon_only>
+<show_insert>false</show_insert>
+<show_list_icon_only>false</show_list_icon_only>
+<show_multiple_update>false</show_multiple_update>
+<show_query>false</show_query>
+<show_update>true</show_update>
+<sys_class_name>sys_ui_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 09:58:40</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>c5cf1cca7d0d13107f44e2907d73bd21</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_name>Approve Manual Review</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_ui_action_c5cf1cca7d0d13107f44e2907d73bd21</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 15:39:25</sys_updated_on>
+<table>x_snc_smart_urba_0_urban_service_issue</table>
+<ui11_compatible>true</ui11_compatible>
+<ui16_compatible>false</ui16_compatible>
+</sys_ui_action>
+<sys_ui_action action="INSERT_OR_UPDATE">
+<action_name>uscm_reject_iot_resolution</action_name>
+<active>true</active>
+<client>false</client>
+<client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+<comments>Allows authorized USCM supervisors and application administrators to reject unsatisfactory resolutions of IoT-generated complaints. Reopens the complaint, increments the reopen count, records verification details and enables further municipal corrective action without citizen involvement.</comments>
+<condition>(gs.hasRole('x_snc_smart_urba_0.supervisor')||gs.hasRole('x_snc_smart_urba_0.admin'))&amp;&amp;current.source=='iot_sensor'&amp;&amp;!current.citizen.toString()&amp;&amp;current.state==13&amp;&amp;current.verification_status=='pending'</condition>
+<form_action>true</form_action>
+<form_button>true</form_button>
+<form_button_icon/>
+<form_button_v2>false</form_button_v2>
+<form_context_menu>false</form_context_menu>
+<form_link>false</form_link>
+<form_menu_button_v2>false</form_menu_button_v2>
+<form_style/>
+<format_for_configurable_workspace>false</format_for_configurable_workspace>
+<hint/>
+<isolate_script>false</isolate_script>
+<list_action>false</list_action>
+<list_banner_button>false</list_banner_button>
+<list_button>false</list_button>
+<list_button_icon/>
+<list_choice>false</list_choice>
+<list_context_menu>false</list_context_menu>
+<list_link>false</list_link>
+<list_save_with_form_button>false</list_save_with_form_button>
+<list_style/>
+<messages/>
+<name>Reject IoT Resolution</name>
+<onclick/>
+<order>130</order>
+<script><![CDATA[(function executeAction() {
+
+    // 1. Verify authorized role
+    var scope = 'x_snc_smart_urba_0.';
+
+    if (!gs.hasRole(scope + 'supervisor') &&
+        !gs.hasRole(scope + 'admin')) {
+
+        gs.addErrorMessage('Unauthorized action.');
+        action.setRedirectURL(current);
+        return;
+    }
+
+    // 2. Retrieve latest complaint record
+    var issue = new GlideRecord(
+        'x_snc_smart_urba_0_urban_service_issue'
+    );
+
+    if (!issue.get(current.getUniqueValue()) ||
+        !issue.canWrite()) {
+
+        gs.addErrorMessage(
+            'Complaint not found or access denied.'
+        );
+
+        action.setRedirectURL(current);
+        return;
+    }
+
+    action.setRedirectURL(issue);
+
+    // 3. Validate complaint eligibility
+    if (issue.getValue('source') !== 'iot_sensor' ||
+        !gs.nil(issue.getValue('citizen')) ||
+        issue.getValue('state') !== '13' ||
+        issue.getValue('verification_status') !== 'pending') {
+
+        gs.addErrorMessage(
+            'This complaint is not eligible for IoT verification.'
+        );
+
+        return;
+    }
+
+    // 4. Retrieve latest completed Work Order
+    var workOrder = new GlideRecord(
+        'x_snc_smart_urba_0_uscm_work_order'
+    );
+
+    workOrder.addQuery(
+        'u_related_complaint',
+        issue.getUniqueValue()
+    );
+
+    workOrder.addQuery('state', '3');
+
+    workOrder.orderByDesc('u_actual_end');
+    workOrder.orderByDesc('sys_created_on');
+
+    workOrder.setLimit(1);
+    workOrder.query();
+
+    if (!workOrder.next()) {
+
+        gs.addErrorMessage(
+            'No completed Work Order found for this complaint.'
+        );
+
+        return;
+    }
+
+    // 5. Protect previously verified Work Orders
+    if (workOrder.getValue('u_verification_status') !==
+        'pending') {
+
+        gs.addErrorMessage(
+            'The latest completed Work Order is not awaiting verification.'
+        );
+
+        return;
+    }
+
+    // 6. Retrieve existing reopen count
+    var reopenCount = parseInt(
+        issue.getValue('reopen_count'), 10
+    ) || 0;
+
+    // 7. Prepare municipal rejection details
+    var now = new GlideDateTime();
+
+    var verificationNotes =
+        'IoT resolution rejected by ' +
+        gs.getUserDisplayName() +
+        '. Further municipal corrective action is required.';
+
+    issue.setValue('verification_status', 'rejected');
+    issue.setValue('verified_at', now.getValue());
+    issue.setValue('state', '14');
+    issue.setValue('active', true);
+    issue.setValue('reopen_count', reopenCount + 1);
+
+    issue.setValue('closed_at', '');
+    issue.setValue('closed_by', '');
+
+    issue.work_notes = verificationNotes;
+
+    // 8. Save reopened complaint
+    if (!issue.update()) {
+
+        gs.addErrorMessage(
+            'Unable to reopen the IoT complaint.'
+        );
+
+        return;
+    }
+
+    // 9. Mark latest completed Work Order as Failed
+    workOrder.setValue(
+        'u_verification_status',
+        'failed'
+    );
+
+    workOrder.setValue(
+        'u_verification_notes',
+        verificationNotes
+    );
+
+    if (!workOrder.update()) {
+
+        gs.error(
+            'USCM P5: IoT rejection synchronization failed.' +
+            ' Complaint: ' + issue.getValue('number') +
+            ' Work Order: ' + workOrder.getValue('number')
+        );
+
+        gs.addErrorMessage(
+            'Complaint reopened, but Work Order verification ' +
+            'could not be updated. Administrative review is required.'
+        );
+
+        return;
+    }
+
+    // 10. Record successful rejection
+    gs.info(
+        'USCM P5: IoT resolution rejected.' +
+        ' Complaint: ' + issue.getValue('number') +
+        ' Work Order: ' + workOrder.getValue('number') +
+        ' Reviewer: ' + gs.getUserID()
+    );
+
+    gs.addInfoMessage(
+        'IoT resolution rejected successfully. ' +
+        'Complaint reopened and Work Order verification failed.'
+    );
+
+    action.setRedirectURL(issue);
+
+})();]]></script>
+<show_form_icon_only>false</show_form_icon_only>
+<show_insert>false</show_insert>
+<show_list_icon_only>false</show_list_icon_only>
+<show_multiple_update>false</show_multiple_update>
+<show_query>false</show_query>
+<show_update>true</show_update>
+<sys_class_name>sys_ui_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 10:00:27</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>d0dafba4344113107f44a44c1268c369</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_name>Reject IoT Resolution</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_ui_action_d0dafba4344113107f44a44c1268c369</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 10:45:37</sys_updated_on>
+<table>x_snc_smart_urba_0_urban_service_issue</table>
+<ui11_compatible>true</ui11_compatible>
+<ui16_compatible>false</ui16_compatible>
+</sys_ui_action>
+<sys_ui_action action="INSERT_OR_UPDATE">
+<action_name>uscm_accept_iot_resolution</action_name>
+<active>true</active>
+<client>false</client>
+<client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+<comments>Allows authorized USCM supervisors and application administrators to verify and accept the resolution of IoT-generated complaints without citizen involvement. Records verification details and transitions the complaint to Closed after successful municipal verification.</comments>
+<condition>(gs.hasRole('x_snc_smart_urba_0.supervisor')||gs.hasRole('x_snc_smart_urba_0.admin'))&amp;&amp;current.source=='iot_sensor'&amp;&amp;!current.citizen.toString()&amp;&amp;current.state==13&amp;&amp;current.verification_status=='pending'</condition>
+<form_action>true</form_action>
+<form_button>true</form_button>
+<form_button_icon/>
+<form_button_v2>false</form_button_v2>
+<form_context_menu>false</form_context_menu>
+<form_link>false</form_link>
+<form_menu_button_v2>false</form_menu_button_v2>
+<form_style/>
+<format_for_configurable_workspace>false</format_for_configurable_workspace>
+<hint/>
+<isolate_script>false</isolate_script>
+<list_action>false</list_action>
+<list_banner_button>false</list_banner_button>
+<list_button>false</list_button>
+<list_button_icon/>
+<list_choice>false</list_choice>
+<list_context_menu>false</list_context_menu>
+<list_link>false</list_link>
+<list_save_with_form_button>false</list_save_with_form_button>
+<list_style/>
+<messages/>
+<name>Accept IoT Resolution</name>
+<onclick/>
+<order>120</order>
+<script><![CDATA[(function executeAction() {
+
+    // 1. Verify authorized role
+    var scope = 'x_snc_smart_urba_0.';
+
+    if (!gs.hasRole(scope + 'supervisor') &&
+        !gs.hasRole(scope + 'admin')) {
+
+        gs.addErrorMessage('Unauthorized action.');
+        action.setRedirectURL(current);
+        return;
+    }
+
+    // 2. Retrieve latest complaint record
+    var issue = new GlideRecord(
+        'x_snc_smart_urba_0_urban_service_issue'
+    );
+
+    if (!issue.get(current.getUniqueValue()) ||
+        !issue.canWrite()) {
+
+        gs.addErrorMessage(
+            'Complaint not found or access denied.'
+        );
+
+        action.setRedirectURL(current);
+        return;
+    }
+
+    action.setRedirectURL(issue);
+
+    // 3. Validate complaint eligibility
+    if (issue.getValue('source') !== 'iot_sensor' ||
+        !gs.nil(issue.getValue('citizen')) ||
+        issue.getValue('state') !== '13' ||
+        issue.getValue('verification_status') !== 'pending') {
+
+        gs.addErrorMessage(
+            'This complaint is not eligible for IoT verification.'
+        );
+
+        return;
+    }
+
+    // 4. Require recorded resolution details
+    if (gs.nil(issue.getValue('resolution_notes')) ||
+        gs.nil(issue.getValue('resolved_at'))) {
+
+        gs.addErrorMessage(
+            'Resolution notes and Resolved At are required.'
+        );
+
+        return;
+    }
+
+    // 5. Retrieve latest completed Work Order
+    var workOrder = new GlideRecord(
+        'x_snc_smart_urba_0_uscm_work_order'
+    );
+
+    workOrder.addQuery(
+        'u_related_complaint',
+        issue.getUniqueValue()
+    );
+
+    workOrder.addQuery('state', '3');
+
+    workOrder.orderByDesc('u_actual_end');
+    workOrder.orderByDesc('sys_created_on');
+
+    workOrder.setLimit(1);
+    workOrder.query();
+
+    if (!workOrder.next()) {
+
+        gs.addErrorMessage(
+            'No completed Work Order found for this complaint.'
+        );
+
+        return;
+    }
+
+    // 6. Protect previously verified Work Orders
+    if (workOrder.getValue('u_verification_status') !==
+        'pending') {
+
+        gs.addErrorMessage(
+            'The latest completed Work Order is not awaiting verification.'
+        );
+
+        return;
+    }
+
+    // 7. Prepare municipal verification details
+    var now = new GlideDateTime();
+
+    var verificationNotes =
+        'IoT resolution accepted by ' +
+        gs.getUserDisplayName() +
+        ' following municipal verification.';
+
+    issue.setValue('verification_status', 'accepted');
+    issue.setValue('verified_at', now.getValue());
+    issue.setValue('state', '3');
+    issue.setValue('active', false);
+    issue.setValue('closed_at', now.getValue());
+    issue.setValue('closed_by', gs.getUserID());
+
+    issue.work_notes = verificationNotes;
+
+    // 8. Save complaint
+    if (!issue.update()) {
+
+        gs.addErrorMessage(
+            'Unable to close the IoT complaint.'
+        );
+
+        return;
+    }
+
+    // 9. Mark latest completed Work Order as Passed
+    workOrder.setValue(
+        'u_verification_status',
+        'passed'
+    );
+
+    workOrder.setValue(
+        'u_verification_notes',
+        verificationNotes
+    );
+
+    if (!workOrder.update()) {
+
+        gs.error(
+            'USCM P5: IoT acceptance synchronization failed.' +
+            ' Complaint: ' + issue.getValue('number') +
+            ' Work Order: ' + workOrder.getValue('number')
+        );
+
+        gs.addErrorMessage(
+            'Complaint closed, but Work Order verification ' +
+            'could not be updated. Administrative review is required.'
+        );
+
+        return;
+    }
+
+    // 10. Record successful verification
+    gs.info(
+        'USCM P5: IoT resolution accepted.' +
+        ' Complaint: ' + issue.getValue('number') +
+        ' Work Order: ' + workOrder.getValue('number') +
+        ' Reviewer: ' + gs.getUserID()
+    );
+
+    gs.addInfoMessage(
+        'IoT resolution accepted successfully. ' +
+        'Complaint closed and Work Order verification passed.'
+    );
+
+    action.setRedirectURL(issue);
+
+})();]]></script>
+<show_form_icon_only>false</show_form_icon_only>
+<show_insert>false</show_insert>
+<show_list_icon_only>false</show_list_icon_only>
+<show_multiple_update>false</show_multiple_update>
+<show_query>false</show_query>
+<show_update>true</show_update>
+<sys_class_name>sys_ui_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 09:58:25</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>906a7764344113107f44a44c1268c32d</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_name>Accept IoT Resolution</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_ui_action_906a7764344113107f44a44c1268c32d</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 10:45:12</sys_updated_on>
+<table>x_snc_smart_urba_0_urban_service_issue</table>
+<ui11_compatible>true</ui11_compatible>
+<ui16_compatible>false</ui16_compatible>
+</sys_ui_action>
+<sys_ui_action action="INSERT_OR_UPDATE">
+<action_name>uscm_reject_resolution</action_name>
+<active>true</active>
+<client>false</client>
+<client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+<comments>Allows citizens to reject the resolution of their own complaints, records the verification timestamp, increments the reopen count, and transitions the complaint to Reopened.</comments>
+<condition> gs.hasRole('x_snc_smart_urba_0.user') &amp;&amp; current.getValue('citizen') == gs.getUserID() &amp;&amp; current.getValue('state') == '13' &amp;&amp; current.getValue('verification_status') == 'pending'</condition>
+<form_action>true</form_action>
+<form_button>true</form_button>
+<form_button_icon/>
+<form_button_v2>false</form_button_v2>
+<form_context_menu>false</form_context_menu>
+<form_link>false</form_link>
+<form_menu_button_v2>false</form_menu_button_v2>
+<form_style/>
+<format_for_configurable_workspace>false</format_for_configurable_workspace>
+<hint/>
+<isolate_script>false</isolate_script>
+<list_action>false</list_action>
+<list_banner_button>false</list_banner_button>
+<list_button>false</list_button>
+<list_button_icon/>
+<list_choice>false</list_choice>
+<list_context_menu>false</list_context_menu>
+<list_link>false</list_link>
+<list_save_with_form_button>false</list_save_with_form_button>
+<list_style/>
+<messages/>
+<name>Reject Resolution</name>
+<onclick/>
+<order>110</order>
+<script><![CDATA[
+(function executeAction() {
+
+    var service = new USCMCitizenVerification();
+
+    var result = service.verify(
+        current.getUniqueValue(),
+        'reject',
+        current.getValue('citizen_feedback') || ''
+    );
+
+    if (result.success) {
+        gs.addInfoMessage(result.message);
+    } else {
+        gs.addErrorMessage(result.message);
+    }
+
+    action.setRedirectURL(current);
+
+})();
+]]></script>
+<show_form_icon_only>false</show_form_icon_only>
+<show_insert>false</show_insert>
+<show_list_icon_only>false</show_list_icon_only>
+<show_multiple_update>false</show_multiple_update>
+<show_query>false</show_query>
+<show_update>true</show_update>
+<sys_class_name>sys_ui_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:17:50</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>a7964033d9b813107f44efbf13f04521</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>Reject Resolution</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_ui_action_a7964033d9b813107f44efbf13f04521</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 15:27:12</sys_updated_on>
+<table>x_snc_smart_urba_0_urban_service_issue</table>
+<ui11_compatible>true</ui11_compatible>
+<ui16_compatible>false</ui16_compatible>
+</sys_ui_action>
+<sys_ui_action action="INSERT_OR_UPDATE">
+<action_name>uscm_accept_resolution</action_name>
+<active>true</active>
+<client>false</client>
+<client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+<comments>Allows an authenticated citizen to accept the resolution of their own complaint when it is awaiting verification, records the verification timestamp, and transitions the complaint to Closed.</comments>
+<condition> gs.hasRole('x_snc_smart_urba_0.user') &amp;&amp; current.getValue('citizen') == gs.getUserID() &amp;&amp; current.getValue('state') == '13' &amp;&amp; current.getValue('verification_status') == 'pending'</condition>
+<form_action>true</form_action>
+<form_button>true</form_button>
+<form_button_icon/>
+<form_button_v2>false</form_button_v2>
+<form_context_menu>false</form_context_menu>
+<form_link>false</form_link>
+<form_menu_button_v2>false</form_menu_button_v2>
+<form_style/>
+<format_for_configurable_workspace>false</format_for_configurable_workspace>
+<hint/>
+<isolate_script>false</isolate_script>
+<list_action>false</list_action>
+<list_banner_button>false</list_banner_button>
+<list_button>false</list_button>
+<list_button_icon/>
+<list_choice>false</list_choice>
+<list_context_menu>false</list_context_menu>
+<list_link>false</list_link>
+<list_save_with_form_button>false</list_save_with_form_button>
+<list_style/>
+<messages/>
+<name>Accept Resolution</name>
+<onclick/>
+<order>100</order>
+<script><![CDATA[
+(function executeAction() {
+
+    var service = new USCMCitizenVerification();
+
+    var result = service.verify(
+        current.getUniqueValue(),
+        'accept',
+        current.getValue('citizen_feedback') || ''
+    );
+
+    if (result.success) {
+        gs.addInfoMessage(result.message);
+    } else {
+        gs.addErrorMessage(result.message);
+    }
+
+    action.setRedirectURL(current);
+
+})();
+]]></script>
+<show_form_icon_only>false</show_form_icon_only>
+<show_insert>false</show_insert>
+<show_list_icon_only>false</show_list_icon_only>
+<show_multiple_update>false</show_multiple_update>
+<show_query>false</show_query>
+<show_update>true</show_update>
+<sys_class_name>sys_ui_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:13:17</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>e8758c3bd97813107f44efbf13f04559</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>Accept Resolution</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_ui_action_e8758c3bd97813107f44efbf13f04559</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 15:26:36</sys_updated_on>
+<table>x_snc_smart_urba_0_urban_service_issue</table>
+<ui11_compatible>true</ui11_compatible>
+<ui16_compatible>false</ui16_compatible>
+</sys_ui_action>
+</unload>
