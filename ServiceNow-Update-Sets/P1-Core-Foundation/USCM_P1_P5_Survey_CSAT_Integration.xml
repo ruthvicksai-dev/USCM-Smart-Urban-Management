@@ -1,0 +1,819 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-12-12 16:00:41">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<application_name>Smart Urban Corporation Management</application_name>
+<application_scope>x_snc_smart_urba_0</application_scope>
+<application_version>1.0.0</application_version>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description>Native citizen satisfaction survey integration, automated survey generation, complaint linkage, access control, notifications and CSAT reporting support.</description>
+<inserted/>
+<name>USCM_P1_P5_Survey_CSAT_Integration</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>81d14dde210913107f4435af177f1f38</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>a427843afc0953107f4408bfc0cf3d42</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_type_05340d56214913107f4435af177f1f6a</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="asmt_metric_type"&gt;&lt;asmt_metric_type action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;allow_public&gt;false&lt;/allow_public&gt;&lt;allow_retake&gt;false&lt;/allow_retake&gt;&lt;anonymize&gt;false&lt;/anonymize&gt;&lt;business_rule/&gt;&lt;chat_survey&gt;false&lt;/chat_survey&gt;&lt;condition table="asmt_metric_type"&gt;sys_id=05340d56214913107f4435af177f1f6a^EQ&lt;item endquery="false" field="sys_id" goto="false" newquery="false" operator="=" or="false" value="05340d56214913107f4435af177f1f6a"/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/condition&gt;&lt;default_filter/&gt;&lt;delete_business_rule/&gt;&lt;description&gt;Measures citizen satisfaction with municipal complaint resolution, service quality, resolution time and communication to support continuous service improvement across Water, Roads and Power departments.&lt;/description&gt;&lt;disable_ui_action/&gt;&lt;display_all_filters&gt;false&lt;/display_all_filters&gt;&lt;display_field&gt;name&lt;/display_field&gt;&lt;duration&gt;1970-01-08 00:00:00&lt;/duration&gt;&lt;enable_ui_action/&gt;&lt;end_note/&gt;&lt;enforce_condition&gt;false&lt;/enforce_condition&gt;&lt;evaluation_method&gt;survey&lt;/evaluation_method&gt;&lt;filter_condition/&gt;&lt;filter_table/&gt;&lt;introduction&gt;&lt;![CDATA[&lt;p&gt;&lt;strong&gt;Your Feedback Matters&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Help us improve our municipal services by sharing your experience with the complaint resolution process.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Rating Guide&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;1 – Very Dissatisfied&lt;br /&gt;2 – Dissatisfied&lt;br /&gt;3 – Neutral&lt;br /&gt;4 – Satisfied&lt;br /&gt;5 – Very Satisfied&lt;/p&gt;
+&lt;p&gt;Participation is completely voluntary and will not affect your complaint status or access to future municipal services.&lt;/p&gt;
+&lt;p&gt;Please avoid including sensitive personal information in your feedback.&lt;/p&gt;]]&gt;&lt;/introduction&gt;&lt;job/&gt;&lt;live_feed&gt;false&lt;/live_feed&gt;&lt;name&gt;USCM Citizen Satisfaction Survey&lt;/name&gt;&lt;not_show_intro_note&gt;true&lt;/not_show_intro_note&gt;&lt;notify_if_overdue&gt;false&lt;/notify_if_overdue&gt;&lt;notify_user&gt;true&lt;/notify_user&gt;&lt;one_click_survey&gt;false&lt;/one_click_survey&gt;&lt;overdue_notify_user/&gt;&lt;portal_pagination&gt;none&lt;/portal_pagination&gt;&lt;publish_state&gt;published&lt;/publish_state&gt;&lt;roles&gt;survey_admin,survey_reader,x_snc_smart_urba_0.supervisor&lt;/roles&gt;&lt;sample_metric/&gt;&lt;scale_factor&gt;10&lt;/scale_factor&gt;&lt;schedule_period&gt;0&lt;/schedule_period&gt;&lt;schedule_type&gt;on_demand&lt;/schedule_type&gt;&lt;scoring_type&gt;percent&lt;/scoring_type&gt;&lt;signature/&gt;&lt;source_table&gt;x_snc_smart_urba_0_urban_service_issue&lt;/source_table&gt;&lt;survey_owners&gt;6816f79cc0a8016401c5a33be04be441&lt;/survey_owners&gt;&lt;sys_class_name&gt;asmt_metric_type&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-11 07:10:33&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;05340d56214913107f4435af177f1f6a&lt;/sys_id&gt;&lt;sys_mod_count&gt;7&lt;/sys_mod_count&gt;&lt;sys_name&gt;USCM Citizen Satisfaction Survey&lt;/sys_name&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;asmt_metric_type_05340d56214913107f4435af177f1f6a&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-11 15:44:00&lt;/sys_updated_on&gt;&lt;table&gt;asmt_metric_type&lt;/table&gt;&lt;url&gt;/sp?id=uscm_my_complaints&lt;/url&gt;&lt;user_field/&gt;&lt;user_field_business_rule/&gt;&lt;/asmt_metric_type&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=05340d56214913107f4435af177f1f6a"/&gt;&lt;/record_update&gt;</payload>
+<payload_hash>360492519</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>e827843afc0953107f4408bfc0cf3d42</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a265c68af70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table>asmt_metric_type</table>
+<target_name>USCM Citizen Satisfaction Survey</target_name>
+<type>Assessment Metric Type</type>
+<update_domain>global</update_domain>
+<update_guid>9ab97e9a64895310cb79a981e63f28f6</update_guid>
+<update_guid_history>9ab97e9a64895310cb79a981e63f28f6:360492519,6066151e66c91310bf6146aee17cee1f:1623381396,586b89d26a891310dfffcf8ac2d4d1e4:2123570269,cb87cdda854913109b44c185ed6204d4:1243393168,cd344d56b34913109481c45baf5ce50b:-651095733,0d340d5666491310264c698870623271:2949410,81340d56184913103d95c1ddace3026f:-651095733</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_51344d56214913107f4435af177f1f21</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>1</display><metric display_value="Overall Satisfaction">dd344d56214913107f4435af177f1f15</metric><normalization_input>0</normalization_input><order>0</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:10:34</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>51344d56214913107f4435af177f1f21</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_51344d56214913107f4435af177f1f21</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:10:34</sys_updated_on><unselected_image/><value>1</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=51344d56214913107f4435af177f1f21"/></record_update>]]></payload>
+<payload_hash>-58450139</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>ec27843afc0953107f4408bfc0cf3d42</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f07c380000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>1</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>19344d5658491310d486f2652c694a30</update_guid>
+<update_guid_history>19344d5658491310d486f2652c694a30:-58450139</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_95344d56214913107f4435af177f1f32</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>2</display><metric display_value="Overall Satisfaction">dd344d56214913107f4435af177f1f15</metric><normalization_input>0</normalization_input><order>1</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:10:34</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>95344d56214913107f4435af177f1f32</sys_id><sys_mod_count>0</sys_mod_count><sys_name>2</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_95344d56214913107f4435af177f1f32</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:10:34</sys_updated_on><unselected_image/><value>2</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=95344d56214913107f4435af177f1f32"/></record_update>]]></payload>
+<payload_hash>988246535</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>e027843afc0953107f4408bfc0cf3d43</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f07c570000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>2</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>91344d56764913109f1b6e2efcb12034</update_guid>
+<update_guid_history>91344d56764913109f1b6e2efcb12034:988246535</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_dd344d56214913107f4435af177f1f35</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>3</display><metric display_value="Overall Satisfaction">dd344d56214913107f4435af177f1f15</metric><normalization_input>0</normalization_input><order>2</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:10:34</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>dd344d56214913107f4435af177f1f35</sys_id><sys_mod_count>0</sys_mod_count><sys_name>3</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_dd344d56214913107f4435af177f1f35</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:10:34</sys_updated_on><unselected_image/><value>3</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=dd344d56214913107f4435af177f1f35"/></record_update>]]></payload>
+<payload_hash>2034943209</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>e427843afc0953107f4408bfc0cf3d43</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f07c790000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>3</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>d9344d56df491310ca19408978745237</update_guid>
+<update_guid_history>d9344d56df491310ca19408978745237:2034943209</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_19344d56214913107f4435af177f1f39</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>4</display><metric display_value="Overall Satisfaction">dd344d56214913107f4435af177f1f15</metric><normalization_input>0</normalization_input><order>3</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:10:34</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>19344d56214913107f4435af177f1f39</sys_id><sys_mod_count>0</sys_mod_count><sys_name>4</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_19344d56214913107f4435af177f1f39</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:10:34</sys_updated_on><unselected_image/><value>4</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=19344d56214913107f4435af177f1f39"/></record_update>]]></payload>
+<payload_hash>-1213327413</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>e827843afc0953107f4408bfc0cf3d43</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f07c9a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>4</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>15344d562a491310073cb5504665d63b</update_guid>
+<update_guid_history>15344d562a491310073cb5504665d63b:-1213327413</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_51344d56214913107f4435af177f1f3d</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>5</display><metric display_value="Overall Satisfaction">dd344d56214913107f4435af177f1f15</metric><normalization_input>0</normalization_input><order>4</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:10:34</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>51344d56214913107f4435af177f1f3d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>5</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_51344d56214913107f4435af177f1f3d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:10:34</sys_updated_on><unselected_image/><value>5</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=51344d56214913107f4435af177f1f3d"/></record_update>]]></payload>
+<payload_hash>-166630739</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2c27843afc0953107f4408bfc0cf3dcc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f07cb70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>5</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>5d344d569c49131049d0d989efb2a43e</update_guid>
+<update_guid_history>5d344d569c49131049d0d989efb2a43e:-166630739</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_9db4c996214913107f4435af177f1fbb</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>1</display><metric display_value="Resolution Time Satisfaction">5db4c996214913107f4435af177f1fb5</metric><normalization_input>0</normalization_input><order>0</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:12:45</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>9db4c996214913107f4435af177f1fbb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_9db4c996214913107f4435af177f1fbb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:12:45</sys_updated_on><unselected_image/><value>1</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=9db4c996214913107f4435af177f1fbb"/></record_update>]]></payload>
+<payload_hash>1135699240</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2027843afc0953107f4408bfc0cf3dcd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f27cd10000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>1</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>19b4c996864913106b15fa7ee9905abd</update_guid>
+<update_guid_history>19b4c996864913106b15fa7ee9905abd:1135699240</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_9db4c996214913107f4435af177f1fbe</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>2</display><metric display_value="Resolution Time Satisfaction">5db4c996214913107f4435af177f1fb5</metric><normalization_input>0</normalization_input><order>1</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:12:45</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>9db4c996214913107f4435af177f1fbe</sys_id><sys_mod_count>0</sys_mod_count><sys_name>2</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_9db4c996214913107f4435af177f1fbe</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:12:45</sys_updated_on><unselected_image/><value>2</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=9db4c996214913107f4435af177f1fbe"/></record_update>]]></payload>
+<payload_hash>1050224394</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2427843afc0953107f4408bfc0cf3dcd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f27d170000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>2</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>d5b4c996504913103f707414bec63bc0</update_guid>
+<update_guid_history>d5b4c996504913103f707414bec63bc0:1050224394</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_dd344d56214913107f4435af177f1f15</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="asmt_metric"&gt;&lt;asmt_metric action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_info_label&gt;Additional Information&lt;/add_info_label&gt;&lt;allow_add_info&gt;false&lt;/allow_add_info&gt;&lt;allow_not_applicable&gt;false&lt;/allow_not_applicable&gt;&lt;auto_gen&gt;false&lt;/auto_gen&gt;&lt;category display_value="Municipal Service Satisfaction"&gt;41344d56214913107f4435af177f1f0e&lt;/category&gt;&lt;cond_question&gt;always&lt;/cond_question&gt;&lt;condition/&gt;&lt;context/&gt;&lt;correct_answer/&gt;&lt;correct_answer_checkbox/&gt;&lt;correct_answer_choice/&gt;&lt;correct_answer_template/&gt;&lt;correct_answer_yesno/&gt;&lt;custom_metric/&gt;&lt;datatype&gt;numericscale&lt;/datatype&gt;&lt;default_value_field/&gt;&lt;depends_on/&gt;&lt;description/&gt;&lt;details&gt;&lt;![CDATA[&lt;p&gt;Please rate your overall satisfaction with the resolution of your municipal service complaint.&lt;/p&gt;]]&gt;&lt;/details&gt;&lt;displayed_when/&gt;&lt;displayed_when_checkbox/&gt;&lt;displayed_when_template/&gt;&lt;displayed_when_yesno/&gt;&lt;duration/&gt;&lt;field_validation/&gt;&lt;hide_label&gt;false&lt;/hide_label&gt;&lt;mandatory&gt;true&lt;/mandatory&gt;&lt;max&gt;5&lt;/max&gt;&lt;max_weight/&gt;&lt;maximum_normalization_input&gt;false&lt;/maximum_normalization_input&gt;&lt;method&gt;assessment&lt;/method&gt;&lt;metric_type display_value="USCM Citizen Satisfaction Survey"&gt;05340d56214913107f4435af177f1f6a&lt;/metric_type&gt;&lt;min&gt;1&lt;/min&gt;&lt;name&gt;Overall Satisfaction&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;plugin/&gt;&lt;question&gt;How satisfied are you with the overall resolution of your complaint?&lt;/question&gt;&lt;randomize_answers&gt;false&lt;/randomize_answers&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;reference_table/&gt;&lt;scale&gt;high&lt;/scale&gt;&lt;scored&gt;false&lt;/scored&gt;&lt;script&gt;&lt;![CDATA[// The following variables are available:  // - primary: contains the sys_id of the assessable object to be evaluated  // - string_result: the script sets the display string value for this metric to this variable  // - actual_result: the script sets the actual value for this metric to this variable  // - scaled_result: the script sets the scaled value (used in calculations) for this metric to this variable  //  // For example: // var gr = new GlideRecord('cmdb_ci'); // gr.addQuery('manufacturer', primary); // gr.query(); // actual_result = gr.getRowCount(); // string_result = actual_result + ''; // if (actual_result &amp;gt; 100) scaled_result = 5; // else scaled_result = 1;]]&gt;&lt;/script&gt;&lt;source_field/&gt;&lt;string_option&gt;wide&lt;/string_option&gt;&lt;sys_class_name&gt;asmt_metric&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-11 07:10:34&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;dd344d56214913107f4435af177f1f15&lt;/sys_id&gt;&lt;sys_mod_count&gt;12&lt;/sys_mod_count&gt;&lt;sys_name&gt;Overall Satisfaction&lt;/sys_name&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;asmt_metric_dd344d56214913107f4435af177f1f15&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-11 07:41:54&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;value_parameters/&gt;&lt;weight&gt;10&lt;/weight&gt;&lt;/asmt_metric&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=dd344d56214913107f4435af177f1f15"/&gt;&lt;/record_update&gt;</payload>
+<payload_hash>2115321033</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2827843afc0953107f4408bfc0cf3dcd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2640d2c630000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>Overall Satisfaction</target_name>
+<type>Assessment Metric</type>
+<update_domain>global</update_domain>
+<update_guid>186b89d29e8913104fabef7af6db45cb</update_guid>
+<update_guid_history>186b89d29e8913104fabef7af6db45cb:2115321033,74560d5a284913104856e06919213517:2115321033,99b48996ce491310d1724a84144adb09:-261145769,11344d56e04913100926a20ed5a21f47:1205028176,d1344d56a949131006e847778634541f:2131261773</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_5db4c996214913107f4435af177f1fc1</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>3</display><metric display_value="Resolution Time Satisfaction">5db4c996214913107f4435af177f1fb5</metric><normalization_input>0</normalization_input><order>2</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:12:45</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>5db4c996214913107f4435af177f1fc1</sys_id><sys_mod_count>0</sys_mod_count><sys_name>3</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_5db4c996214913107f4435af177f1fc1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:12:45</sys_updated_on><unselected_image/><value>3</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=5db4c996214913107f4435af177f1fc1"/></record_update>]]></payload>
+<payload_hash>964749548</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2c27843afc0953107f4408bfc0cf3dcd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f27d3e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>3</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>95b4c9961949131091a541a033fdf6c3</update_guid>
+<update_guid_history>95b4c9961949131091a541a033fdf6c3:964749548</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_1db4c996214913107f4435af177f1fc4</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>4</display><metric display_value="Resolution Time Satisfaction">5db4c996214913107f4435af177f1fb5</metric><normalization_input>0</normalization_input><order>3</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:12:45</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>1db4c996214913107f4435af177f1fc4</sys_id><sys_mod_count>0</sys_mod_count><sys_name>4</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_1db4c996214913107f4435af177f1fc4</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:12:45</sys_updated_on><unselected_image/><value>4</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=1db4c996214913107f4435af177f1fc4"/></record_update>]]></payload>
+<payload_hash>879274702</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2027843afc0953107f4408bfc0cf3dce</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f27d670000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>4</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>55b4c996334913100b902c9eb2035ec6</update_guid>
+<update_guid_history>55b4c996334913100b902c9eb2035ec6:879274702</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_d9b4c996214913107f4435af177f1fc7</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>5</display><metric display_value="Resolution Time Satisfaction">5db4c996214913107f4435af177f1fb5</metric><normalization_input>0</normalization_input><order>4</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:12:45</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d9b4c996214913107f4435af177f1fc7</sys_id><sys_mod_count>0</sys_mod_count><sys_name>5</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_d9b4c996214913107f4435af177f1fc7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:12:45</sys_updated_on><unselected_image/><value>5</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=d9b4c996214913107f4435af177f1fc7"/></record_update>]]></payload>
+<payload_hash>793799856</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2427843afc0953107f4408bfc0cf3dce</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f27d870000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>5</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>15b4c996334913102069365044011bc9</update_guid>
+<update_guid_history>15b4c996334913102069365044011bc9:793799856</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_5db4c996214913107f4435af177f1fb5</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="asmt_metric"&gt;&lt;asmt_metric action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_info_label&gt;Additional Information&lt;/add_info_label&gt;&lt;allow_add_info&gt;false&lt;/allow_add_info&gt;&lt;allow_not_applicable&gt;false&lt;/allow_not_applicable&gt;&lt;auto_gen&gt;false&lt;/auto_gen&gt;&lt;category display_value="Municipal Service Satisfaction"&gt;41344d56214913107f4435af177f1f0e&lt;/category&gt;&lt;cond_question&gt;always&lt;/cond_question&gt;&lt;condition/&gt;&lt;context/&gt;&lt;correct_answer/&gt;&lt;correct_answer_checkbox/&gt;&lt;correct_answer_choice/&gt;&lt;correct_answer_template/&gt;&lt;correct_answer_yesno/&gt;&lt;custom_metric/&gt;&lt;datatype&gt;numericscale&lt;/datatype&gt;&lt;default_value_field/&gt;&lt;depends_on/&gt;&lt;description/&gt;&lt;details&gt;&lt;![CDATA[&lt;p&gt;Please rate your satisfaction with the time taken by the municipal department to resolve your complaint.&lt;/p&gt;]]&gt;&lt;/details&gt;&lt;displayed_when/&gt;&lt;displayed_when_checkbox/&gt;&lt;displayed_when_template/&gt;&lt;displayed_when_yesno/&gt;&lt;duration/&gt;&lt;field_validation/&gt;&lt;hide_label&gt;false&lt;/hide_label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max&gt;5&lt;/max&gt;&lt;max_weight/&gt;&lt;maximum_normalization_input&gt;false&lt;/maximum_normalization_input&gt;&lt;method&gt;assessment&lt;/method&gt;&lt;metric_type display_value="USCM Citizen Satisfaction Survey"&gt;05340d56214913107f4435af177f1f6a&lt;/metric_type&gt;&lt;min&gt;1&lt;/min&gt;&lt;name&gt;Resolution Time Satisfaction&lt;/name&gt;&lt;order&gt;200&lt;/order&gt;&lt;plugin/&gt;&lt;question&gt;How satisfied are you with the time taken to resolve your complaint?&lt;/question&gt;&lt;randomize_answers&gt;false&lt;/randomize_answers&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;reference_table/&gt;&lt;scale&gt;high&lt;/scale&gt;&lt;scored&gt;false&lt;/scored&gt;&lt;script&gt;&lt;![CDATA[// The following variables are available:  // - primary: contains the sys_id of the assessable object to be evaluated  // - string_result: the script sets the display string value for this metric to this variable  // - actual_result: the script sets the actual value for this metric to this variable  // - scaled_result: the script sets the scaled value (used in calculations) for this metric to this variable  //  // For example: // var gr = new GlideRecord('cmdb_ci'); // gr.addQuery('manufacturer', primary); // gr.query(); // actual_result = gr.getRowCount(); // string_result = actual_result + ''; // if (actual_result &amp;gt; 100) scaled_result = 5; // else scaled_result = 1;]]&gt;&lt;/script&gt;&lt;source_field/&gt;&lt;string_option&gt;wide&lt;/string_option&gt;&lt;sys_class_name&gt;asmt_metric&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-11 07:12:45&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;5db4c996214913107f4435af177f1fb5&lt;/sys_id&gt;&lt;sys_mod_count&gt;10&lt;/sys_mod_count&gt;&lt;sys_name&gt;Resolution Time Satisfaction&lt;/sys_name&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;asmt_metric_5db4c996214913107f4435af177f1fb5&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-11 07:41:54&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;value_parameters/&gt;&lt;weight&gt;10&lt;/weight&gt;&lt;/asmt_metric&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=5db4c996214913107f4435af177f1fb5"/&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1662664692</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2827843afc0953107f4408bfc0cf3dce</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2640d2cae0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>Resolution Time Satisfaction</target_name>
+<type>Assessment Metric</type>
+<update_domain>global</update_domain>
+<update_guid>946b89d293891310c2f2910a355737d1</update_guid>
+<update_guid_history>946b89d293891310c2f2910a355737d1:1662664692,f8560d5af7491310105a90f0a64fcc1d:1662664692,95b4c996104913108d1cfaa3975b4ae8:410814649,95b4c9969049131002fc58a9f6d8f4ba:-618009576</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_38560d5a214913107f4435af177f1f22</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="asmt_metric"&gt;&lt;asmt_metric action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_info_label&gt;Additional Information&lt;/add_info_label&gt;&lt;allow_add_info&gt;false&lt;/allow_add_info&gt;&lt;allow_not_applicable&gt;false&lt;/allow_not_applicable&gt;&lt;auto_gen&gt;false&lt;/auto_gen&gt;&lt;category display_value="Municipal Service Satisfaction"&gt;41344d56214913107f4435af177f1f0e&lt;/category&gt;&lt;cond_question&gt;always&lt;/cond_question&gt;&lt;condition/&gt;&lt;context/&gt;&lt;correct_answer/&gt;&lt;correct_answer_checkbox/&gt;&lt;correct_answer_choice/&gt;&lt;correct_answer_template/&gt;&lt;correct_answer_yesno/&gt;&lt;custom_metric/&gt;&lt;datatype&gt;numericscale&lt;/datatype&gt;&lt;default_value_field/&gt;&lt;depends_on/&gt;&lt;description/&gt;&lt;details&gt;&lt;![CDATA[&lt;p&gt;Please rate your satisfaction with the quality and effectiveness of the repair or municipal service provided.&lt;/p&gt;]]&gt;&lt;/details&gt;&lt;displayed_when/&gt;&lt;displayed_when_checkbox/&gt;&lt;displayed_when_template/&gt;&lt;displayed_when_yesno/&gt;&lt;duration/&gt;&lt;field_validation/&gt;&lt;hide_label&gt;false&lt;/hide_label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max&gt;5&lt;/max&gt;&lt;max_weight/&gt;&lt;maximum_normalization_input&gt;false&lt;/maximum_normalization_input&gt;&lt;method&gt;assessment&lt;/method&gt;&lt;metric_type display_value="USCM Citizen Satisfaction Survey"&gt;05340d56214913107f4435af177f1f6a&lt;/metric_type&gt;&lt;min&gt;1&lt;/min&gt;&lt;name&gt;Quality of Work Satisfaction&lt;/name&gt;&lt;order&gt;300&lt;/order&gt;&lt;plugin/&gt;&lt;question&gt;How satisfied are you with the quality of work performed to resolve your complaint?&lt;/question&gt;&lt;randomize_answers&gt;false&lt;/randomize_answers&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;reference_table/&gt;&lt;scale&gt;high&lt;/scale&gt;&lt;scored&gt;false&lt;/scored&gt;&lt;script&gt;&lt;![CDATA[// The following variables are available:  // - primary: contains the sys_id of the assessable object to be evaluated  // - string_result: the script sets the display string value for this metric to this variable  // - actual_result: the script sets the actual value for this metric to this variable  // - scaled_result: the script sets the scaled value (used in calculations) for this metric to this variable  //  // For example: // var gr = new GlideRecord('cmdb_ci'); // gr.addQuery('manufacturer', primary); // gr.query(); // actual_result = gr.getRowCount(); // string_result = actual_result + ''; // if (actual_result &amp;gt; 100) scaled_result = 5; // else scaled_result = 1;]]&gt;&lt;/script&gt;&lt;source_field/&gt;&lt;string_option&gt;wide&lt;/string_option&gt;&lt;sys_class_name&gt;asmt_metric&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-11 07:19:49&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;38560d5a214913107f4435af177f1f22&lt;/sys_id&gt;&lt;sys_mod_count&gt;8&lt;/sys_mod_count&gt;&lt;sys_name&gt;Quality of Work Satisfaction&lt;/sys_name&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;asmt_metric_38560d5a214913107f4435af177f1f22&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-11 07:41:54&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;value_parameters/&gt;&lt;weight&gt;10&lt;/weight&gt;&lt;/asmt_metric&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=38560d5a214913107f4435af177f1f22"/&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1560584471</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2c27843afc0953107f4408bfc0cf3dce</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2640d2cf70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>Quality of Work Satisfaction</target_name>
+<type>Assessment Metric</type>
+<update_domain>global</update_domain>
+<update_guid>d06b89d23f891310030b2a543551b2d7</update_guid>
+<update_guid_history>d06b89d23f891310030b2a543551b2d7:-1560584471,c787411e3d4913102008a64a341fd601:-1560584471,fc560d5af8491310a814d89d69d40564:-589259678,7c560d5a9449131076c27bcc1e1c7826:1355292281</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_74560d5a214913107f4435af177f1f28</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>1</display><metric display_value="Quality of Work Satisfaction">38560d5a214913107f4435af177f1f22</metric><normalization_input>0</normalization_input><order>0</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:19:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>74560d5a214913107f4435af177f1f28</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_74560d5a214913107f4435af177f1f28</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:19:49</sys_updated_on><unselected_image/><value>1</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=74560d5a214913107f4435af177f1f28"/></record_update>]]></payload>
+<payload_hash>1825369953</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2027843afc0953107f4408bfc0cf3dcf</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f8f3c80000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>1</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>bc560d5acd491310cfc07b1388b28129</update_guid>
+<update_guid_history>bc560d5acd491310cfc07b1388b28129:1825369953</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_b4560d5a214913107f4435af177f1f2b</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>2</display><metric display_value="Quality of Work Satisfaction">38560d5a214913107f4435af177f1f22</metric><normalization_input>0</normalization_input><order>1</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:19:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b4560d5a214913107f4435af177f1f2b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>2</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_b4560d5a214913107f4435af177f1f2b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:19:49</sys_updated_on><unselected_image/><value>2</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=b4560d5a214913107f4435af177f1f2b"/></record_update>]]></payload>
+<payload_hash>1739895107</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2427843afc0953107f4408bfc0cf3dcf</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f8f3e70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>2</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>bc560d5a4a491310379cdd40c95aae2c</update_guid>
+<update_guid_history>bc560d5a4a491310379cdd40c95aae2c:1739895107</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_b4560d5a214913107f4435af177f1f2e</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>3</display><metric display_value="Quality of Work Satisfaction">38560d5a214913107f4435af177f1f22</metric><normalization_input>0</normalization_input><order>2</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:19:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b4560d5a214913107f4435af177f1f2e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>3</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_b4560d5a214913107f4435af177f1f2e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:19:49</sys_updated_on><unselected_image/><value>3</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=b4560d5a214913107f4435af177f1f2e"/></record_update>]]></payload>
+<payload_hash>1654420261</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2827843afc0953107f4408bfc0cf3dcf</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f8f4030000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>3</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>bc560d5a66491310dc00c047cc373e2f</update_guid>
+<update_guid_history>bc560d5a66491310dc00c047cc373e2f:1654420261</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_b4560d5a214913107f4435af177f1f31</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>4</display><metric display_value="Quality of Work Satisfaction">38560d5a214913107f4435af177f1f22</metric><normalization_input>0</normalization_input><order>3</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:19:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b4560d5a214913107f4435af177f1f31</sys_id><sys_mod_count>0</sys_mod_count><sys_name>4</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_b4560d5a214913107f4435af177f1f31</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:19:49</sys_updated_on><unselected_image/><value>4</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=b4560d5a214913107f4435af177f1f31"/></record_update>]]></payload>
+<payload_hash>1568945415</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2c27843afc0953107f4408bfc0cf3dcf</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f8f41c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>4</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>bc560d5a7b491310cc64d89bf7d76732</update_guid>
+<update_guid_history>bc560d5a7b491310cc64d89bf7d76732:1568945415</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_b4560d5a214913107f4435af177f1f34</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>5</display><metric display_value="Quality of Work Satisfaction">38560d5a214913107f4435af177f1f22</metric><normalization_input>0</normalization_input><order>4</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:19:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b4560d5a214913107f4435af177f1f34</sys_id><sys_mod_count>0</sys_mod_count><sys_name>5</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_b4560d5a214913107f4435af177f1f34</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:19:49</sys_updated_on><unselected_image/><value>5</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=b4560d5a214913107f4435af177f1f34"/></record_update>]]></payload>
+<payload_hash>1483470569</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2027843afc0953107f4408bfc0cf3dd0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f8f43b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>5</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>bc560d5a384913107787b84cf881e235</update_guid>
+<update_guid_history>bc560d5a384913107787b84cf881e235:1483470569</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_74560d5a214913107f4435af177f1f4c</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>1</display><metric display_value="Communication Satisfaction">74560d5a214913107f4435af177f1f3a</metric><normalization_input>0</normalization_input><order>0</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:19:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>74560d5a214913107f4435af177f1f4c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_74560d5a214913107f4435af177f1f4c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:19:49</sys_updated_on><unselected_image/><value>1</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=74560d5a214913107f4435af177f1f4c"/></record_update>]]></payload>
+<payload_hash>-1380056328</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2427843afc0953107f4408bfc0cf3dd0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f8f5390000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>1</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>bc560d5a43491310b773446cd0c3334d</update_guid>
+<update_guid_history>bc560d5a43491310b773446cd0c3334d:-1380056328</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_34560d5a214913107f4435af177f1f4f</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>2</display><metric display_value="Communication Satisfaction">74560d5a214913107f4435af177f1f3a</metric><normalization_input>0</normalization_input><order>1</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:19:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>34560d5a214913107f4435af177f1f4f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>2</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_34560d5a214913107f4435af177f1f4f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:19:49</sys_updated_on><unselected_image/><value>2</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=34560d5a214913107f4435af177f1f4f"/></record_update>]]></payload>
+<payload_hash>-449343206</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2827843afc0953107f4408bfc0cf3dd0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f8f5520000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>2</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>3c560d5a984913106ae64b151e370750</update_guid>
+<update_guid_history>3c560d5a984913106ae64b151e370750:-449343206</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_b0560d5a214913107f4435af177f1f52</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>3</display><metric display_value="Communication Satisfaction">74560d5a214913107f4435af177f1f3a</metric><normalization_input>0</normalization_input><order>2</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:19:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b0560d5a214913107f4435af177f1f52</sys_id><sys_mod_count>0</sys_mod_count><sys_name>3</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_b0560d5a214913107f4435af177f1f52</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:19:49</sys_updated_on><unselected_image/><value>3</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=b0560d5a214913107f4435af177f1f52"/></record_update>]]></payload>
+<payload_hash>481369916</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2c27843afc0953107f4408bfc0cf3dd0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f8f56c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>3</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>b8560d5a11491310f1a76cf5eb195c53</update_guid>
+<update_guid_history>b8560d5a11491310f1a76cf5eb195c53:481369916</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_30560d5a214913107f4435af177f1f55</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>4</display><metric display_value="Communication Satisfaction">74560d5a214913107f4435af177f1f3a</metric><normalization_input>0</normalization_input><order>3</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:19:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>30560d5a214913107f4435af177f1f55</sys_id><sys_mod_count>0</sys_mod_count><sys_name>4</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_30560d5a214913107f4435af177f1f55</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:19:49</sys_updated_on><unselected_image/><value>4</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=30560d5a214913107f4435af177f1f55"/></record_update>]]></payload>
+<payload_hash>1412083038</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2027843afc0953107f4408bfc0cf3dd1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f8f58e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>4</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>38560d5a0a491310e03e8c8b12fdb556</update_guid>
+<update_guid_history>38560d5a0a491310e03e8c8b12fdb556:1412083038</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_definition_bc560d5a214913107f4435af177f1f57</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_definition"><asmt_metric_definition action="INSERT_OR_UPDATE"><display>5</display><metric display_value="Communication Satisfaction">74560d5a214913107f4435af177f1f3a</metric><normalization_input>0</normalization_input><order>4</order><selected_image/><sys_class_name>asmt_metric_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:19:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>bc560d5a214913107f4435af177f1f57</sys_id><sys_mod_count>0</sys_mod_count><sys_name>5</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_definition_bc560d5a214913107f4435af177f1f57</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:19:49</sys_updated_on><unselected_image/><value>5</value></asmt_metric_definition><sys_translated_text action="delete_multiple" query="documentkey=bc560d5a214913107f4435af177f1f57"/></record_update>]]></payload>
+<payload_hash>-1952171136</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2427843afc0953107f4408bfc0cf3dd1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f8f5ad0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>5</target_name>
+<type>Assessment Metric Definition</type>
+<update_domain>global</update_domain>
+<update_guid>b4560d5aaa491310d54486619b873f59</update_guid>
+<update_guid_history>b4560d5aaa491310d54486619b873f59:-1952171136</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_category_41344d56214913107f4435af177f1f0e</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_metric_category"><asmt_metric_category action="INSERT_OR_UPDATE"><create_stakeholders>false</create_stakeholders><description>Citizen feedback on municipal complaint resolution and service delivery.</description><details/><filter table="asmt_metric_type">sys_id=05340d56214913107f4435af177f1f6a^EQ<item endquery="false" field="sys_id" goto="false" newquery="false" operator="=" or="false" value="05340d56214913107f4435af177f1f6a"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></filter><metric_type display_value="USCM Citizen Satisfaction Survey">05340d56214913107f4435af177f1f6a</metric_type><name>Municipal Service Satisfaction</name><order>100</order><qb_evaluation_method/><roles/><scoring_type>percent</scoring_type><sys_class_name>asmt_metric_category</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:10:34</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>41344d56214913107f4435af177f1f0e</sys_id><sys_mod_count>5</sys_mod_count><sys_name>Municipal Service Satisfaction</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_metric_category_41344d56214913107f4435af177f1f0e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:19:49</sys_updated_on><table>asmt_metric_type</table><total_metrics>5</total_metrics><weight>10</weight></asmt_metric_category><sys_translated_text action="delete_multiple" query="documentkey=41344d56214913107f4435af177f1f0e"/></record_update>]]></payload>
+<payload_hash>319236986</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2827843afc0953107f4408bfc0cf3dd1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a263f8f5fc0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table>asmt_metric_type</table>
+<target_name>Municipal Service Satisfaction</target_name>
+<type>Metric Category</type>
+<update_domain>global</update_domain>
+<update_guid>b8560d5ae3491310e9f7a30c93337f5f</update_guid>
+<update_guid_history>b8560d5ae3491310e9f7a30c93337f5f:319236986,34560d5a9949131034ce62355e4f593c:-547815239,38560d5ac2491310bf83cdb99be1f624:-1414867464,11b4c9960f4913100bc15639d0ec35b8:2013047607,55344d562d491310f2f2d29a274ec21c:1145995382,9d344d56eb491310b7235328d52b9313:-209418679</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_74560d5a214913107f4435af177f1f3a</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="asmt_metric"&gt;&lt;asmt_metric action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_info_label&gt;Additional Information&lt;/add_info_label&gt;&lt;allow_add_info&gt;false&lt;/allow_add_info&gt;&lt;allow_not_applicable&gt;false&lt;/allow_not_applicable&gt;&lt;auto_gen&gt;false&lt;/auto_gen&gt;&lt;category display_value="Municipal Service Satisfaction"&gt;41344d56214913107f4435af177f1f0e&lt;/category&gt;&lt;cond_question&gt;always&lt;/cond_question&gt;&lt;condition/&gt;&lt;context/&gt;&lt;correct_answer/&gt;&lt;correct_answer_checkbox/&gt;&lt;correct_answer_choice/&gt;&lt;correct_answer_template/&gt;&lt;correct_answer_yesno/&gt;&lt;custom_metric/&gt;&lt;datatype&gt;numericscale&lt;/datatype&gt;&lt;default_value_field/&gt;&lt;depends_on/&gt;&lt;description/&gt;&lt;details&gt;&lt;![CDATA[&lt;p&gt;Rate your satisfaction with the clarity, timeliness and effectiveness of complaint-related communication.&lt;/p&gt;]]&gt;&lt;/details&gt;&lt;displayed_when/&gt;&lt;displayed_when_checkbox/&gt;&lt;displayed_when_template/&gt;&lt;displayed_when_yesno/&gt;&lt;duration/&gt;&lt;field_validation/&gt;&lt;hide_label&gt;false&lt;/hide_label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max&gt;5&lt;/max&gt;&lt;max_weight/&gt;&lt;maximum_normalization_input&gt;false&lt;/maximum_normalization_input&gt;&lt;method&gt;assessment&lt;/method&gt;&lt;metric_type display_value="USCM Citizen Satisfaction Survey"&gt;05340d56214913107f4435af177f1f6a&lt;/metric_type&gt;&lt;min&gt;1&lt;/min&gt;&lt;name&gt;Communication Satisfaction&lt;/name&gt;&lt;order&gt;400&lt;/order&gt;&lt;plugin/&gt;&lt;question&gt;How satisfied are you with the communication and updates received throughout the complaint resolution process?&lt;/question&gt;&lt;randomize_answers&gt;false&lt;/randomize_answers&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;reference_table/&gt;&lt;scale&gt;high&lt;/scale&gt;&lt;scored&gt;false&lt;/scored&gt;&lt;script&gt;&lt;![CDATA[// The following variables are available:  // - primary: contains the sys_id of the assessable object to be evaluated  // - string_result: the script sets the display string value for this metric to this variable  // - actual_result: the script sets the actual value for this metric to this variable  // - scaled_result: the script sets the scaled value (used in calculations) for this metric to this variable  //  // For example: // var gr = new GlideRecord('cmdb_ci'); // gr.addQuery('manufacturer', primary); // gr.query(); // actual_result = gr.getRowCount(); // string_result = actual_result + ''; // if (actual_result &amp;gt; 100) scaled_result = 5; // else scaled_result = 1;]]&gt;&lt;/script&gt;&lt;source_field/&gt;&lt;string_option&gt;wide&lt;/string_option&gt;&lt;sys_class_name&gt;asmt_metric&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-11 07:19:49&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;74560d5a214913107f4435af177f1f3a&lt;/sys_id&gt;&lt;sys_mod_count&gt;8&lt;/sys_mod_count&gt;&lt;sys_name&gt;Communication Satisfaction&lt;/sys_name&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;asmt_metric_74560d5a214913107f4435af177f1f3a&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-11 07:41:54&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;value_parameters/&gt;&lt;weight&gt;10&lt;/weight&gt;&lt;/asmt_metric&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=74560d5a214913107f4435af177f1f3a"/&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1669532246</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2c27843afc0953107f4408bfc0cf3dd1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2640d2d510000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>Communication Satisfaction</target_name>
+<type>Assessment Metric</type>
+<update_domain>global</update_domain>
+<update_guid>106b89d2678913108c6d80d11b9999dd</update_guid>
+<update_guid_history>106b89d2678913108c6d80d11b9999dd:1669532246,4b87411eae491310a3f7cec932abe507:1669532246,fc560d5a69491310f49564384208a367:1494286397,38560d5a7d49131064f2f0a048e6d33e:1054232390</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_metric_f8560d5a214913107f4435af177f1f5d</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="asmt_metric"&gt;&lt;asmt_metric action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_info_label&gt;Additional Information&lt;/add_info_label&gt;&lt;allow_add_info&gt;false&lt;/allow_add_info&gt;&lt;allow_not_applicable&gt;true&lt;/allow_not_applicable&gt;&lt;auto_gen&gt;false&lt;/auto_gen&gt;&lt;category display_value="Municipal Service Satisfaction"&gt;41344d56214913107f4435af177f1f0e&lt;/category&gt;&lt;cond_question&gt;always&lt;/cond_question&gt;&lt;condition/&gt;&lt;context/&gt;&lt;correct_answer/&gt;&lt;correct_answer_checkbox/&gt;&lt;correct_answer_choice/&gt;&lt;correct_answer_template/&gt;&lt;correct_answer_yesno/&gt;&lt;custom_metric/&gt;&lt;datatype&gt;string&lt;/datatype&gt;&lt;default_value_field/&gt;&lt;depends_on/&gt;&lt;description/&gt;&lt;details&gt;&lt;![CDATA[&lt;p&gt;Share any suggestions, concerns or additional feedback about your service experience.&lt;/p&gt;]]&gt;&lt;/details&gt;&lt;displayed_when/&gt;&lt;displayed_when_checkbox/&gt;&lt;displayed_when_template/&gt;&lt;displayed_when_yesno/&gt;&lt;duration/&gt;&lt;field_validation/&gt;&lt;hide_label&gt;false&lt;/hide_label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max&gt;10&lt;/max&gt;&lt;max_weight/&gt;&lt;maximum_normalization_input&gt;false&lt;/maximum_normalization_input&gt;&lt;method&gt;assessment&lt;/method&gt;&lt;metric_type display_value="USCM Citizen Satisfaction Survey"&gt;05340d56214913107f4435af177f1f6a&lt;/metric_type&gt;&lt;min&gt;1&lt;/min&gt;&lt;name&gt;Additional Feedback&lt;/name&gt;&lt;order&gt;500&lt;/order&gt;&lt;plugin/&gt;&lt;question&gt;Do you have any suggestions for improving our municipal services?&lt;/question&gt;&lt;randomize_answers&gt;false&lt;/randomize_answers&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;reference_table/&gt;&lt;scale&gt;low&lt;/scale&gt;&lt;scored&gt;false&lt;/scored&gt;&lt;script&gt;&lt;![CDATA[// The following variables are available:  // - primary: contains the sys_id of the assessable object to be evaluated  // - string_result: the script sets the display string value for this metric to this variable  // - actual_result: the script sets the actual value for this metric to this variable  // - scaled_result: the script sets the scaled value (used in calculations) for this metric to this variable  //  // For example: // var gr = new GlideRecord('cmdb_ci'); // gr.addQuery('manufacturer', primary); // gr.query(); // actual_result = gr.getRowCount(); // string_result = actual_result + ''; // if (actual_result &amp;gt; 100) scaled_result = 5; // else scaled_result = 1;]]&gt;&lt;/script&gt;&lt;source_field/&gt;&lt;string_option&gt;multiline&lt;/string_option&gt;&lt;sys_class_name&gt;asmt_metric&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-11 07:19:49&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;f8560d5a214913107f4435af177f1f5d&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;Additional Feedback&lt;/sys_name&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;asmt_metric_f8560d5a214913107f4435af177f1f5d&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-11 07:41:54&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;value_parameters/&gt;&lt;weight&gt;10&lt;/weight&gt;&lt;/asmt_metric&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=f8560d5a214913107f4435af177f1f5d"/&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1024888800</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2027843afc0953107f4408bfc0cf3dd2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2640d2d750000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>Additional Feedback</target_name>
+<type>Assessment Metric</type>
+<update_domain>global</update_domain>
+<update_guid>986b89d28d8913104a307e2bee8b66df</update_guid>
+<update_guid_history>986b89d28d8913104a307e2bee8b66df:-1024888800,cb87411e2e491310daa4ac722818910d:-1024888800,fc560d5ad4491310b0c52f495924ab6a:920176593,bc560d5acf4913109b0d043921715461:-52867922</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_4bc94912218913107f4435af177f1f2e</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;x_snc_smart_urba_0_urban_service_issue&lt;/collection&gt;&lt;condition&gt;(new global.AssessmentUtils().conditionCheck(current, 'stateCHANGESTO3^verification_status=accepted^source=citizen^citizenISNOTEMPTY^EQ'))&lt;/condition&gt;&lt;description/&gt;&lt;execute_function&gt;true&lt;/execute_function&gt;&lt;filter_condition/&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;Auto assessment business rule&lt;/name&gt;&lt;order&gt;300&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[function onAfter(){ 
+ (new sn_assessment_core.AssessmentCreation()).conditionTrigger(current, '48e84d9e214913107f4435af177f1fc1'); 
+ }]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-11 07:35:00&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;4bc94912218913107f4435af177f1f2e&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Auto assessment business rule&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_4bc94912218913107f4435af177f1f2e&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-11 07:35:00&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;after&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=4bc94912218913107f4435af177f1f2e"/&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1109695830</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2427843afc0953107f4408bfc0cf3dd2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26406db9f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table>x_snc_smart_urba_0_urban_service_issue</table>
+<target_name>Auto assessment business rule</target_name>
+<type>Business Rule</type>
+<update_domain>global</update_domain>
+<update_guid>13c9491265891310b40492ae2058a333</update_guid>
+<update_guid_history>13c9491265891310b40492ae2058a333:1109695830</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>asmt_condition_48e84d9e214913107f4435af177f1fc1</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="asmt_condition"><asmt_condition action="INSERT_OR_UPDATE"><active>true</active><assessment display_value="USCM Citizen Satisfaction Survey">05340d56214913107f4435af177f1f6a</assessment><assessment_record/><assessment_record_field/><business_rule display_value="Auto assessment business rule">4bc94912218913107f4435af177f1f2e</business_rule><condition table="x_snc_smart_urba_0_urban_service_issue">stateCHANGESTO3^verification_status=accepted^source=citizen^citizenISNOTEMPTY^EQ<item display_value="Closed" endquery="false" field="state" goto="false" newquery="false" operator="CHANGESTO" or="false" value="3"/><item display_value="Accepted" endquery="false" field="verification_status" goto="false" newquery="false" operator="=" or="false" value="accepted"/><item display_value="Citizen" endquery="false" field="source" goto="false" newquery="false" operator="=" or="false" value="citizen"/><item endquery="false" field="citizen" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></condition><description>Automatically generates a voluntary citizen satisfaction survey following successful complaint resolution and citizen acceptance, supporting complaint-level feedback and municipal service performance analysis.</description><duration/><percent_random/><related_field_1/><related_field_2/><related_field_3/><related_field_4/><sys_class_name>asmt_condition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:35:00</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>48e84d9e214913107f4435af177f1fc1</sys_id><sys_mod_count>4</sys_mod_count><sys_name>Automatically generates a voluntary citizen satisfaction survey following successful complaint resolution and citizen acceptance, supporting complaint-level feedback and municipal service performance analysis.</sys_name><sys_overrides/><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>asmt_condition_48e84d9e214913107f4435af177f1fc1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:37:53</sys_updated_on><table>x_snc_smart_urba_0_urban_service_issue</table><trigger_random>false</trigger_random><user_field>citizen</user_field></asmt_condition></record_update>]]></payload>
+<payload_hash>-16864750</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2827843afc0953107f4408bfc0cf3dd2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a264097e1d0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table>x_snc_smart_urba_0_urban_service_issue</table>
+<target_name>Automatically generates a voluntary citizen satisfaction survey following successful complaint resol</target_name>
+<type>Trigger Condition</type>
+<update_domain>global</update_domain>
+<update_guid>957a0d1299891310e1f74d4a26bf0608</update_guid>
+<update_guid_history>957a0d1299891310e1f74d4a26bf0608:-16864750,f43a85521b891310649878d6dc1b11ae:148158423,de2a055251891310bd890a79b520a051:335773619,1fc94912048913105049887956e13436:881776950</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>sys_scope_privilege_4feb4d16218913107f4435af177f1f4f</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege"><sys_scope_privilege action="INSERT_OR_UPDATE"><operation>execute</operation><source_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</source_scope><status>allowed</status><sys_class_name>sys_scope_privilege</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 07:44:16</sys_created_on><sys_id>4feb4d16218913107f4435af177f1f4f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>AssessmentUtils</sys_name><sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package><sys_policy/><sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope><sys_update_name>sys_scope_privilege_4feb4d16218913107f4435af177f1f4f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 07:44:16</sys_updated_on><target_name>AssessmentUtils</target_name><target_scope display_value="Global">global</target_scope><target_type>sys_script_include</target_type></sys_scope_privilege></record_update>]]></payload>
+<payload_hash>-1492437432</payload_hash>
+<remote_update_set display_value="USCM_P1_P5_Survey_CSAT_Integration">a427843afc0953107f4408bfc0cf3d42</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:00:41</sys_created_on>
+<sys_id>2c27843afc0953107f4408bfc0cf3dd2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2640f58630000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:00:41</sys_updated_on>
+<table/>
+<target_name>AssessmentUtils</target_name>
+<type>Cross scope privilege</type>
+<update_domain>global</update_domain>
+<update_guid>c3eb4d1665891310dd0a955580842e52</update_guid>
+<update_guid_history>c3eb4d1665891310dd0a955580842e52:-1492437432</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
