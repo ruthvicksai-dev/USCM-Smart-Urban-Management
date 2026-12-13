@@ -1,0 +1,670 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:46:54">
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg>12</size_lg>
+<size_sm>12</size_sm>
+<size_xs/>
+<sp_row display_value="1">49b263eefcc153107f4408bfc0cf3de1</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 13:21:32</sys_created_on>
+<sys_id>01b263eefcc153107f4408bfc0cf3de5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_01b263eefcc153107f4408bfc0cf3de5</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 13:21:32</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">88a44a59d4c913107f44c638f3ceb5e4</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 09:18:05</sys_created_on>
+<sys_id>04a44a59d4c913107f44c638f3ceb5e8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_04a44a59d4c913107f44c638f3ceb5e8</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 09:18:05</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">06c95c81044513107f4470eb951599b7</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 06:52:48</sys_created_on>
+<sys_id>06c95c81044513107f4470eb951599bb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_06c95c81044513107f4470eb951599bb</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 06:52:48</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>8</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">0db263eefcc153107f4408bfc0cf3dba</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 13:21:31</sys_created_on>
+<sys_id>09b263eefcc153107f4408bfc0cf3dcb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_09b263eefcc153107f4408bfc0cf3dcb</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 13:21:31</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">0c5fa99c40c113107f44361c0910308b</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-05 05:11:04</sys_created_on>
+<sys_id>0c5fa99c40c113107f44361c0910308f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_0c5fa99c40c113107f44361c0910308f</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-05 05:11:04</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">5952d8027dc913107f44e2907d73bd3f</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 08:54:10</sys_created_on>
+<sys_id>1952d8027dc913107f44e2907d73bd43</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_1952d8027dc913107f44e2907d73bd43</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 08:54:10</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">5718c7bd7d4113107f44e2907d73bd99</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:29:55</sys_created_on>
+<sys_id>1f18c7bd7d4113107f44e2907d73bd9c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_1f18c7bd7d4113107f44e2907d73bd9c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:29:55</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">a21be595d40913107f44c638f3ceb529</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 07:26:34</sys_created_on>
+<sys_id>2a1be595d40913107f44c638f3ceb52c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_2a1be595d40913107f44c638f3ceb52c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 07:26:34</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">635367f17d4513107f44e2907d73bd03</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 05:28:59</sys_created_on>
+<sys_id>2f5367f17d4513107f44e2907d73bd06</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_2f5367f17d4513107f44e2907d73bd06</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 05:28:59</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">70097baafc8553107f4408bfc0cf3ddd</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 14:58:59</sys_created_on>
+<sys_id>30097baafc8553107f4408bfc0cf3de1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_30097baafc8553107f4408bfc0cf3de1</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 14:58:59</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">79550f397d4113107f44e2907d73bdcc</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:17:48</sys_created_on>
+<sys_id>31550f397d4113107f44e2907d73bdd0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_31550f397d4113107f44e2907d73bdd0</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:17:48</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">76d09bbd7d8113107f44e2907d73bdf6</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 04:08:07</sys_created_on>
+<sys_id>3ed09bbd7d8113107f44e2907d73bdf9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_3ed09bbd7d8113107f44e2907d73bdf9</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 04:08:07</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">5de3a155d4c513107f44c638f3ceb5e7</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 06:55:05</sys_created_on>
+<sys_id>59e3a155d4c513107f44c638f3ceb5eb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_59e3a155d4c513107f44c638f3ceb5eb</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 06:55:05</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">992aeaad55c113107f44738ff39786f3</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 06:40:30</sys_created_on>
+<sys_id>652aeaad55c113107f44738ff39786f7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_652aeaad55c113107f44738ff39786f7</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 06:40:30</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">add2fb317dc513107f44e2907d73bdec</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 06:36:35</sys_created_on>
+<sys_id>65d2fb317dc513107f44e2907d73bdf0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_65d2fb317dc513107f44e2907d73bdf0</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 06:36:35</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">eedcff27d9b413107f44efbf13f045c7</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:34:01</sys_created_on>
+<sys_id>66dcff27d9b413107f44efbf13f045cb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_66dcff27d9b413107f44efbf13f045cb</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 07:34:01</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">6e120fb17d4113107f44e2907d73bd68</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:03:39</sys_created_on>
+<sys_id>6e120fb17d4113107f44e2907d73bd6c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_6e120fb17d4113107f44e2907d73bd6c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:03:39</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">be1b43357d8113107f44e2907d73bdb6</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 03:43:00</sys_created_on>
+<sys_id>761b43357d8113107f44e2907d73bdba</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_761b43357d8113107f44e2907d73bdba</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 03:43:00</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">c4ef77fc044113107f4470eb9515991c</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 04:59:36</sys_created_on>
+<sys_id>8cef77fc044113107f4470eb9515991f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_8cef77fc044113107f4470eb9515991f</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 04:59:36</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">86441691d4cd13107f44c638f3ceb5e4</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 10:26:30</sys_created_on>
+<sys_id>8e449691d4cd13107f44c638f3ceb5fe</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_8e449691d4cd13107f44c638f3ceb5fe</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 10:26:30</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">ddb263eefcc153107f4408bfc0cf3df3</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 13:21:32</sys_created_on>
+<sys_id>95b263eefcc153107f4408bfc0cf3df7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_95b263eefcc153107f4408bfc0cf3df7</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 13:21:32</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">800708b3d9b813107f44efbf13f0450b</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:18:21</sys_created_on>
+<sys_id>c40708b3d9b813107f44efbf13f0450e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_c40708b3d9b813107f44efbf13f0450e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 08:18:21</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">cbd60c7c344513107f44a44c1268c328</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 10:51:38</sys_created_on>
+<sys_id>cbd60c7c344513107f44a44c1268c32c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_cbd60c7c344513107f44a44c1268c32c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 10:51:38</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">1e3d0699d40d13107f44c638f3ceb522</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 09:55:39</sys_created_on>
+<sys_id>d23d0699d40d13107f44c638f3ceb526</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_d23d0699d40d13107f44c638f3ceb526</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 09:55:39</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">a8cd008d048113107f4470eb95159949</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 06:00:16</sys_created_on>
+<sys_id>e0cd08c904c113107f4470eb951599a6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_e0cd08c904c113107f4470eb951599a6</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 06:00:16</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">2ad9d0ce7dc913107f44e2907d73bda7</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 09:27:02</sys_created_on>
+<sys_id>e6d9d0ce7dc913107f44e2907d73bdab</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_e6d9d0ce7dc913107f44e2907d73bdab</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 09:27:02</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">eadd17397d0513107f44e2907d73bd69</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 05:04:53</sys_created_on>
+<sys_id>eadd17397d0513107f44e2907d73bd6d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_eadd17397d0513107f44e2907d73bd6d</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-10 05:04:53</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>1</order>
+<semantic_tag/>
+<size>12</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">f96cf338044113107f4470eb9515999f</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-07 04:44:26</sys_created_on>
+<sys_id>f96cf338044113107f4470eb951599a3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>1</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_f96cf338044113107f4470eb951599a3</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-07 04:44:26</sys_updated_on>
+</sp_column>
+<sp_column action="INSERT_OR_UPDATE">
+<aria_label/>
+<class_name/>
+<order>2</order>
+<semantic_tag/>
+<size>4</size>
+<size_lg/>
+<size_sm/>
+<size_xs/>
+<sp_row display_value="1">0db263eefcc153107f4408bfc0cf3dba</sp_row>
+<sys_class_name>sp_column</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 13:21:32</sys_created_on>
+<sys_id>09b263eefcc153107f4408bfc0cf3dd5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>2</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_column_09b263eefcc153107f4408bfc0cf3dd5</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 13:21:32</sys_updated_on>
+</sp_column>
+</unload>
