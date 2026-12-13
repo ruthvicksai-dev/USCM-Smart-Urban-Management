@@ -1,0 +1,2905 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 09:57:49">
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_asset.service_area"/>
+<condition table="x_snc_smart_urba_0_service_asset.service_area"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow read for service_area in x_snc_smart_urba_0_service_asset, for users with roles (x_snc_smart_urba_0.field_worker, x_snc_smart_urba_0.admin, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.user, x_snc_smart_urba_0.department_officer).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_asset.service_area</name>
+<operation display_value="read">read</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 03:04:26</sys_created_on>
+<sys_id>9aabc0d2218113107f4435af177f1f55</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_asset.service_area</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_9aabc0d2218113107f4435af177f1f55</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 03:04:27</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_asset.service_category"/>
+<condition table="x_snc_smart_urba_0_service_asset.service_category"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow read for service_category in x_snc_smart_urba_0_service_asset, for users with roles (x_snc_smart_urba_0.field_worker, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.user, x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.admin).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_asset.service_category</name>
+<operation display_value="read">read</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 03:03:21</sys_created_on>
+<sys_id>995b0892218113107f4435af177f1fc0</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_asset.service_category</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_995b0892218113107f4435af177f1fc0</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 03:03:22</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_asset.active"/>
+<condition table="x_snc_smart_urba_0_service_asset.active"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow read for active in x_snc_smart_urba_0_service_asset, for users with roles (x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.user, x_snc_smart_urba_0.admin, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.field_worker).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_asset.active</name>
+<operation display_value="read">read</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 03:01:53</sys_created_on>
+<sys_id>2aeac852218113107f4435af177f1ffe</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_asset.active</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_2aeac852218113107f4435af177f1ffe</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 03:01:54</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_asset.asset_name"/>
+<condition table="x_snc_smart_urba_0_service_asset.asset_name"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow read for asset_name in x_snc_smart_urba_0_service_asset, for users with roles (x_snc_smart_urba_0.user, x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.field_worker, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.admin).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_asset.asset_name</name>
+<operation display_value="read">read</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 02:59:45</sys_created_on>
+<sys_id>8a6a0c12218113107f4435af177f1f39</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_asset.asset_name</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_8a6a0c12218113107f4435af177f1f39</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 02:59:45</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_asset.*"/>
+<condition table="x_snc_smart_urba_0_service_asset.*"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow read for all fields in x_snc_smart_urba_0_service_asset, for users with roles (x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.admin, x_snc_smart_urba_0.field_worker, x_snc_smart_urba_0.supervisor).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_asset.*</name>
+<operation display_value="read">read</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 02:57:29</sys_created_on>
+<sys_id>e7e94cde214113107f4435af177f1f99</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_asset.*</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_e7e94cde214113107f4435af177f1f99</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 02:57:30</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_asset"/>
+<condition table="x_snc_smart_urba_0_service_asset"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow read for records in x_snc_smart_urba_0_service_asset, for users with role x_snc_smart_urba_0.user.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_asset</name>
+<operation display_value="read">read</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-11 02:55:46</sys_created_on>
+<sys_id>54690c9e214113107f4435af177f1fcb</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_asset</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_54690c9e214113107f4435af177f1fcb</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-11 02:55:47</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.service_subcategory"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.service_subcategory"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow create for service_subcategory in x_snc_smart_urba_0_urban_service_issue, for users with roles (x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.admin).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.service_subcategory</name>
+<operation display_value="create">create</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 06:16:18</sys_created_on>
+<sys_id>6464a66155c113107f44738ff3978677</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.service_subcategory</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_6464a66155c113107f44738ff3978677</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 06:16:18</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_subcategory"/>
+<condition table="x_snc_smart_urba_0_service_subcategory"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow create for records in x_snc_smart_urba_0_service_subcategory, for users with role x_snc_smart_urba_0.admin.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_subcategory</name>
+<operation display_value="create">create</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:23:45</sys_created_on>
+<sys_id>419896a5554113107f44738ff39786cf</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_subcategory</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_419896a5554113107f44738ff39786cf</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 06:14:54</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_subcategory"/>
+<condition table="x_snc_smart_urba_0_service_subcategory"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for records in x_snc_smart_urba_0_service_subcategory, for users with role x_snc_smart_urba_0.admin.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_subcategory</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:23:47</sys_created_on>
+<sys_id>e198d6a5554113107f44738ff3978683</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_subcategory</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_e198d6a5554113107f44738ff3978683</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 06:14:28</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_subcategory"/>
+<condition table="x_snc_smart_urba_0_service_subcategory"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow delete for records in x_snc_smart_urba_0_service_subcategory, for users with role x_snc_smart_urba_0.admin.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_subcategory</name>
+<operation display_value="delete">delete</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:23:47</sys_created_on>
+<sys_id>6598d6a5554113107f44738ff39786be</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_subcategory</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_6598d6a5554113107f44738ff39786be</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 06:14:05</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_subcategory"/>
+<condition table="x_snc_smart_urba_0_service_subcategory"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow read for records in x_snc_smart_urba_0_service_subcategory, for users with roles (x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.field_worker, x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.admin, x_snc_smart_urba_0.user).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_subcategory</name>
+<operation display_value="read">read</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-09 05:23:46</sys_created_on>
+<sys_id>a198d6a5554113107f44738ff3978647</sys_id>
+<sys_mod_count>7</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_subcategory</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_a198d6a5554113107f44738ff3978647</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-09 06:13:27</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_department_officer_rotation"/>
+<condition table="x_snc_smart_urba_0_uscm_department_officer_rotation"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow delete for records in x_snc_smart_urba_0_uscm_department_officer_rotation, for users with role x_snc_smart_urba_0.uscm_department_officer_rotation_user.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_department_officer_rotation</name>
+<operation display_value="delete">delete</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 06:55:20</sys_created_on>
+<sys_id>0df32555d4c513107f44c638f3ceb5da</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_department_officer_rotation</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_0df32555d4c513107f44c638f3ceb5da</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 06:55:20</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_department_officer_rotation"/>
+<condition table="x_snc_smart_urba_0_uscm_department_officer_rotation"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow read for records in x_snc_smart_urba_0_uscm_department_officer_rotation, for users with role x_snc_smart_urba_0.uscm_department_officer_rotation_user.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_department_officer_rotation</name>
+<operation display_value="read">read</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 06:55:19</sys_created_on>
+<sys_id>b0f32555d4c513107f44c638f3ceb5a2</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_department_officer_rotation</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_b0f32555d4c513107f44c638f3ceb5a2</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 06:55:20</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_department_officer_rotation"/>
+<condition table="x_snc_smart_urba_0_uscm_department_officer_rotation"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for records in x_snc_smart_urba_0_uscm_department_officer_rotation, for users with role x_snc_smart_urba_0.uscm_department_officer_rotation_user.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_department_officer_rotation</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 06:55:20</sys_created_on>
+<sys_id>f8f32555d4c513107f44c638f3ceb5c4</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_department_officer_rotation</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_f8f32555d4c513107f44c638f3ceb5c4</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 06:55:20</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_department_officer_rotation"/>
+<condition table="x_snc_smart_urba_0_uscm_department_officer_rotation"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow create for records in x_snc_smart_urba_0_uscm_department_officer_rotation, for users with role x_snc_smart_urba_0.uscm_department_officer_rotation_user.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_department_officer_rotation</name>
+<operation display_value="create">create</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 06:55:18</sys_created_on>
+<sys_id>e0f32555d4c513107f44c638f3ceb54f</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_department_officer_rotation</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_e0f32555d4c513107f44c638f3ceb54f</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 06:55:19</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_assignment_rotation"/>
+<condition table="x_snc_smart_urba_0_uscm_assignment_rotation"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows only USCM application administrators to delete assignment rotation records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_assignment_rotation</name>
+<operation display_value="delete">delete</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:32:51</sys_created_on>
+<sys_id>86506e8bb47813107f440155239a450b</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_assignment_rotation</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_86506e8bb47813107f440155239a450b</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 16:01:30</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_assignment_rotation"/>
+<condition table="x_snc_smart_urba_0_uscm_assignment_rotation"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows only USCM application administrators to manually modify assignment rotation records, protecting automated Round Robin assignment tracking.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_assignment_rotation</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:32:51</sys_created_on>
+<sys_id>39502e8bb47813107f440155239a45d0</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_assignment_rotation</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_39502e8bb47813107f440155239a45d0</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 16:01:16</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_assignment_rotation"/>
+<condition table="x_snc_smart_urba_0_uscm_assignment_rotation"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows only USCM application administrators to manually create assignment rotation records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_assignment_rotation</name>
+<operation display_value="create">create</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:32:49</sys_created_on>
+<sys_id>6d50ea8bb47813107f440155239a45c9</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_assignment_rotation</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_6d50ea8bb47813107f440155239a45c9</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 16:01:03</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_ai_analysis"/>
+<condition table="x_snc_smart_urba_0_ai_analysis"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows only USCM application administrators to delete AI Analysis records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<operation display_value="delete">delete</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:35:01</sys_created_on>
+<sys_id>5d1d3fa7d9b413107f44efbf13f0452d</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_ai_analysis</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_5d1d3fa7d9b413107f44efbf13f0452d</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 16:00:32</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_ai_analysis"/>
+<condition table="x_snc_smart_urba_0_ai_analysis"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows only USCM application administrators to modify AI Analysis records, protecting analysis results from unauthorized changes.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:35:00</sys_created_on>
+<sys_id>411dfba7d9b413107f44efbf13f045f3</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_ai_analysis</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_411dfba7d9b413107f44efbf13f045f3</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 16:00:17</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_ai_analysis"/>
+<condition table="x_snc_smart_urba_0_ai_analysis"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows only USCM application administrators to manually create AI Analysis records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<operation display_value="create">create</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:34:58</sys_created_on>
+<sys_id>741dfba7d9b413107f44efbf13f04579</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_ai_analysis</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_741dfba7d9b413107f44efbf13f04579</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 16:00:00</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows authorized municipal management users to create Work Orders. Department ownership is enforced through server-side Business Rules.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order</name>
+<operation display_value="create">create</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:06:15</sys_created_on>
+<sys_id>42b5b243b47053107f440155239a4592</sys_id>
+<sys_mod_count>6</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_42b5b243b47053107f440155239a4592</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 15:59:34</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_assignment_rotation"/>
+<condition table="x_snc_smart_urba_0_uscm_assignment_rotation"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow read for records in x_snc_smart_urba_0_uscm_assignment_rotation, for users with roles (x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.admin), and if the ACL script returns true.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_assignment_rotation</name>
+<operation display_value="read">read</operation>
+<script><![CDATA[answer = false;
+
+var scope = 'x_snc_smart_urba_0.';
+
+// Full access for administrators and supervisors.
+if (gs.hasRole(scope + 'admin') ||
+    gs.hasRole(scope + 'supervisor')) {
+
+    answer = true;
+
+} else if (gs.hasRole(scope + 'department_officer')) {
+
+    // Restrict officers to their own department.
+    var groupId = current.getValue('assignment_group');
+
+    if (groupId && gs.getUser().isMemberOf(groupId)) {
+        answer = true;
+    }
+}]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 11:32:50</sys_created_on>
+<sys_id>f9502e8bb47813107f440155239a45a1</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_assignment_rotation</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_f9502e8bb47813107f440155239a45a1</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 15:11:15</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_ai_analysis"/>
+<condition table="x_snc_smart_urba_0_ai_analysis"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow read for records in x_snc_smart_urba_0_ai_analysis, for users with roles (x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.admin), and if the ACL script returns true.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_ai_analysis</name>
+<operation display_value="read">read</operation>
+<script><![CDATA[answer = false;
+
+var scope = 'x_snc_smart_urba_0.';
+
+// Administrators and supervisors have full read access.
+if (gs.hasRole(scope + 'admin') ||
+    gs.hasRole(scope + 'supervisor')) {
+
+    answer = true;
+
+} else if (gs.hasRole(scope + 'department_officer')) {
+
+    // Retrieve the complaint associated with the analysis.
+    var issueId = current.getValue('urban_service_issue');
+
+    if (issueId) {
+
+        var issue = new GlideRecord(
+            'x_snc_smart_urba_0_urban_service_issue'
+        );
+
+        if (issue.get(issueId)) {
+
+            var groupId = issue.getValue('assignment_group');
+
+            // Restrict access to the officer's department.
+            if (groupId && gs.getUser().isMemberOf(groupId)) {
+                answer = true;
+            }
+        }
+    }
+}]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:34:59</sys_created_on>
+<sys_id>381dfba7d9b413107f44efbf13f045b7</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_ai_analysis</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_381dfba7d9b413107f44efbf13f045b7</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 13:37:52</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.priority"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.priority"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for priority in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.admin).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.priority</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 13:16:20</sys_created_on>
+<sys_id>dec7a0fc348d13107f44a44c1268c382</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.priority</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_dec7a0fc348d13107f44a44c1268c382</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 13:16:21</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.description"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.description"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for description in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.admin, x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.supervisor).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.description</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 13:15:22</sys_created_on>
+<sys_id>eb972cbc348d13107f44a44c1268c37c</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.description</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_eb972cbc348d13107f44a44c1268c37c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 13:15:23</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.short_description"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.short_description"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for short_description in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.admin, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.department_officer).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.short_description</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 13:14:40</sys_created_on>
+<sys_id>6057a0bc348d13107f44a44c1268c3d1</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.short_description</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_6057a0bc348d13107f44a44c1268c3d1</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 13:14:41</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for records in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.field_worker, x_snc_smart_urba_0.admin, x_snc_smart_urba_0.department_officer), and if the ACL script returns true.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order</name>
+<operation display_value="write">write</operation>
+<script><![CDATA[
+answer = false;
+
+var scope = 'x_snc_smart_urba_0.';
+var userId = gs.getUserID();
+var state = current.getValue('state');
+
+if (gs.hasRole(scope + 'admin')) {
+
+    answer = true;
+
+} else if (!current.isNewRecord() &&
+    (state === '3' || state === '4' || state === '7')) {
+
+    answer = false;
+
+} else if (gs.hasRole(scope + 'supervisor')) {
+
+    answer = true;
+
+} else {
+
+    if (gs.hasRole(scope + 'department_officer')) {
+
+        var groupId = current.getValue('assignment_group');
+
+        if (current.isNewRecord() ||
+            (groupId && gs.getUser().isMemberOf(groupId))) {
+
+            answer = true;
+        }
+    }
+
+    if (!current.isNewRecord() &&
+        gs.hasRole(scope + 'field_worker') &&
+        current.getValue('assigned_to') == userId) {
+
+        answer = true;
+    }
+}]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:06:16</sys_created_on>
+<sys_id>52b5b243b47053107f440155239a45e4</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_52b5b243b47053107f440155239a45e4</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 13:11:45</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow read for records in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.field_worker, x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.admin), and if the ACL script returns true.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order</name>
+<operation display_value="read">read</operation>
+<script><![CDATA[
+answer = false;
+
+var scope = 'x_snc_smart_urba_0.';
+var userId = gs.getUserID();
+
+if (gs.hasRole(scope + 'admin') ||
+    gs.hasRole(scope + 'supervisor')) {
+
+    answer = true;
+
+} else {
+
+    if (gs.hasRole(scope + 'department_officer')) {
+
+        var groupId = current.getValue('assignment_group');
+
+        if (current.isNewRecord() ||
+            (groupId && gs.getUser().isMemberOf(groupId))) {
+
+            answer = true;
+        }
+    }
+
+    if (gs.hasRole(scope + 'field_worker') &&
+        current.getValue('assigned_to') == userId) {
+
+        answer = true;
+    }
+}
+]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:06:16</sys_created_on>
+<sys_id>12b5b243b47053107f440155239a45a9</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_12b5b243b47053107f440155239a45a9</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 13:10:24</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.u_completion_notes"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.u_completion_notes"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for u_completion_notes in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.field_worker, x_snc_smart_urba_0.admin).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.u_completion_notes</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 12:55:05</sys_created_on>
+<sys_id>f3e2a434348d13107f44a44c1268c343</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.u_completion_notes</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_f3e2a434348d13107f44a44c1268c343</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 12:55:06</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.state"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.state"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for state in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.admin, x_snc_smart_urba_0.field_worker).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.state</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 12:54:09</sys_created_on>
+<sys_id>b7a2acf0348d13107f44a44c1268c3ab</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.state</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_b7a2acf0348d13107f44a44c1268c3ab</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 12:54:10</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.u_actual_end"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.u_actual_end"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for u_actual_end in x_snc_smart_urba_0_uscm_work_order, for users with role x_snc_smart_urba_0.admin.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.u_actual_end</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 12:52:57</sys_created_on>
+<sys_id>c68268f0348d13107f44a44c1268c3b1</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.u_actual_end</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_c68268f0348d13107f44a44c1268c3b1</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 12:52:58</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.u_actual_start"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.u_actual_start"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for u_actual_start in x_snc_smart_urba_0_uscm_work_order, for users with role x_snc_smart_urba_0.admin.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.u_actual_start</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 12:52:27</sys_created_on>
+<sys_id>cb6264f0348d13107f44a44c1268c3aa</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.u_actual_start</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_cb6264f0348d13107f44a44c1268c3aa</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 12:52:28</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.active"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.active"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for active in x_snc_smart_urba_0_uscm_work_order, for users with role x_snc_smart_urba_0.admin.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.active</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 12:51:53</sys_created_on>
+<sys_id>ba4260f0348d13107f44a44c1268c31b</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.active</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_ba4260f0348d13107f44a44c1268c31b</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 12:51:53</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.u_verification_notes"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.u_verification_notes"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for u_verification_notes in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.admin, x_snc_smart_urba_0.department_officer).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.u_verification_notes</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 12:50:54</sys_created_on>
+<sys_id>bff1e4b0348d13107f44a44c1268c354</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.u_verification_notes</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_bff1e4b0348d13107f44a44c1268c354</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 12:50:55</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.u_verification_status"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.u_verification_status"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for u_verification_status in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.admin, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.department_officer).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.u_verification_status</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 12:50:07</sys_created_on>
+<sys_id>12d1a0b0348d13107f44a44c1268c373</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.u_verification_status</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_12d1a0b0348d13107f44a44c1268c373</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 12:50:08</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.u_scheduled_end"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.u_scheduled_end"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for u_scheduled_end in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.admin).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.u_scheduled_end</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 12:49:21</sys_created_on>
+<sys_id>3f91a870348d13107f44a44c1268c3ec</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.u_scheduled_end</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_3f91a870348d13107f44a44c1268c3ec</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 12:49:22</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.u_scheduled_start"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.u_scheduled_start"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for u_scheduled_start in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.admin, x_snc_smart_urba_0.department_officer).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.u_scheduled_start</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 12:48:29</sys_created_on>
+<sys_id>9a712470348d13107f44a44c1268c366</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.u_scheduled_start</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_9a712470348d13107f44a44c1268c366</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 12:48:30</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.u_work_order_type"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.u_work_order_type"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for u_work_order_type in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.admin, x_snc_smart_urba_0.supervisor).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.u_work_order_type</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 12:47:44</sys_created_on>
+<sys_id>e141ac30348d13107f44a44c1268c34f</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.u_work_order_type</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_e141ac30348d13107f44a44c1268c34f</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 12:47:45</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.assigned_to"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.assigned_to"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for assigned_to in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.admin, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.department_officer).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.assigned_to</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 12:46:58</sys_created_on>
+<sys_id>1e112830348d13107f44a44c1268c385</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.assigned_to</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_1e112830348d13107f44a44c1268c385</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 12:46:59</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.assignment_group"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.assignment_group"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for assignment_group in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.admin, x_snc_smart_urba_0.department_officer).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.assignment_group</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 12:46:04</sys_created_on>
+<sys_id>34e06030348d13107f44a44c1268c39f</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.assignment_group</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_34e06030348d13107f44a44c1268c39f</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 12:46:05</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order.u_related_complaint"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order.u_related_complaint"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for u_related_complaint in x_snc_smart_urba_0_uscm_work_order, for users with roles (x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.admin).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order.u_related_complaint</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 12:44:36</sys_created_on>
+<sys_id>4640e4bc344d13107f44a44c1268c346</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order.u_related_complaint</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_4640e4bc344d13107f44a44c1268c346</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 12:44:37</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_uscm_work_order"/>
+<condition table="x_snc_smart_urba_0_uscm_work_order"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts Work Order deletion to authorized application administrators to preserve operational records and maintenance history.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_uscm_work_order</name>
+<operation display_value="delete">delete</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 13:06:16</sys_created_on>
+<sys_id>1eb5b243b47053107f440155239a45f9</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_uscm_work_order</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_1eb5b243b47053107f440155239a45f9</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 12:35:53</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.active"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.active"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for active in x_snc_smart_urba_0_urban_service_issue, for users with role x_snc_smart_urba_0.admin, and if the ACL script returns true.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.active</name>
+<operation display_value="write">write</operation>
+<script><![CDATA[
+answer = gs.hasRole('x_snc_smart_urba_0.admin');]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 11:34:59</sys_created_on>
+<sys_id>7490d0b4344913107f44a44c1268c35b</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.active</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_7490d0b4344913107f44a44c1268c35b</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 11:35:00</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.latitude"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.latitude"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for latitude in x_snc_smart_urba_0_urban_service_issue, for users with roles (x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.admin, x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.user), and if the ACL script returns true.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.latitude</name>
+<operation display_value="write">write</operation>
+<script><![CDATA[
+var scope = 'x_snc_smart_urba_0.';
+
+answer =
+    gs.hasRole(scope + 'admin') ||
+    gs.hasRole(scope + 'supervisor') ||
+    gs.hasRole(scope + 'department_officer') ||
+    (
+        gs.hasRole(scope + 'user') &&
+        current.isNewRecord()
+    );]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 11:31:55</sys_created_on>
+<sys_id>a3cf0c70344913107f44a44c1268c37a</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.latitude</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_a3cf0c70344913107f44a44c1268c37a</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 11:33:54</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.longitude"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.longitude"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for longitude in x_snc_smart_urba_0_urban_service_issue, for users with roles (x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.user, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.admin), and if the ACL script returns true.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.longitude</name>
+<operation display_value="write">write</operation>
+<script><![CDATA[
+var scope = 'x_snc_smart_urba_0.';
+
+answer =
+    gs.hasRole(scope + 'admin') ||
+    gs.hasRole(scope + 'supervisor') ||
+    gs.hasRole(scope + 'department_officer') ||
+    (
+        gs.hasRole(scope + 'user') &&
+        current.isNewRecord()
+    );]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 11:33:27</sys_created_on>
+<sys_id>1f1018f0344913107f44a44c1268c3cd</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.longitude</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_1f1018f0344913107f44a44c1268c3cd</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 11:33:29</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.street_landmark"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.street_landmark"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for street_landmark in x_snc_smart_urba_0_urban_service_issue, for users with roles (x_snc_smart_urba_0.admin, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.user, x_snc_smart_urba_0.department_officer), and if the ACL script returns true.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.street_landmark</name>
+<operation display_value="write">write</operation>
+<script><![CDATA[
+var scope = 'x_snc_smart_urba_0.';
+
+answer =
+    gs.hasRole(scope + 'admin') ||
+    gs.hasRole(scope + 'supervisor') ||
+    gs.hasRole(scope + 'department_officer') ||
+    (
+        gs.hasRole(scope + 'user') &&
+        current.isNewRecord()
+    );]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 11:30:35</sys_created_on>
+<sys_id>5d7f4cfc340913107f44a44c1268c3ab</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.street_landmark</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_5d7f4cfc340913107f44a44c1268c3ab</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 11:30:36</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.service_asset"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.service_asset"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for service_asset in x_snc_smart_urba_0_urban_service_issue, for users with roles (x_snc_smart_urba_0.admin, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.department_officer), and if the ACL script returns true.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.service_asset</name>
+<operation display_value="write">write</operation>
+<script><![CDATA[
+var scope = 'x_snc_smart_urba_0.';
+
+answer =
+    gs.hasRole(scope + 'admin') ||
+    gs.hasRole(scope + 'supervisor') ||
+    gs.hasRole(scope + 'department_officer');
+]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 11:29:00</sys_created_on>
+<sys_id>542f887c340913107f44a44c1268c35a</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.service_asset</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_542f887c340913107f44a44c1268c35a</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 11:29:01</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.service_area"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.service_area"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for service_area in x_snc_smart_urba_0_urban_service_issue, for users with roles (x_snc_smart_urba_0.user, x_snc_smart_urba_0.admin, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.department_officer), and if the ACL script returns true.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.service_area</name>
+<operation display_value="write">write</operation>
+<script><![CDATA[
+var scope = 'x_snc_smart_urba_0.';
+
+answer =
+    gs.hasRole(scope + 'admin') ||
+    gs.hasRole(scope + 'supervisor') ||
+    gs.hasRole(scope + 'department_officer') ||
+    (
+        gs.hasRole(scope + 'user') &&
+        current.isNewRecord()
+    );]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 11:27:39</sys_created_on>
+<sys_id>9cce08b8340913107f44a44c1268c357</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.service_area</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_9cce08b8340913107f44a44c1268c357</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 11:27:39</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.service_category"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.service_category"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for service_category in x_snc_smart_urba_0_urban_service_issue, for users with roles (x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.user, x_snc_smart_urba_0.admin, x_snc_smart_urba_0.department_officer).</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.service_category</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 11:20:37</sys_created_on>
+<sys_id>9d3d84b0340913107f44a44c1268c31c</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.service_category</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_9d3d84b0340913107f44a44c1268c31c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 11:20:38</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows authorized USCM users to modify urban service issue records based on their role, ownership, assignment and permitted field-level access.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<operation display_value="write">write</operation>
+<script><![CDATA[
+answer = false;
+
+var scope = 'x_snc_smart_urba_0.';
+var userId = gs.getUserID();
+var state = current.getValue('state');
+
+// Administrators retain full access
+if (gs.hasRole(scope + 'admin')) {
+
+    answer = true;
+
+}
+
+// Closed and cancelled complaints are read-only
+else if (!current.isNewRecord() &&
+         (state === '3' || state === '7')) {
+
+    answer = false;
+
+}
+
+// Supervisor access
+else if (gs.hasRole(scope + 'supervisor')) {
+
+    answer = true;
+
+}
+
+else {
+
+    // Department officer access
+    if (gs.hasRole(scope + 'department_officer')) {
+
+        var groupId = current.getValue('assignment_group');
+
+        if (groupId && gs.getUser().isMemberOf(groupId)) {
+            answer = true;
+        }
+    }
+
+    // Assigned field worker access
+    if (gs.hasRole(scope + 'field_worker') &&
+        current.getValue('assigned_to') == userId) {
+
+        answer = true;
+    }
+
+    // Citizen access during complaint creation
+    if (gs.hasRole(scope + 'user') &&
+        current.isNewRecord()) {
+
+        answer = true;
+    }
+}]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:35:12</sys_created_on>
+<sys_id>a24715f204b813107f4427299b27f045</sys_id>
+<sys_mod_count>5</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_a24715f204b813107f4427299b27f045</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 11:16:06</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_sensor_configuration"/>
+<condition table="x_snc_smart_urba_0_sensor_configuration"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows only USCM application administrators to delete sensor configuration records, protecting registered sensor mappings and threshold configurations against unauthorized removal.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_sensor_configuration</name>
+<operation display_value="delete">delete</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:02:33</sys_created_on>
+<sys_id>b9dafa0cc14513107f4425e1218cedfc</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_sensor_configuration</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_b9dafa0cc14513107f4425e1218cedfc</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:18:40</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_sensor_configuration"/>
+<condition table="x_snc_smart_urba_0_sensor_configuration"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows only USCM application administrators to modify existing sensor configurations, threshold values, asset mappings, measurement units and automatic complaint generation settings to prevent unauthorized configuration changes.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_sensor_configuration</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:02:33</sys_created_on>
+<sys_id>6ddafa0cc14513107f4425e1218cede6</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_sensor_configuration</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_6ddafa0cc14513107f4425e1218cede6</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:18:15</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_sensor_configuration"/>
+<condition table="x_snc_smart_urba_0_sensor_configuration"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows only USCM application administrators to register new sensors, associate them with service assets and define trusted threshold and automation settings.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_sensor_configuration</name>
+<operation display_value="create">create</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:02:32</sys_created_on>
+<sys_id>6ddafa0cc14513107f4425e1218ced9f</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_sensor_configuration</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_6ddafa0cc14513107f4425e1218ced9f</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:17:53</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_sensor_configuration"/>
+<condition table="x_snc_smart_urba_0_sensor_configuration"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows USCM application administrators and supervisors to view registered sensor configurations, associated service assets, threshold values and automation settings. Restricts direct read access for other application roles.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_sensor_configuration</name>
+<operation display_value="read">read</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 16:02:32</sys_created_on>
+<sys_id>2ddafa0cc14513107f4425e1218cedd0</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_sensor_configuration</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_2ddafa0cc14513107f4425e1218cedd0</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:17:14</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_sensor_reading"/>
+<condition table="x_snc_smart_urba_0_sensor_reading"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts deletion to administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<operation display_value="delete">delete</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:57:18</sys_created_on>
+<sys_id>32ef8c77d97c13107f44efbf13f04593</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_sensor_reading</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_32ef8c77d97c13107f44efbf13f04593</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 14:22:03</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_sensor_reading"/>
+<condition table="x_snc_smart_urba_0_sensor_reading"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts manual modification to administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:57:18</sys_created_on>
+<sys_id>2eef8c77d97c13107f44efbf13f0457c</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_sensor_reading</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_2eef8c77d97c13107f44efbf13f0457c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 14:21:23</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_sensor_reading"/>
+<condition table="x_snc_smart_urba_0_sensor_reading"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows administrators to manually create sensor readings.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<operation display_value="create">create</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:57:17</sys_created_on>
+<sys_id>e6ef8c77d97c13107f44efbf13f04534</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_sensor_reading</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_e6ef8c77d97c13107f44efbf13f04534</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 14:20:34</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_sensor_reading"/>
+<condition table="x_snc_smart_urba_0_sensor_reading"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows administrators and supervisors to monitor sensor readings.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_sensor_reading</name>
+<operation display_value="read">read</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 08:57:18</sys_created_on>
+<sys_id>eeef8c77d97c13107f44efbf13f04565</sys_id>
+<sys_mod_count>5</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_sensor_reading</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_eeef8c77d97c13107f44efbf13f04565</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 14:19:32</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.description"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.description"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for description in x_snc_smart_urba_0_urban_service_issue, for users with roles (x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.user, x_snc_smart_urba_0.admin), and if the ACL script returns true.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.description</name>
+<operation display_value="write">write</operation>
+<script><![CDATA[
+var scope = 'x_snc_smart_urba_0.';
+
+answer = gs.hasRole(scope + 'admin') ||
+         gs.hasRole(scope + 'supervisor') ||
+         gs.hasRole(scope + 'department_officer') ||
+         (gs.hasRole(scope + 'user') &&
+          current.isNewRecord());]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:16:51</sys_created_on>
+<sys_id>77987b2fd93413107f44efbf13f045a1</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.description</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_77987b2fd93413107f44efbf13f045a1</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 07:16:51</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.short_description"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.short_description"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allow write for short_description in x_snc_smart_urba_0_urban_service_issue, for users with roles (x_snc_smart_urba_0.department_officer, x_snc_smart_urba_0.supervisor, x_snc_smart_urba_0.user, x_snc_smart_urba_0.admin), and if the ACL script returns true.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.short_description</name>
+<operation display_value="write">write</operation>
+<script><![CDATA[
+var scope = 'x_snc_smart_urba_0.';
+
+answer = gs.hasRole(scope + 'admin') ||
+         gs.hasRole(scope + 'supervisor') ||
+         gs.hasRole(scope + 'department_officer') ||
+         (gs.hasRole(scope + 'user') &&
+          current.isNewRecord());
+]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-03 07:13:08</sys_created_on>
+<sys_id>81b7ffa7d93413107f44efbf13f0450d</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.short_description</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_81b7ffa7d93413107f44efbf13f0450d</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 07:15:17</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows authorized USCM users to read urban service issue records based on their role, ownership, assignment and departmental access permissions.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<operation display_value="read">read</operation>
+<script><![CDATA[
+answer = false;
+
+var scope = 'x_snc_smart_urba_0.';
+var userId = gs.getUserID();
+
+if (gs.hasRole(scope + 'admin') ||
+    gs.hasRole(scope + 'supervisor')) {
+
+    answer = true;
+
+} else {
+    if (gs.hasRole(scope + 'department_officer')) {
+        var groupId = current.getValue('assignment_group');
+        if (groupId && gs.getUser().isMemberOf(groupId))
+            answer = true;
+    }
+
+    if (gs.hasRole(scope + 'field_worker') &&
+        current.getValue('assigned_to') == userId) {
+        answer = true;
+    }
+
+    if (gs.hasRole(scope + 'user') &&
+        (current.isNewRecord() ||
+         current.getValue('citizen') == userId)) {
+        answer = true;
+    }
+}]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:35:12</sys_created_on>
+<sys_id>aa4715f204b813107f4427299b27f016</sys_id>
+<sys_mod_count>6</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_aa4715f204b813107f4427299b27f016</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-03 07:03:26</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.source"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.source"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of Source to authorized USCM application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.source</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:54:15</sys_created_on>
+<sys_id>cbc23e8bb43053107f440155239a4574</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.source</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_cbc23e8bb43053107f440155239a4574</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:54:15</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.verification_status"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.verification_status"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of Verification Status to authorized USCM application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.verification_status</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:53:22</sys_created_on>
+<sys_id>8292728bb43053107f440155239a45e6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.verification_status</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_8292728bb43053107f440155239a45e6</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:53:22</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.citizen_feedback"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.citizen_feedback"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of Citizen Feedback to authorized USCM application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.citizen_feedback</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:52:31</sys_created_on>
+<sys_id>f4623a4bb43053107f440155239a45cf</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.citizen_feedback</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_f4623a4bb43053107f440155239a45cf</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:52:31</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.citizen"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.citizen"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of Citizen to authorized USCM application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.citizen</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:51:38</sys_created_on>
+<sys_id>5922fe0bb43053107f440155239a45ec</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.citizen</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_5922fe0bb43053107f440155239a45ec</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:51:38</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.severity"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.severity"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of Severity to authorized USCM municipal staff and application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.severity</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:50:22</sys_created_on>
+<sys_id>5ce1360bb43053107f440155239a450a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.severity</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_5ce1360bb43053107f440155239a450a</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:50:22</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.urgency"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.urgency"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of Urgency to authorized USCM municipal staff and application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.urgency</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:49:17</sys_created_on>
+<sys_id>9da13ec7b43053107f440155239a4544</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.urgency</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_9da13ec7b43053107f440155239a4544</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:49:17</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.impact"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.impact"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of Impact to authorized USCM municipal staff and application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.impact</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:47:55</sys_created_on>
+<sys_id>a74132c7b43053107f440155239a45bb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.impact</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_a74132c7b43053107f440155239a45bb</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:47:55</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.priority"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.priority"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of Priority to authorized USCM municipal staff and application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.priority</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:46:44</sys_created_on>
+<sys_id>f6f07687b43053107f440155239a45eb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.priority</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_f6f07687b43053107f440155239a45eb</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:46:44</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.resolution_notes"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.resolution_notes"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of Resolution Notes to authorized USCM municipal staff and application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.resolution_notes</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:44:46</sys_created_on>
+<sys_id>a2803607b43053107f440155239a453c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.resolution_notes</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_a2803607b43053107f440155239a453c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:44:46</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.state"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.state"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of State to authorized USCM municipal staff and application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.state</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:43:11</sys_created_on>
+<sys_id>7ccf62cfb4fc13107f440155239a452b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.state</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_7ccf62cfb4fc13107f440155239a452b</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:43:11</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.assigned_to"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.assigned_to"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of Assigned To to authorized USCM municipal staff and application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.assigned_to</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:39:59</sys_created_on>
+<sys_id>026f6e0fb4fc13107f440155239a45a8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.assigned_to</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_026f6e0fb4fc13107f440155239a45a8</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:39:59</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.assignment_group"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.assignment_group"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of Assignment Group to authorized USCM municipal staff and application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.assignment_group</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:35:57</sys_created_on>
+<sys_id>9e7e2e87b4fc13107f440155239a458a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.assignment_group</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_9e7e2e87b4fc13107f440155239a458a</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:35:57</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.reopen_count"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.reopen_count"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of Reopen Count to authorized USCM application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.reopen_count</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:34:07</sys_created_on>
+<sys_id>6f2eae07b4fc13107f440155239a453e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.reopen_count</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_6f2eae07b4fc13107f440155239a453e</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:34:07</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.verified_at"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.verified_at"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of Verified At to authorized USCM application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.verified_at</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:33:01</sys_created_on>
+<sys_id>60fd6e83b4fc13107f440155239a45d6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.verified_at</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_60fd6e83b4fc13107f440155239a45d6</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:33:01</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.resolved_at"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.resolved_at"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of Resolved At to authorized USCM application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.resolved_at</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:31:57</sys_created_on>
+<sys_id>f2adee03b4fc13107f440155239a456c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.resolved_at</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_f2adee03b4fc13107f440155239a456c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:31:57</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.ai_summary"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.ai_summary"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of AI Summary to authorized USCM application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.ai_summary</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:30:51</sys_created_on>
+<sys_id>ff6da6cfb4bc13107f440155239a459f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.ai_summary</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_ff6da6cfb4bc13107f440155239a459f</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:30:51</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.ai_confidence"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.ai_confidence"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts modification of AI Confidence to authorized USCM application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.ai_confidence</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:29:54</sys_created_on>
+<sys_id>523d628fb4bc13107f440155239a4567</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.ai_confidence</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_523d628fb4bc13107f440155239a4567</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:29:54</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue.ai_status"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue.ai_status"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Restricts manual modification of AI Status to USCM application administrators.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue.ai_status</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-01 12:28:47</sys_created_on>
+<sys_id>2aebe287b4bc13107f440155239a45ec</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue.ai_status</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_2aebe287b4bc13107f440155239a45ec</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:28:47</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>true</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows authorized USCM citizens, department officers, supervisors and application administrators to create urban service issue records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<operation display_value="create">create</operation>
+<script><![CDATA[
+var scope = 'x_snc_smart_urba_0.';
+
+answer = gs.hasRole(scope + 'admin') ||
+         gs.hasRole(scope + 'supervisor') ||
+         gs.hasRole(scope + 'department_officer') ||
+         gs.hasRole(scope + 'user');
+]]></script>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:35:11</sys_created_on>
+<sys_id>1a47d1f204b813107f4427299b27f0b4</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_1a47d1f204b813107f4427299b27f0b4</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 12:16:58</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_urban_service_issue"/>
+<condition table="x_snc_smart_urba_0_urban_service_issue"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows USCM application administrators to delete urban service issue records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_urban_service_issue</name>
+<operation display_value="delete">delete</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:35:12</sys_created_on>
+<sys_id>a24715f204b813107f4427299b27f067</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_urban_service_issue</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_a24715f204b813107f4427299b27f067</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:56:40</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_asset"/>
+<condition table="x_snc_smart_urba_0_service_asset"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows USCM application administrators to delete service asset records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_asset</name>
+<operation display_value="delete">delete</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:07:47</sys_created_on>
+<sys_id>4d01593e04f413107f4427299b27f057</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_asset</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_4d01593e04f413107f4427299b27f057</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:50:15</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_asset"/>
+<condition table="x_snc_smart_urba_0_service_asset"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows USCM application administrators to modify service asset records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_asset</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:07:47</sys_created_on>
+<sys_id>0901593e04f413107f4427299b27f035</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_asset</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_0901593e04f413107f4427299b27f035</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:49:41</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_asset"/>
+<condition table="x_snc_smart_urba_0_service_asset"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows USCM application administrators to create service asset records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_asset</name>
+<operation display_value="create">create</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:07:46</sys_created_on>
+<sys_id>7c01193e04f413107f4427299b27f08c</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_asset</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_7c01193e04f413107f4427299b27f08c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:48:52</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_asset"/>
+<condition table="x_snc_smart_urba_0_service_asset"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows authorized USCM municipal staff to read service asset records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_asset</name>
+<operation display_value="read">read</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 11:07:47</sys_created_on>
+<sys_id>7401193e04f413107f4427299b27f0fa</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_asset</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_7401193e04f413107f4427299b27f0fa</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:47:56</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_area"/>
+<condition table="x_snc_smart_urba_0_service_area"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows USCM application administrators to delete service area and locality records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_area</name>
+<operation display_value="delete">delete</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:44:54</sys_created_on>
+<sys_id>f9cb01be047413107f4427299b27f04b</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_area</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_f9cb01be047413107f4427299b27f04b</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:46:02</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_area"/>
+<condition table="x_snc_smart_urba_0_service_area"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows USCM application administrators to modify service area and locality records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_area</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:44:54</sys_created_on>
+<sys_id>fdcb01be047413107f4427299b27f01c</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_area</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_fdcb01be047413107f4427299b27f01c</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:45:21</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_area"/>
+<condition table="x_snc_smart_urba_0_service_area"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows USCM application administrators to create service area and locality records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_area</name>
+<operation display_value="create">create</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:44:53</sys_created_on>
+<sys_id>adcbcd7e047413107f4427299b27f08b</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_area</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_adcbcd7e047413107f4427299b27f08b</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:44:49</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_area"/>
+<condition table="x_snc_smart_urba_0_service_area"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows authorized USCM citizens and municipal staff to read service area and locality records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_area</name>
+<operation display_value="read">read</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:44:53</sys_created_on>
+<sys_id>adcbcd7e047413107f4427299b27f0c8</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_area</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_adcbcd7e047413107f4427299b27f0c8</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:43:08</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_category"/>
+<condition table="x_snc_smart_urba_0_service_category"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows USCM application administrators to delete service category records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_category</name>
+<operation display_value="delete">delete</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:25:48</sys_created_on>
+<sys_id>0e674972043413107f4427299b27f0c4</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_category</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_0e674972043413107f4427299b27f0c4</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:40:50</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_category"/>
+<condition table="x_snc_smart_urba_0_service_category"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows USCM application administrators to modify existing service category records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_category</name>
+<operation display_value="write">write</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:25:48</sys_created_on>
+<sys_id>8a674972043413107f4427299b27f096</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_category</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_8a674972043413107f4427299b27f096</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:39:47</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_category"/>
+<condition table="x_snc_smart_urba_0_service_category"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows USCM application administrators to create service category records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_category</name>
+<operation display_value="create">create</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:25:46</sys_created_on>
+<sys_id>69670972043413107f4427299b27f0bf</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_category</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_69670972043413107f4427299b27f0bf</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:36:50</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+<sys_security_acl action="INSERT_OR_UPDATE">
+<active>true</active>
+<admin_overrides>true</admin_overrides>
+<advanced>false</advanced>
+<applies_to table="x_snc_smart_urba_0_service_category"/>
+<condition table="x_snc_smart_urba_0_service_category"/>
+<controlled_by_refs/>
+<decision_type>allow</decision_type>
+<description>Allows authorized USCM citizens and municipal staff to read service category records.</description>
+<local_or_existing>Existing</local_or_existing>
+<name>x_snc_smart_urba_0_service_category</name>
+<operation display_value="read">read</operation>
+<script/>
+<security_attribute display_value=""/>
+<sys_class_name>sys_security_acl</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-11-30 10:25:48</sys_created_on>
+<sys_id>4a674972043413107f4427299b27f036</sys_id>
+<sys_mod_count>8</sys_mod_count>
+<sys_name>x_snc_smart_urba_0_service_category</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_security_acl_4a674972043413107f4427299b27f036</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-01 11:35:18</sys_updated_on>
+<type display_value="record">record</type>
+</sys_security_acl>
+</unload>
