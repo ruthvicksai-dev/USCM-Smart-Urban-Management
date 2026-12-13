@@ -1,0 +1,668 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:05:59">
+<sysevent_email_action action="INSERT_OR_UPDATE">
+<action_insert>false</action_insert>
+<action_update>true</action_update>
+<active>true</active>
+<advanced_condition/>
+<affected_field_on_event/>
+<category display_value="Uncategorized" name="Uncategorized">c97d83137f4432005f58108c3ffa917a</category>
+<collection>x_snc_smart_urba_0_urban_service_issue</collection>
+<condition table="x_snc_smart_urba_0_urban_service_issue">source=citizen^citizenISNOTEMPTY^stateCHANGESTO13^EQ<item goto="false" or="false" field="source" endquery="false" value="citizen" operator="=" newquery="false"/>
+<item goto="false" or="false" field="citizen" endquery="false" value="" operator="ISNOTEMPTY" newquery="false"/>
+<item goto="false" or="false" field="state" endquery="false" value="13" operator="CHANGESTO" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</condition>
+<content_type>text/html</content_type>
+<default_digest>false</default_digest>
+<default_interval display_value=""/>
+<description/>
+<digest_from/>
+<digest_html/>
+<digest_reply_to/>
+<digest_separator_html><![CDATA[<p>&nbsp;</p>
+<hr>
+<p>&nbsp;</p>]]></digest_separator_html>
+<digest_separator_text><![CDATA[\n--------------------------------------------------------------------------------\n]]></digest_separator_text>
+<digest_subject/>
+<digest_template display_value=""/>
+<digest_text/>
+<digest_type>single</digest_type>
+<digestable>false</digestable>
+<enable_dynamic_translation>false</enable_dynamic_translation>
+<event_name>activate.life.cycle.migration</event_name>
+<event_parm_1>false</event_parm_1>
+<event_parm_2>false</event_parm_2>
+<exclude_delegates>false</exclude_delegates>
+<force_delivery>false</force_delivery>
+<from/>
+<generation_type>engine</generation_type>
+<importance/>
+<include_attachments>false</include_attachments>
+<item>event.parm1</item>
+<item_table/>
+<mandatory>false</mandatory>
+<message/>
+<message_html><![CDATA[<p>Dear Citizen,</p>
+<p>Your complaint ${number} is ready for your review.</p>
+<p><strong>Complaint:</strong> ${short_description}</p>
+<p><strong>Resolution summary:</strong> ${resolution_notes}</p>
+<p>Please review the work completed. If the issue has been resolved, accept the resolution. If the issue persists, reject the resolution and tell us what still needs attention.</p>
+<p><a href="https://sya-nov-9578-0003.lab.service-now.com/sp?id=uscm_my_complaints">Review and Verify Resolution</a></p>
+<p>Regards,<br>Smart Urban Corporation Management Team</p>]]></message_html>
+<message_list/>
+<message_text/>
+<name>USCM NOT05 - Verify resolution</name>
+<omit_watermark>false</omit_watermark>
+<order>100</order>
+<push_message_only>false</push_message_only>
+<recipient_fields>citizen</recipient_fields>
+<recipient_groups/>
+<recipient_users/>
+<reply_to/>
+<send_self>true</send_self>
+<sms_alternate/>
+<style display_value=""/>
+<subject>Please review the resolution of complaint ${number}</subject>
+<subscribable>false</subscribable>
+<sys_class_name>sysevent_email_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 03:58:34</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>01fa3851d48113107f44c638f3ceb523</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_name>USCM NOT05 - Verify resolution</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sysevent_email_action_01fa3851d48113107f44c638f3ceb523</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 07:27:08</sys_updated_on>
+<sys_version>2</sys_version>
+<template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
+<type>email</type>
+<weight>0</weight>
+</sysevent_email_action>
+<sysevent_email_action action="INSERT_OR_UPDATE">
+<action_insert>false</action_insert>
+<action_update>true</action_update>
+<active>true</active>
+<advanced_condition/>
+<affected_field_on_event/>
+<category display_value="Uncategorized" name="Uncategorized">c97d83137f4432005f58108c3ffa917a</category>
+<collection>x_snc_smart_urba_0_urban_service_issue</collection>
+<condition table="x_snc_smart_urba_0_urban_service_issue">source=citizen^citizenISNOTEMPTY^verification_statusCHANGESTOrejected^state=14^EQ<item goto="false" or="false" field="source" endquery="false" value="citizen" operator="=" newquery="false"/>
+<item goto="false" or="false" field="citizen" endquery="false" value="" operator="ISNOTEMPTY" newquery="false"/>
+<item goto="false" or="false" field="verification_status" endquery="false" value="rejected" operator="CHANGESTO" newquery="false"/>
+<item goto="false" or="false" field="state" endquery="false" value="14" operator="=" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</condition>
+<content_type>text/html</content_type>
+<default_digest>false</default_digest>
+<default_interval display_value=""/>
+<description/>
+<digest_from/>
+<digest_html/>
+<digest_reply_to/>
+<digest_separator_html><![CDATA[<p>&nbsp;</p>
+<hr>
+<p>&nbsp;</p>]]></digest_separator_html>
+<digest_separator_text><![CDATA[\n--------------------------------------------------------------------------------\n]]></digest_separator_text>
+<digest_subject/>
+<digest_template display_value=""/>
+<digest_text/>
+<digest_type>single</digest_type>
+<digestable>false</digestable>
+<enable_dynamic_translation>false</enable_dynamic_translation>
+<event_name>activate.life.cycle.migration</event_name>
+<event_parm_1>false</event_parm_1>
+<event_parm_2>false</event_parm_2>
+<exclude_delegates>false</exclude_delegates>
+<force_delivery>false</force_delivery>
+<from/>
+<generation_type>engine</generation_type>
+<importance/>
+<include_attachments>false</include_attachments>
+<item>event.parm1</item>
+<item_table/>
+<mandatory>false</mandatory>
+<message/>
+<message_html><![CDATA[<p>The citizen has rejected the resolution of complaint ${number}. The complaint has been reopened for review.</p>
+<p><strong>Complaint:</strong> ${short_description}<br><strong>Verified on:</strong> ${verified_at}</p>
+<p>Please review the citizen&rsquo;s feedback in the complaint record and coordinate the next assignment.</p>
+<p>Smart Urban Corporation Management Team</p>]]></message_html>
+<message_list/>
+<message_text/>
+<name>USCM NOT06B - Resolution rejected</name>
+<omit_watermark>false</omit_watermark>
+<order>100</order>
+<push_message_only>false</push_message_only>
+<recipient_fields>assigned_to,assigned_department_officer</recipient_fields>
+<recipient_groups/>
+<recipient_users/>
+<reply_to/>
+<send_self>true</send_self>
+<sms_alternate/>
+<style display_value=""/>
+<subject>Action required: complaint ${number} reopened</subject>
+<subscribable>false</subscribable>
+<sys_class_name>sysevent_email_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 04:08:05</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>36dc3055d48113107f44c638f3ceb5ef</sys_id>
+<sys_mod_count>2</sys_mod_count>
+<sys_name>USCM NOT06B - Resolution rejected</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sysevent_email_action_36dc3055d48113107f44c638f3ceb5ef</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 04:28:42</sys_updated_on>
+<sys_version>2</sys_version>
+<template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
+<type>email</type>
+<weight>0</weight>
+</sysevent_email_action>
+<sysevent_email_action action="INSERT_OR_UPDATE">
+<action_insert>true</action_insert>
+<action_update>true</action_update>
+<active>true</active>
+<advanced_condition/>
+<affected_field_on_event/>
+<category display_value="Uncategorized" name="Uncategorized">c97d83137f4432005f58108c3ffa917a</category>
+<collection>x_snc_smart_urba_0_uscm_work_order</collection>
+<condition table="x_snc_smart_urba_0_uscm_work_order">assigned_toVALCHANGES^assigned_toISNOTEMPTY^EQ<item goto="false" or="false" field="assigned_to" endquery="false" value="" operator="VALCHANGES" newquery="false"/>
+<item goto="false" or="false" field="assigned_to" endquery="false" value="" operator="ISNOTEMPTY" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</condition>
+<content_type>text/html</content_type>
+<default_digest>false</default_digest>
+<default_interval display_value=""/>
+<description/>
+<digest_from/>
+<digest_html/>
+<digest_reply_to/>
+<digest_separator_html><![CDATA[<p>&nbsp;</p>
+<hr>
+<p>&nbsp;</p>]]></digest_separator_html>
+<digest_separator_text><![CDATA[\n--------------------------------------------------------------------------------\n]]></digest_separator_text>
+<digest_subject/>
+<digest_template display_value=""/>
+<digest_text/>
+<digest_type>single</digest_type>
+<digestable>false</digestable>
+<enable_dynamic_translation>false</enable_dynamic_translation>
+<event_name>activate.life.cycle.migration</event_name>
+<event_parm_1>false</event_parm_1>
+<event_parm_2>false</event_parm_2>
+<exclude_delegates>false</exclude_delegates>
+<force_delivery>false</force_delivery>
+<from/>
+<generation_type>engine</generation_type>
+<importance/>
+<include_attachments>false</include_attachments>
+<item>event.parm1</item>
+<item_table/>
+<mandatory>false</mandatory>
+<message/>
+<message_html><![CDATA[<p>Dear ${assigned_to.first_name},</p>
+<p>Work order ${number} has been assigned to you. Please review the details below before starting work.</p>
+<p><strong>Work order: </strong>${number}<br><strong>Related complaint: </strong>${u_related_complaint.number}<br><strong>Work description: </strong>${short_description}<br><strong>Priority: </strong>${priority}</p>
+<p>Regards,<br>Smart Urban Corporation Management Team</p>]]></message_html>
+<message_list/>
+<message_text/>
+<name>USCM NOT04 - Work Order assignment</name>
+<omit_watermark>false</omit_watermark>
+<order>100</order>
+<push_message_only>false</push_message_only>
+<recipient_fields>assigned_to</recipient_fields>
+<recipient_groups/>
+<recipient_users/>
+<reply_to/>
+<send_self>true</send_self>
+<sms_alternate/>
+<style display_value=""/>
+<subject>Work order ${number} assigned to you</subject>
+<subscribable>false</subscribable>
+<sys_class_name>sysevent_email_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 03:46:00</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>3f877899d44113107f44c638f3ceb5d3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM NOT04 - Work Order assignment</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sysevent_email_action_3f877899d44113107f44c638f3ceb5d3</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 03:46:00</sys_updated_on>
+<sys_version>2</sys_version>
+<template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
+<type>email</type>
+<weight>0</weight>
+</sysevent_email_action>
+<sysevent_email_action action="INSERT_OR_UPDATE">
+<action_insert>true</action_insert>
+<action_update>true</action_update>
+<active>true</active>
+<advanced_condition/>
+<affected_field_on_event/>
+<category display_value="Uncategorized" name="Uncategorized">c97d83137f4432005f58108c3ffa917a</category>
+<collection>x_snc_smart_urba_0_urban_service_issue</collection>
+<condition table="x_snc_smart_urba_0_urban_service_issue">active=true^severityCHANGESTOcritical^EQ<item goto="false" or="false" field="active" endquery="false" value="true" operator="=" newquery="false"/>
+<item goto="false" or="false" field="severity" endquery="false" value="critical" operator="CHANGESTO" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</condition>
+<content_type>text/html</content_type>
+<default_digest>false</default_digest>
+<default_interval display_value=""/>
+<description/>
+<digest_from/>
+<digest_html/>
+<digest_reply_to/>
+<digest_separator_html><![CDATA[<p>&nbsp;</p>
+<hr>
+<p>&nbsp;</p>]]></digest_separator_html>
+<digest_separator_text><![CDATA[\n--------------------------------------------------------------------------------\n]]></digest_separator_text>
+<digest_subject/>
+<digest_template display_value=""/>
+<digest_text/>
+<digest_type>single</digest_type>
+<digestable>false</digestable>
+<enable_dynamic_translation>false</enable_dynamic_translation>
+<event_name>activate.life.cycle.migration</event_name>
+<event_parm_1>false</event_parm_1>
+<event_parm_2>false</event_parm_2>
+<exclude_delegates>false</exclude_delegates>
+<force_delivery>false</force_delivery>
+<from/>
+<generation_type>engine</generation_type>
+<importance/>
+<include_attachments>false</include_attachments>
+<item>event.parm1</item>
+<item_table/>
+<mandatory>false</mandatory>
+<message/>
+<message_html><![CDATA[<p>Dear Supervisor,</p>
+<p>Complaint ${number} requires your attention. Please review the issue and coordinate the response with the responsible department.</p>
+<p><strong>Complaint:</strong> ${short_description}<br><strong>Severity:</strong> ${severity}<br><strong>Current status: </strong>${state}<br><strong>Assignment group:</strong> ${assignment_group}</p>
+<p>Regards,<br>Smart Urban Corporation Management Team</p>]]></message_html>
+<message_list/>
+<message_text/>
+<name>NOT07A – Critical complaint escalation</name>
+<omit_watermark>false</omit_watermark>
+<order>100</order>
+<push_message_only>false</push_message_only>
+<recipient_fields/>
+<recipient_groups/>
+<recipient_users>29d67ec3b47053107f440155239a45de</recipient_users>
+<reply_to/>
+<send_self>true</send_self>
+<sms_alternate/>
+<style display_value=""/>
+<subject>Critical complaint ${number} requires attention</subject>
+<subscribable>false</subscribable>
+<sys_class_name>sysevent_email_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 04:40:28</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>64b3cd91d4c113107f44c638f3ceb563</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>NOT07A – Critical complaint escalation</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sysevent_email_action_64b3cd91d4c113107f44c638f3ceb563</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 04:40:28</sys_updated_on>
+<sys_version>2</sys_version>
+<template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
+<type>email</type>
+<weight>0</weight>
+</sysevent_email_action>
+<sysevent_email_action action="INSERT_OR_UPDATE">
+<action_insert>true</action_insert>
+<action_update>false</action_update>
+<active>true</active>
+<advanced_condition/>
+<affected_field_on_event/>
+<category display_value="Uncategorized" name="Uncategorized">c97d83137f4432005f58108c3ffa917a</category>
+<collection>x_snc_smart_urba_0_urban_service_issue</collection>
+<condition table="x_snc_smart_urba_0_urban_service_issue">source=citizen^citizenISNOTEMPTY^EQ<item goto="false" or="false" field="source" endquery="false" value="citizen" operator="=" newquery="false"/>
+<item goto="false" or="false" field="citizen" endquery="false" value="" operator="ISNOTEMPTY" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</condition>
+<content_type>text/html</content_type>
+<default_digest>false</default_digest>
+<default_interval display_value=""/>
+<description/>
+<digest_from/>
+<digest_html/>
+<digest_reply_to/>
+<digest_separator_html><![CDATA[<p>&nbsp;</p>
+<hr>
+<p>&nbsp;</p>]]></digest_separator_html>
+<digest_separator_text><![CDATA[\n--------------------------------------------------------------------------------\n]]></digest_separator_text>
+<digest_subject/>
+<digest_template display_value=""/>
+<digest_text/>
+<digest_type>single</digest_type>
+<digestable>false</digestable>
+<enable_dynamic_translation>false</enable_dynamic_translation>
+<event_name>activate.life.cycle.migration</event_name>
+<event_parm_1>false</event_parm_1>
+<event_parm_2>false</event_parm_2>
+<exclude_delegates>false</exclude_delegates>
+<force_delivery>false</force_delivery>
+<from/>
+<generation_type>engine</generation_type>
+<importance/>
+<include_attachments>false</include_attachments>
+<item>event.parm1</item>
+<item_table/>
+<mandatory>false</mandatory>
+<message/>
+<message_html><![CDATA[<p>Dear Citizen,</p>
+<p>Thank you for submitting your complaint to the Smart Urban Corporation Management team. We have received your complaint and recorded the following details.</p>
+<p><strong>Complaint number:</strong> <code dir="ltr">${number}</code><br><strong>Description:</strong> <code dir="ltr">${short_description}</code><br><strong>Submitted on:</strong> <code dir="ltr">${sys_created_on}</code><br><strong>Current status:</strong> <code dir="ltr">${state}</code></p>
+<p>Please keep your complaint number for future reference. You can track its progress through the citizen portal.</p>
+<p><a href="https://sya-nov-9578-0003.lab.service-now.com/sp?id=uscm_my_complaints">View my Complaints</a></p>
+<p>Regards,<br>Smart Urban Corporation Management Team</p>]]></message_html>
+<message_list/>
+<message_text/>
+<name>USCM NOT01 - Citizen complaint submissio</name>
+<omit_watermark>false</omit_watermark>
+<order>100</order>
+<push_message_only>false</push_message_only>
+<recipient_fields>citizen</recipient_fields>
+<recipient_groups/>
+<recipient_users/>
+<reply_to/>
+<send_self>true</send_self>
+<sms_alternate/>
+<style display_value=""/>
+<subject>Complaint ${number} received – Smart Urban Corporation Management</subject>
+<subscribable>false</subscribable>
+<sys_class_name>sysevent_email_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 03:40:02</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>6a64fc15d44113107f44c638f3ceb59b</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>USCM NOT01 - Citizen complaint submissio</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sysevent_email_action_6a64fc15d44113107f44c638f3ceb59b</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 05:08:08</sys_updated_on>
+<sys_version>2</sys_version>
+<template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
+<type>email</type>
+<weight>0</weight>
+</sysevent_email_action>
+<sysevent_email_action action="INSERT_OR_UPDATE">
+<action_insert>false</action_insert>
+<action_update>true</action_update>
+<active>true</active>
+<advanced_condition/>
+<affected_field_on_event/>
+<category display_value="Uncategorized" name="Uncategorized">c97d83137f4432005f58108c3ffa917a</category>
+<collection>x_snc_smart_urba_0_urban_service_issue</collection>
+<condition table="x_snc_smart_urba_0_urban_service_issue">source=citizen^citizenISNOTEMPTY^stateIN12,2,3,14,7^stateVALCHANGES^EQ<item goto="false" or="false" field="source" endquery="false" value="citizen" operator="=" newquery="false"/>
+<item goto="false" or="false" field="citizen" endquery="false" value="" operator="ISNOTEMPTY" newquery="false"/>
+<item goto="false" or="false" field="state" endquery="false" value="12,2,3,14,7" operator="IN" newquery="false"/>
+<item goto="false" or="false" field="state" endquery="false" value="" operator="VALCHANGES" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</condition>
+<content_type>text/html</content_type>
+<default_digest>false</default_digest>
+<default_interval display_value=""/>
+<description/>
+<digest_from/>
+<digest_html/>
+<digest_reply_to/>
+<digest_separator_html><![CDATA[<p>&nbsp;</p>
+<hr>
+<p>&nbsp;</p>]]></digest_separator_html>
+<digest_separator_text><![CDATA[\n--------------------------------------------------------------------------------\n]]></digest_separator_text>
+<digest_subject/>
+<digest_template display_value=""/>
+<digest_text/>
+<digest_type>single</digest_type>
+<digestable>false</digestable>
+<enable_dynamic_translation>false</enable_dynamic_translation>
+<event_name>activate.life.cycle.migration</event_name>
+<event_parm_1>false</event_parm_1>
+<event_parm_2>false</event_parm_2>
+<exclude_delegates>false</exclude_delegates>
+<force_delivery>false</force_delivery>
+<from/>
+<generation_type>engine</generation_type>
+<importance/>
+<include_attachments>false</include_attachments>
+<item>event.parm1</item>
+<item_table/>
+<mandatory>false</mandatory>
+<message/>
+<message_html><![CDATA[<p>Dear Citizen,</p>
+<p>The status of your complaint ${number} has changed to ${state}.</p>
+<p>Complaint: ${short_description}<br>Updated on: ${sys_updated_on}</p>
+<p>You can view the latest details in the citizen portal.</p>
+<p><a href="https://sya-nov-9578-0003.lab.service-now.com/sp?id=uscm_my_complaints">View my complaints</a></p>
+<p>Regards,<br>Smart Urban Corporation Management Team</p>]]></message_html>
+<message_list/>
+<message_text/>
+<name>USCM NOT03 - Citizen status update</name>
+<omit_watermark>false</omit_watermark>
+<order>100</order>
+<push_message_only>false</push_message_only>
+<recipient_fields>citizen</recipient_fields>
+<recipient_groups/>
+<recipient_users/>
+<reply_to/>
+<send_self>true</send_self>
+<sms_alternate/>
+<style display_value=""/>
+<subject>Complaint ${number}: ${state}</subject>
+<subscribable>false</subscribable>
+<sys_class_name>sysevent_email_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 03:53:50</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>7c797c5dd44113107f44c638f3ceb5e4</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_name>USCM NOT03 - Citizen status update</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sysevent_email_action_7c797c5dd44113107f44c638f3ceb5e4</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 03:55:43</sys_updated_on>
+<sys_version>2</sys_version>
+<template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
+<type>email</type>
+<weight>0</weight>
+</sysevent_email_action>
+<sysevent_email_action action="INSERT_OR_UPDATE">
+<action_insert>true</action_insert>
+<action_update>true</action_update>
+<active>true</active>
+<advanced_condition/>
+<affected_field_on_event/>
+<category display_value="Uncategorized" name="Uncategorized">c97d83137f4432005f58108c3ffa917a</category>
+<collection>x_snc_smart_urba_0_urban_service_issue</collection>
+<condition table="x_snc_smart_urba_0_urban_service_issue">active=true^severity=critical^assigned_department_officerISNOTEMPTY^severityCHANGESTOcritical^ORassigned_department_officerVALCHANGES^EQ<item goto="false" or="false" field="active" endquery="false" value="true" operator="=" newquery="false"/>
+<item goto="false" or="false" field="severity" endquery="false" value="critical" operator="=" newquery="false"/>
+<item goto="false" or="false" field="assigned_department_officer" endquery="false" value="" operator="ISNOTEMPTY" newquery="false"/>
+<item goto="false" or="false" field="severity" endquery="false" value="critical" operator="CHANGESTO" newquery="false"/>
+<item goto="false" or="true" field="assigned_department_officer" endquery="false" value="" operator="VALCHANGES" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</condition>
+<content_type>text/html</content_type>
+<default_digest>false</default_digest>
+<default_interval display_value=""/>
+<description/>
+<digest_from/>
+<digest_html/>
+<digest_reply_to/>
+<digest_separator_html><![CDATA[<p>&nbsp;</p>
+<hr>
+<p>&nbsp;</p>]]></digest_separator_html>
+<digest_separator_text><![CDATA[\n--------------------------------------------------------------------------------\n]]></digest_separator_text>
+<digest_subject/>
+<digest_template display_value=""/>
+<digest_text/>
+<digest_type>single</digest_type>
+<digestable>false</digestable>
+<enable_dynamic_translation>false</enable_dynamic_translation>
+<event_name>activate.life.cycle.migration</event_name>
+<event_parm_1>false</event_parm_1>
+<event_parm_2>false</event_parm_2>
+<exclude_delegates>false</exclude_delegates>
+<force_delivery>false</force_delivery>
+<from/>
+<generation_type>engine</generation_type>
+<importance/>
+<include_attachments>false</include_attachments>
+<item>event.parm1</item>
+<item_table/>
+<mandatory>false</mandatory>
+<message/>
+<message_html><![CDATA[<p>Dear Department Officer,</p>
+<p>You are the responsible officer for critical complaint ${number}. Please review the complaint and coordinate the response with the assigned team.</p>
+<p><strong>Complaint:</strong> ${short_description}<br><strong>Severity:</strong> ${severity}<br><strong>Current status: </strong>${state}<br><strong>Assignment group:</strong> ${assignment_group}</p>
+<p>Regards,<br>Smart Urban Corporation Management Team</p>]]></message_html>
+<message_list/>
+<message_text/>
+<name>USCM NOT07B - Critical officer alert</name>
+<omit_watermark>false</omit_watermark>
+<order>100</order>
+<push_message_only>false</push_message_only>
+<recipient_fields>assigned_department_officer</recipient_fields>
+<recipient_groups/>
+<recipient_users/>
+<reply_to/>
+<send_self>true</send_self>
+<sms_alternate/>
+<style display_value=""/>
+<subject>Critical complaint ${number} requires your review</subject>
+<subscribable>false</subscribable>
+<sys_class_name>sysevent_email_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 04:43:10</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>8e25855dd48113107f44c638f3ceb5b6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM NOT07B - Critical officer alert</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sysevent_email_action_8e25855dd48113107f44c638f3ceb5b6</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 04:43:10</sys_updated_on>
+<sys_version>2</sys_version>
+<template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
+<type>email</type>
+<weight>0</weight>
+</sysevent_email_action>
+<sysevent_email_action action="INSERT_OR_UPDATE">
+<action_insert>false</action_insert>
+<action_update>true</action_update>
+<active>true</active>
+<advanced_condition/>
+<affected_field_on_event/>
+<category display_value="Uncategorized" name="Uncategorized">c97d83137f4432005f58108c3ffa917a</category>
+<collection>x_snc_smart_urba_0_urban_service_issue</collection>
+<condition table="x_snc_smart_urba_0_urban_service_issue">source=citizen^citizenISNOTEMPTY^verification_statusCHANGESTOaccepted^state=3^EQ<item goto="false" or="false" field="source" endquery="false" value="citizen" operator="=" newquery="false"/>
+<item goto="false" or="false" field="citizen" endquery="false" value="" operator="ISNOTEMPTY" newquery="false"/>
+<item goto="false" or="false" field="verification_status" endquery="false" value="accepted" operator="CHANGESTO" newquery="false"/>
+<item goto="false" or="false" field="state" endquery="false" value="3" operator="=" newquery="false"/>
+<item goto="false" or="false" field="" endquery="true" value="" operator="=" newquery="false"/>
+</condition>
+<content_type>text/html</content_type>
+<default_digest>false</default_digest>
+<default_interval display_value=""/>
+<description/>
+<digest_from/>
+<digest_html/>
+<digest_reply_to/>
+<digest_separator_html><![CDATA[<p>&nbsp;</p>
+<hr>
+<p>&nbsp;</p>]]></digest_separator_html>
+<digest_separator_text><![CDATA[\n--------------------------------------------------------------------------------\n]]></digest_separator_text>
+<digest_subject/>
+<digest_template display_value=""/>
+<digest_text/>
+<digest_type>single</digest_type>
+<digestable>false</digestable>
+<enable_dynamic_translation>false</enable_dynamic_translation>
+<event_name>activate.life.cycle.migration</event_name>
+<event_parm_1>false</event_parm_1>
+<event_parm_2>false</event_parm_2>
+<exclude_delegates>false</exclude_delegates>
+<force_delivery>false</force_delivery>
+<from/>
+<generation_type>engine</generation_type>
+<importance/>
+<include_attachments>false</include_attachments>
+<item>event.parm1</item>
+<item_table/>
+<mandatory>false</mandatory>
+<message/>
+<message_html><![CDATA[<p>The citizen has accepted the resolution of complaint ${number}. The complaint is now closed.</p>
+<p>Complaint: ${short_description}<br>Verified on: ${verified_at}</p>
+<p>Thank you for your work on this complaint.</p>
+<p>Smart Urban Corporation Management Team</p>]]></message_html>
+<message_list/>
+<message_text/>
+<name>USCM NOT06A - Resolution accepted</name>
+<omit_watermark>false</omit_watermark>
+<order>100</order>
+<push_message_only>false</push_message_only>
+<recipient_fields>assigned_to</recipient_fields>
+<recipient_groups/>
+<recipient_users/>
+<reply_to/>
+<send_self>true</send_self>
+<sms_alternate/>
+<style display_value=""/>
+<subject>Citizen accepted the resolution of complaint ${number}</subject>
+<subscribable>false</subscribable>
+<sys_class_name>sysevent_email_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-08 04:04:24</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>ba9b7891d48113107f44c638f3ceb5b2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM NOT06A - Resolution accepted</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sysevent_email_action_ba9b7891d48113107f44c638f3ceb5b2</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-08 04:04:24</sys_updated_on>
+<sys_version>2</sys_version>
+<template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
+<type>email</type>
+<weight>0</weight>
+</sysevent_email_action>
+</unload>
