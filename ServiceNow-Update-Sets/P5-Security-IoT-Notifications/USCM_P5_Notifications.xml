@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-12-12 16:03:17">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<application_name>Smart Urban Corporation Management</application_name>
+<application_scope>x_snc_smart_urba_0</application_scope>
+<application_version>1.0.0</application_version>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description>Person 5 – Notification Management for Smart Urban Corporation Management (USCM).
+
+Implemented eight automated email notifications covering citizen complaint submission, complaint status updates, field worker work order assignment, citizen resolution verification, resolution acceptance, resolution rejection, critical complaint escalation to supervisors, and critical complaint alerts to assigned department officers.
+
+Configured notification trigger conditions, dynamic recipients, complaint and work order details, email templates, and citizen portal tracking and verification hyperlinks.
+
+Completed core complaint lifecycle notification testing and XML configuration validation. Verified eight unique active notification definitions with no duplicate Customer Updates.
+
+Pending final integration testing of critical complaint escalation, IoT-generated complaint notifications, department officer recipients, and external email delivery.</description>
+<inserted/>
+<name>USCM_P5_Notifications</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>287330d1d44113107f44c638f3ceb529</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:03:16</sys_created_on>
+<sys_id>1eb7487afc0953107f4408bfc0cf3d6a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:03:16</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>sysevent_email_action_ba9b7891d48113107f44c638f3ceb5b2</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sysevent_email_action"&gt;&lt;sysevent_email_action action="INSERT_OR_UPDATE"&gt;&lt;action_insert&gt;false&lt;/action_insert&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;advanced_condition/&gt;&lt;affected_field_on_event/&gt;&lt;category display_value="Uncategorized" name="Uncategorized"&gt;c97d83137f4432005f58108c3ffa917a&lt;/category&gt;&lt;collection&gt;x_snc_smart_urba_0_urban_service_issue&lt;/collection&gt;&lt;condition table="x_snc_smart_urba_0_urban_service_issue"&gt;source=citizen^citizenISNOTEMPTY^verification_statusCHANGESTOaccepted^state=3^EQ&lt;item display_value="Citizen" endquery="false" field="source" goto="false" newquery="false" operator="=" or="false" value="citizen"/&gt;&lt;item endquery="false" field="citizen" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/&gt;&lt;item display_value="Accepted" endquery="false" field="verification_status" goto="false" newquery="false" operator="CHANGESTO" or="false" value="accepted"/&gt;&lt;item display_value="Closed" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="3"/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/condition&gt;&lt;content_type&gt;text/html&lt;/content_type&gt;&lt;default_digest&gt;false&lt;/default_digest&gt;&lt;default_interval/&gt;&lt;description/&gt;&lt;digest_from/&gt;&lt;digest_html/&gt;&lt;digest_reply_to/&gt;&lt;digest_separator_html&gt;&lt;![CDATA[&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;]]&gt;&lt;/digest_separator_html&gt;&lt;digest_separator_text&gt;&lt;![CDATA[\n--------------------------------------------------------------------------------\n]]&gt;&lt;/digest_separator_text&gt;&lt;digest_subject/&gt;&lt;digest_template/&gt;&lt;digest_text/&gt;&lt;digest_type&gt;single&lt;/digest_type&gt;&lt;digestable&gt;false&lt;/digestable&gt;&lt;enable_dynamic_translation&gt;false&lt;/enable_dynamic_translation&gt;&lt;event_name&gt;activate.life.cycle.migration&lt;/event_name&gt;&lt;event_parm_1&gt;false&lt;/event_parm_1&gt;&lt;event_parm_2&gt;false&lt;/event_parm_2&gt;&lt;exclude_delegates&gt;false&lt;/exclude_delegates&gt;&lt;force_delivery&gt;false&lt;/force_delivery&gt;&lt;from/&gt;&lt;generation_type&gt;engine&lt;/generation_type&gt;&lt;importance/&gt;&lt;include_attachments&gt;false&lt;/include_attachments&gt;&lt;item&gt;event.parm1&lt;/item&gt;&lt;item_table/&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;message/&gt;&lt;message_html&gt;&lt;![CDATA[&lt;p&gt;The citizen has accepted the resolution of complaint ${number}. The complaint is now closed.&lt;/p&gt;
+&lt;p&gt;Complaint: ${short_description}&lt;br&gt;Verified on: ${verified_at}&lt;/p&gt;
+&lt;p&gt;Thank you for your work on this complaint.&lt;/p&gt;
+&lt;p&gt;Smart Urban Corporation Management Team&lt;/p&gt;]]&gt;&lt;/message_html&gt;&lt;message_list/&gt;&lt;message_text/&gt;&lt;name&gt;USCM NOT06A - Resolution accepted&lt;/name&gt;&lt;omit_watermark&gt;false&lt;/omit_watermark&gt;&lt;order&gt;100&lt;/order&gt;&lt;push_message_only&gt;false&lt;/push_message_only&gt;&lt;recipient_fields&gt;assigned_to&lt;/recipient_fields&gt;&lt;recipient_groups/&gt;&lt;recipient_users/&gt;&lt;reply_to/&gt;&lt;send_self&gt;true&lt;/send_self&gt;&lt;sms_alternate/&gt;&lt;style/&gt;&lt;subject&gt;Citizen accepted the resolution of complaint ${number}&lt;/subject&gt;&lt;subscribable&gt;false&lt;/subscribable&gt;&lt;sys_class_name&gt;sysevent_email_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-08 04:04:24&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;ba9b7891d48113107f44c638f3ceb5b2&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;USCM NOT06A - Resolution accepted&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;sysevent_email_action_ba9b7891d48113107f44c638f3ceb5b2&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-08 04:04:24&lt;/sys_updated_on&gt;&lt;sys_version&gt;2&lt;/sys_version&gt;&lt;template display_value="Unsubscribe and Preferences"&gt;7ed0481f3b0b2200c869c2c703efc487&lt;/template&gt;&lt;type&gt;email&lt;/type&gt;&lt;weight&gt;0&lt;/weight&gt;&lt;/sysevent_email_action&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1830863606</payload_hash>
+<remote_update_set display_value="USCM_P5_Notifications">1eb7487afc0953107f4408bfc0cf3d6a</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:03:16</sys_created_on>
+<sys_id>52b7487afc0953107f4408bfc0cf3d6b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a253d2f7d50000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:03:16</sys_updated_on>
+<table>x_snc_smart_urba_0_urban_service_issue</table>
+<target_name>USCM NOT06A - Resolution accepted</target_name>
+<type>Notification</type>
+<update_domain>global</update_domain>
+<update_guid>49dc3055528113100de7836bc90017a2</update_guid>
+<update_guid_history>49dc3055528113100de7836bc90017a2:1830863606</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>sysevent_email_action_6a64fc15d44113107f44c638f3ceb59b</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sysevent_email_action"&gt;&lt;sysevent_email_action action="INSERT_OR_UPDATE"&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_update&gt;false&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;advanced_condition/&gt;&lt;affected_field_on_event/&gt;&lt;category display_value="Uncategorized" name="Uncategorized"&gt;c97d83137f4432005f58108c3ffa917a&lt;/category&gt;&lt;collection&gt;x_snc_smart_urba_0_urban_service_issue&lt;/collection&gt;&lt;condition table="x_snc_smart_urba_0_urban_service_issue"&gt;source=citizen^citizenISNOTEMPTY^EQ&lt;item display_value="Citizen" endquery="false" field="source" goto="false" newquery="false" operator="=" or="false" value="citizen"/&gt;&lt;item endquery="false" field="citizen" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/condition&gt;&lt;content_type&gt;text/html&lt;/content_type&gt;&lt;default_digest&gt;false&lt;/default_digest&gt;&lt;default_interval/&gt;&lt;description/&gt;&lt;digest_from/&gt;&lt;digest_html/&gt;&lt;digest_reply_to/&gt;&lt;digest_separator_html&gt;&lt;![CDATA[&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;]]&gt;&lt;/digest_separator_html&gt;&lt;digest_separator_text&gt;&lt;![CDATA[\n--------------------------------------------------------------------------------\n]]&gt;&lt;/digest_separator_text&gt;&lt;digest_subject/&gt;&lt;digest_template/&gt;&lt;digest_text/&gt;&lt;digest_type&gt;single&lt;/digest_type&gt;&lt;digestable&gt;false&lt;/digestable&gt;&lt;enable_dynamic_translation&gt;false&lt;/enable_dynamic_translation&gt;&lt;event_name&gt;activate.life.cycle.migration&lt;/event_name&gt;&lt;event_parm_1&gt;false&lt;/event_parm_1&gt;&lt;event_parm_2&gt;false&lt;/event_parm_2&gt;&lt;exclude_delegates&gt;false&lt;/exclude_delegates&gt;&lt;force_delivery&gt;false&lt;/force_delivery&gt;&lt;from/&gt;&lt;generation_type&gt;engine&lt;/generation_type&gt;&lt;importance/&gt;&lt;include_attachments&gt;false&lt;/include_attachments&gt;&lt;item&gt;event.parm1&lt;/item&gt;&lt;item_table/&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;message/&gt;&lt;message_html&gt;&lt;![CDATA[&lt;p&gt;Dear Citizen,&lt;/p&gt;
+&lt;p&gt;Thank you for submitting your complaint to the Smart Urban Corporation Management team. We have received your complaint and recorded the following details.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Complaint number:&lt;/strong&gt; &lt;code dir="ltr"&gt;${number}&lt;/code&gt;&lt;br&gt;&lt;strong&gt;Description:&lt;/strong&gt; &lt;code dir="ltr"&gt;${short_description}&lt;/code&gt;&lt;br&gt;&lt;strong&gt;Submitted on:&lt;/strong&gt; &lt;code dir="ltr"&gt;${sys_created_on}&lt;/code&gt;&lt;br&gt;&lt;strong&gt;Current status:&lt;/strong&gt; &lt;code dir="ltr"&gt;${state}&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Please keep your complaint number for future reference. You can track its progress through the citizen portal.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://sya-nov-9578-0003.lab.service-now.com/sp?id=uscm_my_complaints"&gt;View my Complaints&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Regards,&lt;br&gt;Smart Urban Corporation Management Team&lt;/p&gt;]]&gt;&lt;/message_html&gt;&lt;message_list/&gt;&lt;message_text/&gt;&lt;name&gt;USCM NOT01 - Citizen complaint submissio&lt;/name&gt;&lt;omit_watermark&gt;false&lt;/omit_watermark&gt;&lt;order&gt;100&lt;/order&gt;&lt;push_message_only&gt;false&lt;/push_message_only&gt;&lt;recipient_fields&gt;citizen&lt;/recipient_fields&gt;&lt;recipient_groups/&gt;&lt;recipient_users/&gt;&lt;reply_to/&gt;&lt;send_self&gt;true&lt;/send_self&gt;&lt;sms_alternate/&gt;&lt;style/&gt;&lt;subject&gt;Complaint ${number} received – Smart Urban Corporation Management&lt;/subject&gt;&lt;subscribable&gt;false&lt;/subscribable&gt;&lt;sys_class_name&gt;sysevent_email_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-08 03:40:02&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;6a64fc15d44113107f44c638f3ceb59b&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;USCM NOT01 - Citizen complaint submissio&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;sysevent_email_action_6a64fc15d44113107f44c638f3ceb59b&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-08 05:08:08&lt;/sys_updated_on&gt;&lt;sys_version&gt;2&lt;/sys_version&gt;&lt;template display_value="Unsubscribe and Preferences"&gt;7ed0481f3b0b2200c869c2c703efc487&lt;/template&gt;&lt;type&gt;email&lt;/type&gt;&lt;weight&gt;0&lt;/weight&gt;&lt;/sysevent_email_action&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1154725129</payload_hash>
+<remote_update_set display_value="USCM_P5_Notifications">1eb7487afc0953107f4408bfc0cf3d6a</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:03:16</sys_created_on>
+<sys_id>56b7487afc0953107f4408bfc0cf3d6b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2540d526c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:03:16</sys_updated_on>
+<table>x_snc_smart_urba_0_urban_service_issue</table>
+<target_name>USCM NOT01 - Citizen complaint submissio</target_name>
+<type>Notification</type>
+<update_domain>global</update_domain>
+<update_guid>726bc9919405131066c4003eb457bfdf</update_guid>
+<update_guid_history>726bc9919405131066c4003eb457bfdf:1154725129,50473499ef4113102ad4a9404028637a:1083615516</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>sysevent_email_action_3f877899d44113107f44c638f3ceb5d3</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sysevent_email_action"&gt;&lt;sysevent_email_action action="INSERT_OR_UPDATE"&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;advanced_condition/&gt;&lt;affected_field_on_event/&gt;&lt;category display_value="Uncategorized" name="Uncategorized"&gt;c97d83137f4432005f58108c3ffa917a&lt;/category&gt;&lt;collection&gt;x_snc_smart_urba_0_uscm_work_order&lt;/collection&gt;&lt;condition table="x_snc_smart_urba_0_uscm_work_order"&gt;assigned_toVALCHANGES^assigned_toISNOTEMPTY^EQ&lt;item endquery="false" field="assigned_to" goto="false" newquery="false" operator="VALCHANGES" or="false" value=""/&gt;&lt;item endquery="false" field="assigned_to" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/condition&gt;&lt;content_type&gt;text/html&lt;/content_type&gt;&lt;default_digest&gt;false&lt;/default_digest&gt;&lt;default_interval/&gt;&lt;description/&gt;&lt;digest_from/&gt;&lt;digest_html/&gt;&lt;digest_reply_to/&gt;&lt;digest_separator_html&gt;&lt;![CDATA[&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;]]&gt;&lt;/digest_separator_html&gt;&lt;digest_separator_text&gt;&lt;![CDATA[\n--------------------------------------------------------------------------------\n]]&gt;&lt;/digest_separator_text&gt;&lt;digest_subject/&gt;&lt;digest_template/&gt;&lt;digest_text/&gt;&lt;digest_type&gt;single&lt;/digest_type&gt;&lt;digestable&gt;false&lt;/digestable&gt;&lt;enable_dynamic_translation&gt;false&lt;/enable_dynamic_translation&gt;&lt;event_name&gt;activate.life.cycle.migration&lt;/event_name&gt;&lt;event_parm_1&gt;false&lt;/event_parm_1&gt;&lt;event_parm_2&gt;false&lt;/event_parm_2&gt;&lt;exclude_delegates&gt;false&lt;/exclude_delegates&gt;&lt;force_delivery&gt;false&lt;/force_delivery&gt;&lt;from/&gt;&lt;generation_type&gt;engine&lt;/generation_type&gt;&lt;importance/&gt;&lt;include_attachments&gt;false&lt;/include_attachments&gt;&lt;item&gt;event.parm1&lt;/item&gt;&lt;item_table/&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;message/&gt;&lt;message_html&gt;&lt;![CDATA[&lt;p&gt;Dear ${assigned_to.first_name},&lt;/p&gt;
+&lt;p&gt;Work order ${number} has been assigned to you. Please review the details below before starting work.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Work order: &lt;/strong&gt;${number}&lt;br&gt;&lt;strong&gt;Related complaint: &lt;/strong&gt;${u_related_complaint.number}&lt;br&gt;&lt;strong&gt;Work description: &lt;/strong&gt;${short_description}&lt;br&gt;&lt;strong&gt;Priority: &lt;/strong&gt;${priority}&lt;/p&gt;
+&lt;p&gt;Regards,&lt;br&gt;Smart Urban Corporation Management Team&lt;/p&gt;]]&gt;&lt;/message_html&gt;&lt;message_list/&gt;&lt;message_text/&gt;&lt;name&gt;USCM NOT04 - Work Order assignment&lt;/name&gt;&lt;omit_watermark&gt;false&lt;/omit_watermark&gt;&lt;order&gt;100&lt;/order&gt;&lt;push_message_only&gt;false&lt;/push_message_only&gt;&lt;recipient_fields&gt;assigned_to&lt;/recipient_fields&gt;&lt;recipient_groups/&gt;&lt;recipient_users/&gt;&lt;reply_to/&gt;&lt;send_self&gt;true&lt;/send_self&gt;&lt;sms_alternate/&gt;&lt;style/&gt;&lt;subject&gt;Work order ${number} assigned to you&lt;/subject&gt;&lt;subscribable&gt;false&lt;/subscribable&gt;&lt;sys_class_name&gt;sysevent_email_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-08 03:46:00&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;3f877899d44113107f44c638f3ceb5d3&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;USCM NOT04 - Work Order assignment&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;sysevent_email_action_3f877899d44113107f44c638f3ceb5d3&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-08 03:46:00&lt;/sys_updated_on&gt;&lt;sys_version&gt;2&lt;/sys_version&gt;&lt;template display_value="Unsubscribe and Preferences"&gt;7ed0481f3b0b2200c869c2c703efc487&lt;/template&gt;&lt;type&gt;email&lt;/type&gt;&lt;weight&gt;0&lt;/weight&gt;&lt;/sysevent_email_action&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1452350631</payload_hash>
+<remote_update_set display_value="USCM_P5_Notifications">1eb7487afc0953107f4408bfc0cf3d6a</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:03:16</sys_created_on>
+<sys_id>5ab7487afc0953107f4408bfc0cf3d6b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a253c2208c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:03:16</sys_updated_on>
+<table>x_snc_smart_urba_0_uscm_work_order</table>
+<target_name>USCM NOT04 - Work Order assignment</target_name>
+<type>Notification</type>
+<update_domain>global</update_domain>
+<update_guid>2798f41dd341131002a36ed3df4d5509</update_guid>
+<update_guid_history>2798f41dd341131002a36ed3df4d5509:1452350631</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>sysevent_email_action_7c797c5dd44113107f44c638f3ceb5e4</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sysevent_email_action"&gt;&lt;sysevent_email_action action="INSERT_OR_UPDATE"&gt;&lt;action_insert&gt;false&lt;/action_insert&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;advanced_condition/&gt;&lt;affected_field_on_event/&gt;&lt;category display_value="Uncategorized" name="Uncategorized"&gt;c97d83137f4432005f58108c3ffa917a&lt;/category&gt;&lt;collection&gt;x_snc_smart_urba_0_urban_service_issue&lt;/collection&gt;&lt;condition table="x_snc_smart_urba_0_urban_service_issue"&gt;source=citizen^citizenISNOTEMPTY^stateIN12,2,3,14,7^stateVALCHANGES^EQ&lt;item display_value="Citizen" endquery="false" field="source" goto="false" newquery="false" operator="=" or="false" value="citizen"/&gt;&lt;item endquery="false" field="citizen" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/&gt;&lt;item display_value="12,2,3,14,7" endquery="false" field="state" goto="false" newquery="false" operator="IN" or="false" value="12,2,3,14,7"/&gt;&lt;item endquery="false" field="state" goto="false" newquery="false" operator="VALCHANGES" or="false" value=""/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/condition&gt;&lt;content_type&gt;text/html&lt;/content_type&gt;&lt;default_digest&gt;false&lt;/default_digest&gt;&lt;default_interval/&gt;&lt;description/&gt;&lt;digest_from/&gt;&lt;digest_html/&gt;&lt;digest_reply_to/&gt;&lt;digest_separator_html&gt;&lt;![CDATA[&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;]]&gt;&lt;/digest_separator_html&gt;&lt;digest_separator_text&gt;&lt;![CDATA[\n--------------------------------------------------------------------------------\n]]&gt;&lt;/digest_separator_text&gt;&lt;digest_subject/&gt;&lt;digest_template/&gt;&lt;digest_text/&gt;&lt;digest_type&gt;single&lt;/digest_type&gt;&lt;digestable&gt;false&lt;/digestable&gt;&lt;enable_dynamic_translation&gt;false&lt;/enable_dynamic_translation&gt;&lt;event_name&gt;activate.life.cycle.migration&lt;/event_name&gt;&lt;event_parm_1&gt;false&lt;/event_parm_1&gt;&lt;event_parm_2&gt;false&lt;/event_parm_2&gt;&lt;exclude_delegates&gt;false&lt;/exclude_delegates&gt;&lt;force_delivery&gt;false&lt;/force_delivery&gt;&lt;from/&gt;&lt;generation_type&gt;engine&lt;/generation_type&gt;&lt;importance/&gt;&lt;include_attachments&gt;false&lt;/include_attachments&gt;&lt;item&gt;event.parm1&lt;/item&gt;&lt;item_table/&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;message/&gt;&lt;message_html&gt;&lt;![CDATA[&lt;p&gt;Dear Citizen,&lt;/p&gt;
+&lt;p&gt;The status of your complaint ${number} has changed to ${state}.&lt;/p&gt;
+&lt;p&gt;Complaint: ${short_description}&lt;br&gt;Updated on: ${sys_updated_on}&lt;/p&gt;
+&lt;p&gt;You can view the latest details in the citizen portal.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://sya-nov-9578-0003.lab.service-now.com/sp?id=uscm_my_complaints"&gt;View my complaints&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Regards,&lt;br&gt;Smart Urban Corporation Management Team&lt;/p&gt;]]&gt;&lt;/message_html&gt;&lt;message_list/&gt;&lt;message_text/&gt;&lt;name&gt;USCM NOT03 - Citizen status update&lt;/name&gt;&lt;omit_watermark&gt;false&lt;/omit_watermark&gt;&lt;order&gt;100&lt;/order&gt;&lt;push_message_only&gt;false&lt;/push_message_only&gt;&lt;recipient_fields&gt;citizen&lt;/recipient_fields&gt;&lt;recipient_groups/&gt;&lt;recipient_users/&gt;&lt;reply_to/&gt;&lt;send_self&gt;true&lt;/send_self&gt;&lt;sms_alternate/&gt;&lt;style/&gt;&lt;subject&gt;Complaint ${number}: ${state}&lt;/subject&gt;&lt;subscribable&gt;false&lt;/subscribable&gt;&lt;sys_class_name&gt;sysevent_email_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-08 03:53:50&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;7c797c5dd44113107f44c638f3ceb5e4&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;USCM NOT03 - Citizen status update&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;sysevent_email_action_7c797c5dd44113107f44c638f3ceb5e4&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-08 03:55:43&lt;/sys_updated_on&gt;&lt;sys_version&gt;2&lt;/sys_version&gt;&lt;template display_value="Unsubscribe and Preferences"&gt;7ed0481f3b0b2200c869c2c703efc487&lt;/template&gt;&lt;type&gt;email&lt;/type&gt;&lt;weight&gt;0&lt;/weight&gt;&lt;/sysevent_email_action&gt;&lt;/record_update&gt;</payload>
+<payload_hash>254765786</payload_hash>
+<remote_update_set display_value="USCM_P5_Notifications">1eb7487afc0953107f4408bfc0cf3d6a</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:03:16</sys_created_on>
+<sys_id>5eb7487afc0953107f4408bfc0cf3d6b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a253cb046d0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:03:16</sys_updated_on>
+<table>x_snc_smart_urba_0_urban_service_issue</table>
+<target_name>USCM NOT03 - Citizen status update</target_name>
+<type>Notification</type>
+<update_domain>global</update_domain>
+<update_guid>f1da3451048113108d07b5581ca1a6a4</update_guid>
+<update_guid_history>f1da3451048113108d07b5581ca1a6a4:254765786,166a74117f811310fb3c4d18fd331e7e:-550018451</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>sysevent_email_action_01fa3851d48113107f44c638f3ceb523</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sysevent_email_action"&gt;&lt;sysevent_email_action action="INSERT_OR_UPDATE"&gt;&lt;action_insert&gt;false&lt;/action_insert&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;advanced_condition/&gt;&lt;affected_field_on_event/&gt;&lt;category display_value="Uncategorized" name="Uncategorized"&gt;c97d83137f4432005f58108c3ffa917a&lt;/category&gt;&lt;collection&gt;x_snc_smart_urba_0_urban_service_issue&lt;/collection&gt;&lt;condition table="x_snc_smart_urba_0_urban_service_issue"&gt;source=citizen^citizenISNOTEMPTY^stateCHANGESTO13^EQ&lt;item display_value="Citizen" endquery="false" field="source" goto="false" newquery="false" operator="=" or="false" value="citizen"/&gt;&lt;item endquery="false" field="citizen" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/&gt;&lt;item display_value="Awaiting Citizen Verification" endquery="false" field="state" goto="false" newquery="false" operator="CHANGESTO" or="false" value="13"/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/condition&gt;&lt;content_type&gt;text/html&lt;/content_type&gt;&lt;default_digest&gt;false&lt;/default_digest&gt;&lt;default_interval/&gt;&lt;description/&gt;&lt;digest_from/&gt;&lt;digest_html/&gt;&lt;digest_reply_to/&gt;&lt;digest_separator_html&gt;&lt;![CDATA[&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;]]&gt;&lt;/digest_separator_html&gt;&lt;digest_separator_text&gt;&lt;![CDATA[\n--------------------------------------------------------------------------------\n]]&gt;&lt;/digest_separator_text&gt;&lt;digest_subject/&gt;&lt;digest_template/&gt;&lt;digest_text/&gt;&lt;digest_type&gt;single&lt;/digest_type&gt;&lt;digestable&gt;false&lt;/digestable&gt;&lt;enable_dynamic_translation&gt;false&lt;/enable_dynamic_translation&gt;&lt;event_name&gt;activate.life.cycle.migration&lt;/event_name&gt;&lt;event_parm_1&gt;false&lt;/event_parm_1&gt;&lt;event_parm_2&gt;false&lt;/event_parm_2&gt;&lt;exclude_delegates&gt;false&lt;/exclude_delegates&gt;&lt;force_delivery&gt;false&lt;/force_delivery&gt;&lt;from/&gt;&lt;generation_type&gt;engine&lt;/generation_type&gt;&lt;importance/&gt;&lt;include_attachments&gt;false&lt;/include_attachments&gt;&lt;item&gt;event.parm1&lt;/item&gt;&lt;item_table/&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;message/&gt;&lt;message_html&gt;&lt;![CDATA[&lt;p&gt;Dear Citizen,&lt;/p&gt;
+&lt;p&gt;Your complaint ${number} is ready for your review.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Complaint:&lt;/strong&gt; ${short_description}&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Resolution summary:&lt;/strong&gt; ${resolution_notes}&lt;/p&gt;
+&lt;p&gt;Please review the work completed. If the issue has been resolved, accept the resolution. If the issue persists, reject the resolution and tell us what still needs attention.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://sya-nov-9578-0003.lab.service-now.com/sp?id=uscm_my_complaints"&gt;Review and Verify Resolution&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Regards,&lt;br&gt;Smart Urban Corporation Management Team&lt;/p&gt;]]&gt;&lt;/message_html&gt;&lt;message_list/&gt;&lt;message_text/&gt;&lt;name&gt;USCM NOT05 - Verify resolution&lt;/name&gt;&lt;omit_watermark&gt;false&lt;/omit_watermark&gt;&lt;order&gt;100&lt;/order&gt;&lt;push_message_only&gt;false&lt;/push_message_only&gt;&lt;recipient_fields&gt;citizen&lt;/recipient_fields&gt;&lt;recipient_groups/&gt;&lt;recipient_users/&gt;&lt;reply_to/&gt;&lt;send_self&gt;true&lt;/send_self&gt;&lt;sms_alternate/&gt;&lt;style/&gt;&lt;subject&gt;Please review the resolution of complaint ${number}&lt;/subject&gt;&lt;subscribable&gt;false&lt;/subscribable&gt;&lt;sys_class_name&gt;sysevent_email_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-08 03:58:34&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;01fa3851d48113107f44c638f3ceb523&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;USCM NOT05 - Verify resolution&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;sysevent_email_action_01fa3851d48113107f44c638f3ceb523&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-08 07:27:08&lt;/sys_updated_on&gt;&lt;sys_version&gt;2&lt;/sys_version&gt;&lt;template display_value="Unsubscribe and Preferences"&gt;7ed0481f3b0b2200c869c2c703efc487&lt;/template&gt;&lt;type&gt;email&lt;/type&gt;&lt;weight&gt;0&lt;/weight&gt;&lt;/sysevent_email_action&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1852476835</payload_hash>
+<remote_update_set display_value="USCM_P5_Notifications">1eb7487afc0953107f4408bfc0cf3d6a</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:03:16</sys_created_on>
+<sys_id>52b7487afc0953107f4408bfc0cf3d6c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2548c94150000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:03:16</sys_updated_on>
+<table>x_snc_smart_urba_0_urban_service_issue</table>
+<target_name>USCM NOT05 - Verify resolution</target_name>
+<type>Notification</type>
+<update_domain>global</update_domain>
+<update_guid>ba3b2d9520091310e0bb267688f1844d</update_guid>
+<update_guid_history>ba3b2d9520091310e0bb267688f1844d:-1852476835,dbdaad1576091310b49c3af31ef24dff:-1692167070,b9e8ad5181091310ce43818d278a266c:-1704026868,a5a765ddcec51310dce1124e9ae9ba59:1809499296,6f7b7891a78113102e0f07f78d7cb63b:-577244623</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>sysevent_email_action_36dc3055d48113107f44c638f3ceb5ef</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sysevent_email_action"&gt;&lt;sysevent_email_action action="INSERT_OR_UPDATE"&gt;&lt;action_insert&gt;false&lt;/action_insert&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;advanced_condition/&gt;&lt;affected_field_on_event/&gt;&lt;category display_value="Uncategorized" name="Uncategorized"&gt;c97d83137f4432005f58108c3ffa917a&lt;/category&gt;&lt;collection&gt;x_snc_smart_urba_0_urban_service_issue&lt;/collection&gt;&lt;condition table="x_snc_smart_urba_0_urban_service_issue"&gt;source=citizen^citizenISNOTEMPTY^verification_statusCHANGESTOrejected^state=14^EQ&lt;item display_value="Citizen" endquery="false" field="source" goto="false" newquery="false" operator="=" or="false" value="citizen"/&gt;&lt;item endquery="false" field="citizen" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/&gt;&lt;item display_value="Rejected" endquery="false" field="verification_status" goto="false" newquery="false" operator="CHANGESTO" or="false" value="rejected"/&gt;&lt;item display_value="Reopened" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="14"/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/condition&gt;&lt;content_type&gt;text/html&lt;/content_type&gt;&lt;default_digest&gt;false&lt;/default_digest&gt;&lt;default_interval/&gt;&lt;description/&gt;&lt;digest_from/&gt;&lt;digest_html/&gt;&lt;digest_reply_to/&gt;&lt;digest_separator_html&gt;&lt;![CDATA[&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;]]&gt;&lt;/digest_separator_html&gt;&lt;digest_separator_text&gt;&lt;![CDATA[\n--------------------------------------------------------------------------------\n]]&gt;&lt;/digest_separator_text&gt;&lt;digest_subject/&gt;&lt;digest_template/&gt;&lt;digest_text/&gt;&lt;digest_type&gt;single&lt;/digest_type&gt;&lt;digestable&gt;false&lt;/digestable&gt;&lt;enable_dynamic_translation&gt;false&lt;/enable_dynamic_translation&gt;&lt;event_name&gt;activate.life.cycle.migration&lt;/event_name&gt;&lt;event_parm_1&gt;false&lt;/event_parm_1&gt;&lt;event_parm_2&gt;false&lt;/event_parm_2&gt;&lt;exclude_delegates&gt;false&lt;/exclude_delegates&gt;&lt;force_delivery&gt;false&lt;/force_delivery&gt;&lt;from/&gt;&lt;generation_type&gt;engine&lt;/generation_type&gt;&lt;importance/&gt;&lt;include_attachments&gt;false&lt;/include_attachments&gt;&lt;item&gt;event.parm1&lt;/item&gt;&lt;item_table/&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;message/&gt;&lt;message_html&gt;&lt;![CDATA[&lt;p&gt;The citizen has rejected the resolution of complaint ${number}. The complaint has been reopened for review.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Complaint:&lt;/strong&gt; ${short_description}&lt;br&gt;&lt;strong&gt;Verified on:&lt;/strong&gt; ${verified_at}&lt;/p&gt;
+&lt;p&gt;Please review the citizen&amp;rsquo;s feedback in the complaint record and coordinate the next assignment.&lt;/p&gt;
+&lt;p&gt;Smart Urban Corporation Management Team&lt;/p&gt;]]&gt;&lt;/message_html&gt;&lt;message_list/&gt;&lt;message_text/&gt;&lt;name&gt;USCM NOT06B - Resolution rejected&lt;/name&gt;&lt;omit_watermark&gt;false&lt;/omit_watermark&gt;&lt;order&gt;100&lt;/order&gt;&lt;push_message_only&gt;false&lt;/push_message_only&gt;&lt;recipient_fields&gt;assigned_to,assigned_department_officer&lt;/recipient_fields&gt;&lt;recipient_groups/&gt;&lt;recipient_users/&gt;&lt;reply_to/&gt;&lt;send_self&gt;true&lt;/send_self&gt;&lt;sms_alternate/&gt;&lt;style/&gt;&lt;subject&gt;Action required: complaint ${number} reopened&lt;/subject&gt;&lt;subscribable&gt;false&lt;/subscribable&gt;&lt;sys_class_name&gt;sysevent_email_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-08 04:08:05&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;36dc3055d48113107f44c638f3ceb5ef&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;USCM NOT06B - Resolution rejected&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;sysevent_email_action_36dc3055d48113107f44c638f3ceb5ef&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-08 04:28:42&lt;/sys_updated_on&gt;&lt;sys_version&gt;2&lt;/sys_version&gt;&lt;template display_value="Unsubscribe and Preferences"&gt;7ed0481f3b0b2200c869c2c703efc487&lt;/template&gt;&lt;type&gt;email&lt;/type&gt;&lt;weight&gt;0&lt;/weight&gt;&lt;/sysevent_email_action&gt;&lt;/record_update&gt;</payload>
+<payload_hash>32820687</payload_hash>
+<remote_update_set display_value="USCM_P5_Notifications">1eb7487afc0953107f4408bfc0cf3d6a</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:03:16</sys_created_on>
+<sys_id>56b7487afc0953107f4408bfc0cf3d6c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a253e935720000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:03:16</sys_updated_on>
+<table>x_snc_smart_urba_0_urban_service_issue</table>
+<target_name>USCM NOT06B - Resolution rejected</target_name>
+<type>Notification</type>
+<update_domain>global</update_domain>
+<update_guid>8162451132c11310ecb5101aae190e54</update_guid>
+<update_guid_history>8162451132c11310ecb5101aae190e54:32820687,2be141dd6f81131033bc98cbf4ec5bcf:-1759943011,03ad70d5ff811310fa4678cb37a95ec3:1769369042</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>sysevent_email_action_8e25855dd48113107f44c638f3ceb5b6</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sysevent_email_action"&gt;&lt;sysevent_email_action action="INSERT_OR_UPDATE"&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;advanced_condition/&gt;&lt;affected_field_on_event/&gt;&lt;category display_value="Uncategorized" name="Uncategorized"&gt;c97d83137f4432005f58108c3ffa917a&lt;/category&gt;&lt;collection&gt;x_snc_smart_urba_0_urban_service_issue&lt;/collection&gt;&lt;condition table="x_snc_smart_urba_0_urban_service_issue"&gt;active=true^severity=critical^assigned_department_officerISNOTEMPTY^severityCHANGESTOcritical^ORassigned_department_officerVALCHANGES^EQ&lt;item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/&gt;&lt;item display_value="Critical" endquery="false" field="severity" goto="false" newquery="false" operator="=" or="false" value="critical"/&gt;&lt;item endquery="false" field="assigned_department_officer" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/&gt;&lt;item display_value="Critical" endquery="false" field="severity" goto="false" newquery="false" operator="CHANGESTO" or="false" value="critical"/&gt;&lt;item endquery="false" field="assigned_department_officer" goto="false" newquery="false" operator="VALCHANGES" or="true" value=""/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/condition&gt;&lt;content_type&gt;text/html&lt;/content_type&gt;&lt;default_digest&gt;false&lt;/default_digest&gt;&lt;default_interval/&gt;&lt;description/&gt;&lt;digest_from/&gt;&lt;digest_html/&gt;&lt;digest_reply_to/&gt;&lt;digest_separator_html&gt;&lt;![CDATA[&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;]]&gt;&lt;/digest_separator_html&gt;&lt;digest_separator_text&gt;&lt;![CDATA[\n--------------------------------------------------------------------------------\n]]&gt;&lt;/digest_separator_text&gt;&lt;digest_subject/&gt;&lt;digest_template/&gt;&lt;digest_text/&gt;&lt;digest_type&gt;single&lt;/digest_type&gt;&lt;digestable&gt;false&lt;/digestable&gt;&lt;enable_dynamic_translation&gt;false&lt;/enable_dynamic_translation&gt;&lt;event_name&gt;activate.life.cycle.migration&lt;/event_name&gt;&lt;event_parm_1&gt;false&lt;/event_parm_1&gt;&lt;event_parm_2&gt;false&lt;/event_parm_2&gt;&lt;exclude_delegates&gt;false&lt;/exclude_delegates&gt;&lt;force_delivery&gt;false&lt;/force_delivery&gt;&lt;from/&gt;&lt;generation_type&gt;engine&lt;/generation_type&gt;&lt;importance/&gt;&lt;include_attachments&gt;false&lt;/include_attachments&gt;&lt;item&gt;event.parm1&lt;/item&gt;&lt;item_table/&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;message/&gt;&lt;message_html&gt;&lt;![CDATA[&lt;p&gt;Dear Department Officer,&lt;/p&gt;
+&lt;p&gt;You are the responsible officer for critical complaint ${number}. Please review the complaint and coordinate the response with the assigned team.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Complaint:&lt;/strong&gt; ${short_description}&lt;br&gt;&lt;strong&gt;Severity:&lt;/strong&gt; ${severity}&lt;br&gt;&lt;strong&gt;Current status: &lt;/strong&gt;${state}&lt;br&gt;&lt;strong&gt;Assignment group:&lt;/strong&gt; ${assignment_group}&lt;/p&gt;
+&lt;p&gt;Regards,&lt;br&gt;Smart Urban Corporation Management Team&lt;/p&gt;]]&gt;&lt;/message_html&gt;&lt;message_list/&gt;&lt;message_text/&gt;&lt;name&gt;USCM NOT07B - Critical officer alert&lt;/name&gt;&lt;omit_watermark&gt;false&lt;/omit_watermark&gt;&lt;order&gt;100&lt;/order&gt;&lt;push_message_only&gt;false&lt;/push_message_only&gt;&lt;recipient_fields&gt;assigned_department_officer&lt;/recipient_fields&gt;&lt;recipient_groups/&gt;&lt;recipient_users/&gt;&lt;reply_to/&gt;&lt;send_self&gt;true&lt;/send_self&gt;&lt;sms_alternate/&gt;&lt;style/&gt;&lt;subject&gt;Critical complaint ${number} requires your review&lt;/subject&gt;&lt;subscribable&gt;false&lt;/subscribable&gt;&lt;sys_class_name&gt;sysevent_email_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-08 04:43:10&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;8e25855dd48113107f44c638f3ceb5b6&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;USCM NOT07B - Critical officer alert&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;sysevent_email_action_8e25855dd48113107f44c638f3ceb5b6&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-08 04:43:10&lt;/sys_updated_on&gt;&lt;sys_version&gt;2&lt;/sys_version&gt;&lt;template display_value="Unsubscribe and Preferences"&gt;7ed0481f3b0b2200c869c2c703efc487&lt;/template&gt;&lt;type&gt;email&lt;/type&gt;&lt;weight&gt;0&lt;/weight&gt;&lt;/sysevent_email_action&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1746745758</payload_hash>
+<remote_update_set display_value="USCM_P5_Notifications">1eb7487afc0953107f4408bfc0cf3d6a</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:03:16</sys_created_on>
+<sys_id>5ab7487afc0953107f4408bfc0cf3d6c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a253f6744e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:03:16</sys_updated_on>
+<table>x_snc_smart_urba_0_urban_service_issue</table>
+<target_name>USCM NOT07B - Critical officer alert</target_name>
+<type>Notification</type>
+<update_domain>global</update_domain>
+<update_guid>b0b5859566c11310deb44cfa1b994191</update_guid>
+<update_guid_history>b0b5859566c11310deb44cfa1b994191:1746745758</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</application>
+<category>customer</category>
+<comments/>
+<name>sysevent_email_action_64b3cd91d4c113107f44c638f3ceb563</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sysevent_email_action"&gt;&lt;sysevent_email_action action="INSERT_OR_UPDATE"&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;advanced_condition/&gt;&lt;affected_field_on_event/&gt;&lt;category display_value="Uncategorized" name="Uncategorized"&gt;c97d83137f4432005f58108c3ffa917a&lt;/category&gt;&lt;collection&gt;x_snc_smart_urba_0_urban_service_issue&lt;/collection&gt;&lt;condition table="x_snc_smart_urba_0_urban_service_issue"&gt;active=true^severityCHANGESTOcritical^EQ&lt;item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/&gt;&lt;item display_value="Critical" endquery="false" field="severity" goto="false" newquery="false" operator="CHANGESTO" or="false" value="critical"/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/condition&gt;&lt;content_type&gt;text/html&lt;/content_type&gt;&lt;default_digest&gt;false&lt;/default_digest&gt;&lt;default_interval/&gt;&lt;description/&gt;&lt;digest_from/&gt;&lt;digest_html/&gt;&lt;digest_reply_to/&gt;&lt;digest_separator_html&gt;&lt;![CDATA[&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;]]&gt;&lt;/digest_separator_html&gt;&lt;digest_separator_text&gt;&lt;![CDATA[\n--------------------------------------------------------------------------------\n]]&gt;&lt;/digest_separator_text&gt;&lt;digest_subject/&gt;&lt;digest_template/&gt;&lt;digest_text/&gt;&lt;digest_type&gt;single&lt;/digest_type&gt;&lt;digestable&gt;false&lt;/digestable&gt;&lt;enable_dynamic_translation&gt;false&lt;/enable_dynamic_translation&gt;&lt;event_name&gt;activate.life.cycle.migration&lt;/event_name&gt;&lt;event_parm_1&gt;false&lt;/event_parm_1&gt;&lt;event_parm_2&gt;false&lt;/event_parm_2&gt;&lt;exclude_delegates&gt;false&lt;/exclude_delegates&gt;&lt;force_delivery&gt;false&lt;/force_delivery&gt;&lt;from/&gt;&lt;generation_type&gt;engine&lt;/generation_type&gt;&lt;importance/&gt;&lt;include_attachments&gt;false&lt;/include_attachments&gt;&lt;item&gt;event.parm1&lt;/item&gt;&lt;item_table/&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;message/&gt;&lt;message_html&gt;&lt;![CDATA[&lt;p&gt;Dear Supervisor,&lt;/p&gt;
+&lt;p&gt;Complaint ${number} requires your attention. Please review the issue and coordinate the response with the responsible department.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Complaint:&lt;/strong&gt; ${short_description}&lt;br&gt;&lt;strong&gt;Severity:&lt;/strong&gt; ${severity}&lt;br&gt;&lt;strong&gt;Current status: &lt;/strong&gt;${state}&lt;br&gt;&lt;strong&gt;Assignment group:&lt;/strong&gt; ${assignment_group}&lt;/p&gt;
+&lt;p&gt;Regards,&lt;br&gt;Smart Urban Corporation Management Team&lt;/p&gt;]]&gt;&lt;/message_html&gt;&lt;message_list/&gt;&lt;message_text/&gt;&lt;name&gt;NOT07A – Critical complaint escalation&lt;/name&gt;&lt;omit_watermark&gt;false&lt;/omit_watermark&gt;&lt;order&gt;100&lt;/order&gt;&lt;push_message_only&gt;false&lt;/push_message_only&gt;&lt;recipient_fields/&gt;&lt;recipient_groups/&gt;&lt;recipient_users&gt;29d67ec3b47053107f440155239a45de&lt;/recipient_users&gt;&lt;reply_to/&gt;&lt;send_self&gt;true&lt;/send_self&gt;&lt;sms_alternate/&gt;&lt;style/&gt;&lt;subject&gt;Critical complaint ${number} requires attention&lt;/subject&gt;&lt;subscribable&gt;false&lt;/subscribable&gt;&lt;sys_class_name&gt;sysevent_email_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-08 04:40:28&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;64b3cd91d4c113107f44c638f3ceb563&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;NOT07A – Critical complaint escalation&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Smart Urban Corporation Management"&gt;b593817a04b013107f4427299b27f0b0&lt;/sys_scope&gt;&lt;sys_update_name&gt;sysevent_email_action_64b3cd91d4c113107f44c638f3ceb563&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-08 04:40:28&lt;/sys_updated_on&gt;&lt;sys_version&gt;2&lt;/sys_version&gt;&lt;template display_value="Unsubscribe and Preferences"&gt;7ed0481f3b0b2200c869c2c703efc487&lt;/template&gt;&lt;type&gt;email&lt;/type&gt;&lt;weight&gt;0&lt;/weight&gt;&lt;/sysevent_email_action&gt;&lt;/record_update&gt;</payload>
+<payload_hash>670184039</payload_hash>
+<remote_update_set display_value="USCM_P5_Notifications">1eb7487afc0953107f4408bfc0cf3d6a</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-12 16:03:16</sys_created_on>
+<sys_id>5eb7487afc0953107f4408bfc0cf3d6c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a253f3fcd00000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 16:03:16</sys_updated_on>
+<table>x_snc_smart_urba_0_urban_service_issue</table>
+<target_name>NOT07A – Critical complaint escalation</target_name>
+<type>Notification</type>
+<update_domain>global</update_domain>
+<update_guid>1515c55500c11310f26c5a55cc4cfe42</update_guid>
+<update_guid_history>1515c55500c11310f26c5a55cc4cfe42:670184039</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
