@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:32:17">
+<catalog_ui_policy action="INSERT_OR_UPDATE">
+<active>true</active>
+<applies_catalog>true</applies_catalog>
+<applies_req_item>false</applies_req_item>
+<applies_sc_task>false</applies_sc_task>
+<applies_target_record>false</applies_target_record>
+<applies_to>item</applies_to>
+<catalog_conditions/>
+<catalog_item display_value="Report an Urban Issue">d4e7de8fb47413107f440155239a4505</catalog_item>
+<conditions/>
+<description/>
+<global>true</global>
+<inherit>false</inherit>
+<isolate_script>true</isolate_script>
+<model_id/>
+<model_table/>
+<on_load>true</on_load>
+<order>100</order>
+<published_ref display_value=""/>
+<reverse_if_false>false</reverse_if_false>
+<run_scripts>false</run_scripts>
+<script_false><![CDATA[function onCondition() {
+
+}]]></script_false>
+<script_true><![CDATA[function onCondition() {
+
+}]]></script_true>
+<set_values/>
+<short_description>USCM - Hide Legacy Location Controls</short_description>
+<sys_class_name>catalog_ui_policy</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 09:53:02</sys_created_on>
+<sys_domain>global</sys_domain>
+<sys_domain_path>/</sys_domain_path>
+<sys_id>2ea87f60344113107f44a44c1268c3b5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>USCM - Hide Legacy Location Controls</sys_name>
+<sys_overrides display_value=""/>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>catalog_ui_policy_2ea87f60344113107f44a44c1268c3b5</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 09:53:02</sys_updated_on>
+<table/>
+<ui_type>0</ui_type>
+<va_supported>true</va_supported>
+<variable_set display_value=""/>
+<view display_value="" name="NULL"/>
+</catalog_ui_policy>
+</unload>
