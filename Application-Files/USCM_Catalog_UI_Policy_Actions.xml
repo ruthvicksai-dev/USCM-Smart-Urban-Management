@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:39:09">
+<catalog_ui_policy_action action="INSERT_OR_UPDATE">
+<catalog_item display_value="Report an Urban Issue">d4e7de8fb47413107f440155239a4505</catalog_item>
+<catalog_variable>IO:28f476cfb43053107f440155239a454b</catalog_variable>
+<cleared>false</cleared>
+<disabled>ignore</disabled>
+<field/>
+<field_message/>
+<field_message_type>none</field_message_type>
+<mandatory>false</mandatory>
+<order>100</order>
+<sys_class_name>catalog_ui_policy_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 09:56:48</sys_created_on>
+<sys_id>cc2a3f24344113107f44a44c1268c35f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>longitude</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>catalog_ui_policy_action_cc2a3f24344113107f44a44c1268c35f</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 09:56:48</sys_updated_on>
+<table/>
+<ui_policy display_value="USCM - Hide Legacy Location Controls">2ea87f60344113107f44a44c1268c3b5</ui_policy>
+<value/>
+<value_action>ignore</value_action>
+<variable>longitude</variable>
+<variable_set display_value=""/>
+<visible>false</visible>
+</catalog_ui_policy_action>
+<catalog_ui_policy_action action="INSERT_OR_UPDATE">
+<catalog_item display_value="Report an Urban Issue">d4e7de8fb47413107f440155239a4505</catalog_item>
+<catalog_variable>IO:6b947a8fb43053107f440155239a45df</catalog_variable>
+<cleared>false</cleared>
+<disabled>ignore</disabled>
+<field/>
+<field_message/>
+<field_message_type>none</field_message_type>
+<mandatory>false</mandatory>
+<order>100</order>
+<sys_class_name>catalog_ui_policy_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 09:55:51</sys_created_on>
+<sys_id>d4f97724344113107f44a44c1268c3d6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>latitude</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>catalog_ui_policy_action_d4f97724344113107f44a44c1268c3d6</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 09:55:51</sys_updated_on>
+<table/>
+<ui_policy display_value="USCM - Hide Legacy Location Controls">2ea87f60344113107f44a44c1268c3b5</ui_policy>
+<value/>
+<value_action>ignore</value_action>
+<variable>latitude</variable>
+<variable_set display_value=""/>
+<visible>false</visible>
+</catalog_ui_policy_action>
+<catalog_ui_policy_action action="INSERT_OR_UPDATE">
+<catalog_item display_value="Report an Urban Issue">d4e7de8fb47413107f440155239a4505</catalog_item>
+<catalog_variable>IO:c97a360fb47053107f440155239a45cc</catalog_variable>
+<cleared>false</cleared>
+<disabled>ignore</disabled>
+<field/>
+<field_message/>
+<field_message_type>none</field_message_type>
+<mandatory>false</mandatory>
+<order>100</order>
+<sys_class_name>catalog_ui_policy_action</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-06 09:54:58</sys_created_on>
+<sys_id>f9b9bfe0344113107f44a44c1268c382</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_name>capture_my_current_location</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>catalog_ui_policy_action_f9b9bfe0344113107f44a44c1268c382</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-06 09:54:58</sys_updated_on>
+<table/>
+<ui_policy display_value="USCM - Hide Legacy Location Controls">2ea87f60344113107f44a44c1268c3b5</ui_policy>
+<value/>
+<value_action>ignore</value_action>
+<variable>capture_my_current_location</variable>
+<variable_set display_value=""/>
+<visible>false</visible>
+</catalog_ui_policy_action>
+</unload>
