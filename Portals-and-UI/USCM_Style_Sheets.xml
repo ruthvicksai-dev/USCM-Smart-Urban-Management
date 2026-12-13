@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:52:29">
+<sp_css action="INSERT_OR_UPDATE">
+<css>/* Application background */
+
+body {
+    background-color: #EDF1F3;
+    color: #263B46;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Desktop workspace */
+
+@media (min-width: 1200px) {
+    .container {
+        width: 96%;
+        max-width: 1600px;
+    }
+}
+
+/* Content panels */
+
+.panel,
+.panel-default {
+    background-color: #F8F9FA;
+    border: 1px solid #D5DDE2;
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+.panel-default &gt; .panel-heading {
+    background-color: #F8F9FA;
+    color: #103242;
+    border-color: #D5DDE2;
+}
+
+.panel-body {
+    background-color: #F8F9FA;
+}
+
+/* Form labels */
+
+.control-label,
+.form-group label {
+    color: #263B46;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+/* Form controls */
+
+.form-control,
+.select2-container .select2-choice,
+.select2-container-multi .select2-choices {
+    background: #F0F2F4;
+    color: #263B46;
+    border: 1px solid #D5DDE2;
+    border-radius: 6px;
+    box-shadow: none;
+}
+
+input.form-control,
+select.form-control {
+    min-height: 42px;
+}
+
+textarea.form-control {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.form-control::placeholder {
+    color: #657680;
+}
+
+.form-control:focus {
+    background-color: #F8F9FA;
+    border-color: #087F8C;
+    box-shadow: 0 0 0 2px rgba(8, 127, 140, 0.10);
+}
+
+/* Reference dropdowns */
+
+.select2-container .select2-choice {
+    min-height: 42px;
+    line-height: 40px;
+}
+
+.select2-container .select2-choice .select2-arrow {
+    background: #F0F2F4;
+    border-left: 1px solid #D5DDE2;
+}
+
+.select2-drop {
+    background-color: #F8F9FA;
+    border-color: #D5DDE2;
+}
+
+.select2-results .select2-highlighted {
+    background-color: #087F8C;
+    color: #FFFFFF;
+}
+
+/* Primary actions */
+
+.btn-primary {
+    background-color: #087F8C;
+    border-color: #087F8C;
+    color: #FFFFFF;
+    border-radius: 6px;
+    font-weight: 600;
+    min-height: 40px;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #06636E;
+    border-color: #06636E;
+    color: #FFFFFF;
+}
+
+/* Secondary actions */
+
+.btn-default {
+    background-color: #F8F9FA;
+    color: #103242;
+    border-color: #D5DDE2;
+    border-radius: 6px;
+}
+
+.btn-default:hover {
+    background-color: #E8EEF1;
+}
+
+/* Navigation */
+
+.navbar-inverse {
+    background-color: #103242;
+    border-color: #103242;
+}
+
+/* Content separators */
+
+hr {
+    border-color: #D5DDE2;
+}
+
+/* Responsive workspace */
+
+@media (max-width: 767px) {
+    .container {
+        width: 100%;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .panel-body {
+        padding: 15px;
+    }
+
+    .form-control {
+        font-size: 16px;
+    }
+}
+
+/* Form text readability */
+
+.form-control,
+.form-control:focus,
+.select2-container .select2-choice,
+.select2-container .select2-chosen,
+.select2-results,
+.select2-results .select2-result-label,
+.select2-search input {
+    color: #202124 !important;
+    font-weight: 400;
+}
+
+.select2-results .select2-highlighted,
+.select2-results .select2-highlighted .select2-result-label {
+    background-color: #087F8C !important;
+    color: #FFFFFF !important;
+}
+
+.form-control::placeholder {
+    color: #78848C !important;
+}
+
+/* Complaint reporting header */
+
+body:has(#uscm-report-issue-banner)
+.item-header &gt; h2.h2.font-thin {
+    display: none !important;
+}
+
+body:has(#uscm-report-issue-banner)
+.item-header &gt; .sc-cat-item-short-description {
+    display: none !important;
+}
+
+body:has(#uscm-report-issue-banner)
+.item-header {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    min-height: 0 !important;
+    border-bottom: none !important;
+    position: static !important;
+}</css>
+<name>USCM Citizen Portal Styling</name>
+<sys_class_name>sp_css</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-10 16:44:24</sys_created_on>
+<sys_id>cc4df1ca7dcd53107f44e2907d73bd2b</sys_id>
+<sys_mod_count>3</sys_mod_count>
+<sys_name>USCM Citizen Portal Styling</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sp_css_cc4df1ca7dcd53107f44e2907d73bd2b</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-12 05:08:02</sys_updated_on>
+<turn_off_scss_compilation>true</turn_off_scss_compilation>
+</sp_css>
+</unload>
