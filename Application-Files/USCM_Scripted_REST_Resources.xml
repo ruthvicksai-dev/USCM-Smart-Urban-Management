@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<unload unload_date="2026-12-13 10:04:09">
+<sys_ws_operation action="INSERT_OR_UPDATE">
+<active>true</active>
+<consumes>application/json,application/xml,text/xml</consumes>
+<consumes_customized>false</consumes_customized>
+<default_operation_uri/>
+<enforce_acl/>
+<http_method>POST</http_method>
+<name>Submit Sensor Reading</name>
+<operation_script><![CDATA[
+(function process(request, response) {
+
+    function fail(code, message) {
+        response.setStatus(code);
+        response.setBody({
+            success: false,
+            message: message
+        });
+    }
+
+    function getThreshold(record, field) {
+        var value = record.getValue(field);
+
+        if (value === null || value === '') {
+            return null;
+        }
+
+        return Number(value);
+    }
+
+    try {
+
+        // 1. Verify integration role
+        if (!gs.hasRole(
+            'x_snc_smart_urba_0.iot_integration'
+        )) {
+            return fail(403, 'Unauthorized access');
+        }
+
+        // 2. Read JSON payload
+        var data = request.body.data;
+
+        if (!data || typeof data !== 'object' ||
+            Array.isArray(data)) {
+            return fail(400, 'Invalid JSON payload');
+        }
+
+        var required = [
+            'sensor_id',
+            'service_asset',
+            'sensor_type',
+            'reading_value',
+            'unit'
+        ];
+
+        for (var i = 0; i < required.length; i++) {
+
+            var value = data[required[i]];
+
+            if (value === undefined ||
+                value === null ||
+                String(value).trim() === '') {
+
+                return fail(400,
+                    'Missing field: ' + required[i]);
+            }
+        }
+
+        // 3. Validate input
+        if (typeof data.sensor_id !== 'string' ||
+            data.sensor_id.length > 100 ||
+            typeof data.unit !== 'string' ||
+            data.unit.length > 30 ||
+            typeof data.sensor_type !== 'string') {
+
+            return fail(400, 'Invalid sensor details');
+        }
+
+        if (typeof data.reading_value !== 'number' ||
+            !isFinite(data.reading_value)) {
+
+            return fail(400, 'Invalid reading value');
+        }
+
+        if (typeof data.service_asset !== 'string' ||
+            !/^[0-9a-f]{32}$/i.test(data.service_asset)) {
+
+            return fail(400, 'Invalid Service Asset ID');
+        }
+
+        // 4. Retrieve registered sensor
+        var config = new GlideRecord(
+            'x_snc_smart_urba_0_sensor_configuration'
+        );
+
+        config.addQuery('sensor_id', data.sensor_id);
+        config.addQuery('active', true);
+        config.setLimit(1);
+        config.query();
+
+        if (!config.next()) {
+            return fail(400,
+                'Sensor is not registered or is inactive');
+        }
+
+        // 5. Validate trusted sensor mapping
+        if (config.getValue('service_asset') !==
+            data.service_asset) {
+
+            return fail(400, 'Sensor asset mismatch');
+        }
+
+        if (config.getValue('sensor_type') !==
+            data.sensor_type) {
+
+            return fail(400, 'Sensor type mismatch');
+        }
+
+        if (config.getValue('unit') !== data.unit) {
+
+            return fail(400, 'Sensor unit mismatch');
+        }
+
+        // 6. Validate associated asset
+        var asset = new GlideRecord(
+            'x_snc_smart_urba_0_service_asset'
+        );
+
+        if (!asset.get(data.service_asset) ||
+            asset.getValue('active') !== '1') {
+
+            return fail(400,
+                'Service Asset is invalid or inactive');
+        }
+
+        // 7. Validate percentage readings
+        var readingValue = data.reading_value;
+
+        if (data.sensor_type === 'water_level' ||
+            data.sensor_type === 'waste_fill_level') {
+
+            if (readingValue < 0 || readingValue > 100) {
+
+                return fail(400,
+                    'Percentage reading must be between 0 and 100');
+            }
+        }
+
+        // 8. Retrieve trusted thresholds
+        var lw = getThreshold(
+            config, 'lower_warning_threshold');
+
+        var lc = getThreshold(
+            config, 'lower_critical_threshold');
+
+        var uw = getThreshold(
+            config, 'upper_warning_threshold');
+
+        var uc = getThreshold(
+            config, 'upper_critical_threshold');
+
+        var thresholds = [lw, lc, uw, uc];
+
+        for (var j = 0; j < thresholds.length; j++) {
+
+            if (thresholds[j] !== null &&
+                !isFinite(thresholds[j])) {
+
+                return fail(500,
+                    'Invalid sensor threshold configuration');
+            }
+        }
+
+        if (lw === null && lc === null &&
+            uw === null && uc === null) {
+
+            return fail(400,
+                'No thresholds configured for this sensor');
+        }
+
+        // 9. Evaluate sensor status
+        var status = 'normal';
+        var matchedThreshold = null;
+        var thresholdDirection = null;
+
+        if (lc !== null && readingValue <= lc) {
+
+            status = 'critical';
+            matchedThreshold = lc;
+            thresholdDirection = 'lower';
+
+        } else if (uc !== null && readingValue >= uc) {
+
+            status = 'critical';
+            matchedThreshold = uc;
+            thresholdDirection = 'upper';
+
+        } else if (lw !== null && readingValue <= lw) {
+
+            status = 'warning';
+            matchedThreshold = lw;
+            thresholdDirection = 'lower';
+
+        } else if (uw !== null && readingValue >= uw) {
+
+            status = 'warning';
+            matchedThreshold = uw;
+            thresholdDirection = 'upper';
+        }
+
+        // 10. Create Sensor Reading
+        var reading = new GlideRecord(
+            'x_snc_smart_urba_0_sensor_reading'
+        );
+
+        reading.initialize();
+
+        reading.setValue('sensor_id', data.sensor_id);
+        reading.setValue('service_asset',
+            asset.getUniqueValue());
+
+        reading.setValue('sensor_type', data.sensor_type);
+        reading.setValue('reading_value', readingValue);
+        reading.setValue('unit', data.unit);
+        reading.setValue('recorded_at', new GlideDateTime());
+        reading.setValue('status', status);
+        reading.setValue('complaint_generated', false);
+
+        if (matchedThreshold !== null) {
+
+            reading.setValue(
+                'threshold_value', matchedThreshold);
+        }
+
+        var readingId = reading.insert();
+
+        if (!readingId) {
+            return fail(500, 'Unable to save sensor reading');
+        }
+
+        
+// 11. Determine complaint eligibility
+var complaintEligible =
+    status === 'critical' &&
+    config.getValue('auto_generate_complaint') === '1';
+
+// 12. Initialize complaint processing result
+var complaintResult = {
+    success: true,
+    complaint_generated: false,
+    duplicate_prevented: false,
+    complaint_sys_id: null,
+    complaint_number: null,
+    message: 'Complaint generation not required'
+};
+
+// 13. Process eligible critical readings
+if (complaintEligible) {
+
+    var manager = new USCMIoTComplaintManager();
+
+    complaintResult = manager.processReading(
+        String(readingId)
+    );
+
+    if (!complaintResult.success) {
+
+        gs.error(
+            'USCM IoT Complaint Processing Failed: ' +
+            complaintResult.message +
+            ' | Reading: ' + readingId
+        );
+    }
+}
+
+// 14. Return API response
+response.setStatus(201);
+
+response.setBody({
+    success: true,
+    message: 'Sensor reading recorded successfully',
+
+    reading_sys_id: String(readingId),
+    sensor_id: data.sensor_id,
+    reading_value: readingValue,
+    unit: data.unit,
+
+    status: status,
+    threshold_evaluated: true,
+    threshold_value: matchedThreshold,
+    threshold_direction: thresholdDirection,
+
+    complaint_eligible: complaintEligible,
+
+    complaint_processing_success:
+        complaintResult.success,
+
+    complaint_generated:
+        complaintResult.complaint_generated === true,
+
+    duplicate_prevented:
+        complaintResult.duplicate_prevented === true,
+
+    complaint_sys_id:
+        complaintResult.complaint_sys_id || null,
+
+    complaint_number:
+        complaintResult.complaint_number || null,
+
+    complaint_message:
+        complaintResult.message
+});
+    } catch (ex) {
+
+        gs.error('USCM IoT API Error: ' + ex.message);
+
+        fail(500, 'Internal processing error');
+    }
+
+})(request, response);]]></operation_script>
+<operation_uri>/api/x_snc_smart_urba_0/uscm_iot/readings</operation_uri>
+<produces>application/json,application/xml,text/xml</produces>
+<produces_customized>false</produces_customized>
+<relative_path>/readings</relative_path>
+<request_example/>
+<requires_acl_authorization>true</requires_acl_authorization>
+<requires_authentication>true</requires_authentication>
+<requires_snc_internal_role>true</requires_snc_internal_role>
+<short_description/>
+<support_trailing_slash>false</support_trailing_slash>
+<sys_class_name>sys_ws_operation</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-04 15:18:48</sys_created_on>
+<sys_id>e9803a08c10513107f4425e1218ced93</sys_id>
+<sys_mod_count>4</sys_mod_count>
+<sys_name>Submit Sensor Reading</sys_name>
+<sys_package display_value="Smart Urban Corporation Management" source="x_snc_smart_urba_0">b593817a04b013107f4427299b27f0b0</sys_package>
+<sys_policy/>
+<sys_scope display_value="Smart Urban Corporation Management">b593817a04b013107f4427299b27f0b0</sys_scope>
+<sys_update_name>sys_ws_operation_e9803a08c10513107f4425e1218ced93</sys_update_name>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-04 16:51:27</sys_updated_on>
+<web_service_definition display_value="USCM IoT Integration API">7c003ac4c10513107f4425e1218ced4b</web_service_definition>
+<web_service_version display_value=""/>
+</sys_ws_operation>
+</unload>
