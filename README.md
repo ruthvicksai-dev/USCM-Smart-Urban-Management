@@ -383,11 +383,11 @@ Table names are shortened here. Full names carry the `x_snc_smart_urba_0_` prefi
 | Citizen accept and reject flows | ![done](https://img.shields.io/badge/-done-34d399?style=flat-square) |
 | SLA definitions | ![done](https://img.shields.io/badge/-done-34d399?style=flat-square) |
 | Complaint analyzer (rule-based) | ![done](https://img.shields.io/badge/-done-34d399?style=flat-square) |
-| Integration testing | ![in progress](https://img.shields.io/badge/-in%20progress-f59e0b?style=flat-square) |
-| Notifications | ![in progress](https://img.shields.io/badge/-in%20progress-f59e0b?style=flat-square) |
-| Dashboards and Command Center | ![in progress](https://img.shields.io/badge/-in%20progress-f59e0b?style=flat-square) |
-| Final regression and release validation | ![pending](https://img.shields.io/badge/-pending-64748b?style=flat-square) |
-| Update Set export and repo backup | ![pending](https://img.shields.io/badge/-pending-64748b?style=flat-square) |
+| Integration testing | ![done](https://img.shields.io/badge/-done-34d399?style=flat-square) |
+| Notifications | ![done](https://img.shields.io/badge/-done-34d399?style=flat-square) |
+| Dashboards and Command Center | ![done](https://img.shields.io/badge/-done-34d399?style=flat-square) |
+| Final regression and release validation | ![done](https://img.shields.io/badge/-done-34d399?style=flat-square) |
+| Update Set export and repo backup | ![done](https://img.shields.io/badge/-done-34d399?style=flat-square) |
 
 Integration scenarios P2 to P5 have passed, covering citizen acceptance, rejection, Work Order feedback sync, and lifecycle updates. The remaining regression pass is part of final validation.
 
@@ -420,11 +420,11 @@ Built by team **RAGNAROK** for HackNow India.
 
 | Name | GitHub | Focus |
 | --- | --- | --- |
-| | | Data model, tables, fields |
-| | | Business rules, assignment, Work Orders, SLAs |
-| | | Citizen and Field Worker portals, UX |
-| | | Complaint analysis and classification |
-| | | Notifications and integrations |
+| T.RUTHVIK REDDY | | Data model, tables, fields |
+| MD.ADIL SHARIFF | mdadilshariff | Business rules, assignment, Work Orders, SLAs |
+| G. LEELA PAVAN KUMAR | | Citizen and Field Worker portals, UX |
+| CH. AVIGNESH REDDY | | Complaint analysis and classification |
+| S.RUTHVICK SAI | ruthvicksai-dev | IoT, Notifications, Security and integrations |
 
 ## 12 · Repository and Contributing
 
