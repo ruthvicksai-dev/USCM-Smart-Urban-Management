@@ -420,10 +420,10 @@ Built by team **RAGNAROK** for HackNow India.
 
 | Name | GitHub | Focus |
 | --- | --- | --- |
-| T.RUTHVIK REDDY | | Data model, tables, fields |
+| T.RUTHVIK REDDY | ruthvikr1-108 | Data model, tables, fields |
 | MD.ADIL SHARIFF | mdadilshariff | Business rules, assignment, Work Orders, SLAs |
-| G. LEELA PAVAN KUMAR | | Citizen and Field Worker portals, UX |
-| CH. AVIGNESH REDDY | | Complaint analysis and classification |
+| G. LEELA PAVAN KUMAR | pavankumar1321 | Citizen and Field Worker portals, UX |
+| CH. AVIGNESH REDDY | Avignesh01-dotcom | Complaint analysis and classification |
 | S.RUTHVICK SAI | ruthvicksai-dev | IoT, Notifications, Security and integrations |
 
 ## 12 · Repository and Contributing
