@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/PLATFORM-ServiceNow-00A3E0?style=for-the-badge&logo=servicenow&logoColor=white&labelColor=0a1121)
 ![Event](https://img.shields.io/badge/EVENT-HackNow%20India-818cf8?style=for-the-badge&labelColor=0a1121)
 ![Domain](https://img.shields.io/badge/DOMAIN-Smart%20Governance-34d399?style=for-the-badge&labelColor=0a1121)
-![Status](https://img.shields.io/badge/STATUS-In%20Development-f59e0b?style=for-the-badge&labelColor=0a1121)
+![Status](https://img.shields.io/badge/STATUS-%20Completed-f59e0b?style=for-the-badge&labelColor=0a1121)
 
 <br>
 
